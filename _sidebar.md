@@ -4,7 +4,7 @@
 
 ---------------------------------------
 
-# Planos de Elicitação de Requisitos
+# Planejamento
 
 (\0/)
 
@@ -16,7 +16,7 @@
 
 (\0/)
 
-## Elicitação
+## Plano de Elicitação de Requisitos
 
 (\0/)
 
