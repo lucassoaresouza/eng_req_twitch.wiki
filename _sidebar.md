@@ -6,8 +6,6 @@
 
 # Pré-rastreabilidade
 
-(\0/)
-
 ## Rich Picture
 
 (\0/)
