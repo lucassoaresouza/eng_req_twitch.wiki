@@ -16,8 +16,3 @@ Twitch é a principal plataforma de vídeo social e comunidade do mundo para a c
 |Taynara de Jesus Carvalho	|<tayhcarvalho@gmail.com>| [tayh](https://github.com/tayh)|
 
 
-
-## Fonte de Informações
-
-[Sobre a Twitch](https://www.twitch.tv/p/about/)<br>
-[Documentação de funcionalidades](https://help.twitch.tv/customer/pt_br/portal/articles)<br>
