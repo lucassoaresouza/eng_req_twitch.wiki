@@ -4,4 +4,4 @@
 
 ## Sobre
 
-Twitch é principal plataforma de vídeo social e comunidade do mundo para a cultura de videogames. Além de streaming de jogos o site também exibe várias competições de e-sports.
+Twitch é a principal plataforma de vídeo social e comunidade do mundo para a cultura de videogames. Além de streaming de jogos o site também exibe várias competições de e-sports.
