@@ -9,6 +9,7 @@
 ## Rich Picture
 
 * [Rich Picture 1.0](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Rich-Picture-1.0)
+* [Rich Picture 1.1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Rich-Picture-1.1)
 
 ## Argumentações
 
