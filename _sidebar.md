@@ -4,7 +4,7 @@
 
 ---------------------------------------
 
-# Planejamento
+# Pré-rastreabilidade
 
 (\0/)
 
@@ -16,7 +16,12 @@
 
 (\0/)
 
-## Plano de Elicitação de Requisitos
+---------------------------------------
+# Plano de Elicitação de Requisitos
+
+(\0/)
+
+## Plano de Elicitação 
 
 (\0/)
 
