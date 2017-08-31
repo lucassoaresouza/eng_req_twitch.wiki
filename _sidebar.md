@@ -13,7 +13,7 @@
 
 ## Argumentações
 
-(\0/)
+* [Argumentação 1.0](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Argumenta%C3%A7%C3%A3o-1.0)
 
 ---------------------------------------
 # Plano de Elicitação de Requisitos
