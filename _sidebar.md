@@ -19,12 +19,7 @@
 ---------------------------------------
 # Plano de Elicitação de Requisitos
 
-(\0/)
-
-## Plano de Elicitação 
-
-(\0/)
-
+* [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 ----------------------------------------
 
 ## Fonte de Informações
