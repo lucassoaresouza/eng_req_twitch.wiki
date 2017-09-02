@@ -4,6 +4,11 @@
 
 ---------------------------------------
 
+## Twitch.tv
+
+* [Sobre a Twitch](https://www.twitch.tv/p/about/)<br>
+
+----------------------------------------
 # Pré-rastreabilidade
 
 ## Rich Picture
@@ -20,11 +25,5 @@
 # Plano de Elicitação de Requisitos
 
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
-----------------------------------------
-
-## Twitch.tv
-
-* [Sobre a Twitch](https://www.twitch.tv/p/about/)<br>
 
 ----------------------------------------
-
