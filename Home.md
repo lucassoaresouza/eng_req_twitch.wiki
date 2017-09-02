@@ -1,5 +1,5 @@
 <p align="center"> 
-<img src="http://assets.stickpng.com/thumbs/580b57fcd9996e24bc43c53d.png">
+<img src="https://i.imgur.com/lclUU5U.png">
 </p>
 
 ## Sobre
