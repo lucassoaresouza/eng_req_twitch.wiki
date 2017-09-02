@@ -1,0 +1,4 @@
+# Streamers
+
+## Descrição
+É um tipo de usuário que utiliza um sistema para transmitir vídeos em tempo real.
