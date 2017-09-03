@@ -1,0 +1,6 @@
+## 1. Plano de Elicitação de Requisitos
+
+Na primeira etapa do Plano de Elicitação temos a consulta nas [Fontes de Informações](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informa%C3%A7%C3%A3o) onde cada integrante do time desenvolve sua própria compreensão do domínio da aplicação. Através dessa consulta é possível visualizar como é a interação entre os usuários e a plataforma. Usar a pré-rastreabilidade feita com os RichPicture e a Argumentação é importante não só nessa etapa do planejamento mas também nas seguintes. Então, é necessário que a equipe sempre deixe registrado e documentado qualquer resquício importante para o projeto.  
+A segunda etapa é composta de duas técnicas a Observação e o Brainstorming onde o objetivo é interagir com os Stakeholders e manter registrado todas as ideias e experiências que tenham a ver com a aplicação, com isso será possível ter uma noção dos requisitos e desenvolver ainda mais a compreensão do domínio. 
+Na terceira etapa o uso do Questionário e Entrevistas são os pontos principais. O objetivo é a obtenção de dados e algo palpável para que o time possa trabalhar, além da resolução de conflitos que alguns requisitos podem apresentar durante o envolvimento dos Stakeholders, essas técnicas ajudam a estruturar os requisitos de maneira organizada.
+
