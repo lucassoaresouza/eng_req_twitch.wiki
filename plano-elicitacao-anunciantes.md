@@ -53,6 +53,8 @@ Mesmo com o sistema dividido a equipe continuará a se reunir para discutir o qu
 Caso a equipe não valide o relatório de funcionalidades será aberto mais um ciclo a partir da primeira etapa novamente e o que foi discutido no primeiro ciclo
 será guardado visando a Pré-Rastreabilidade.
 
-Caso a equipe valide o relatório de funcionalidades a equipe utilizará da técnica MoSCoW para a priorização de tais funcionalidades do sistema.
+Caso a equipe valide o relatório de funcionalidades:
+
+* Quinta Etapa: A equipe utilizará da técnica MoSCoW para a priorização de tais funcionalidades do sistema.
 
 
