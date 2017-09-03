@@ -1,3 +1,8 @@
+
+1 - [Plano de Elicitação de Requisitos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o#1-plano-de-elicita%C3%A7%C3%A3o-de-requisitos)<br>
+1.2 - [Técnicas utilizadas](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o#11-t%C3%A9cnicas-utilizadas)<br>
+1.3 - [Ilustração do Plano de Elicitação]()
+
 ## 1. Plano de Elicitação de Requisitos
 
 Na primeira etapa do Plano de Elicitação temos a consulta nas [Fontes de Informações](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informa%C3%A7%C3%A3o) onde cada integrante do time desenvolve sua própria compreensão do domínio da aplicação. Através dessa consulta é possível visualizar como é a interação entre os usuários e a plataforma. Usar a pré-rastreabilidade feita com os RichPicture e a Argumentação é importante não só nessa etapa do planejamento mas também nas seguintes. Então, é necessário que a equipe sempre deixe registrado e documentado qualquer resquício importante para o projeto.  
