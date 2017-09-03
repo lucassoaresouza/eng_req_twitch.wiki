@@ -25,9 +25,7 @@
 # Plano de Elicitação de Requisitos
 
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
-* [Plano de Elicitação: Streamers]()
-* [Plano de Elicitação: Telespectadores]()
-* [Plano de Elicitação: Anunciantes](https://github.com/lucassoaresouza/eng_req_twitch/wiki/plano-elicitacao-anunciantes)
+* [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 
 ----------------------------------------
 # Atas de Reunião
