@@ -20,7 +20,7 @@ Assim sendo o Atores/Usuários deste subsistema são os anunciantes.
 
 ### Universo de Informação e Outras Fontes de Informação:
 
-1. [Progra de Parceiros Twitch Tv](https://help.twitch.tv/customer/pt_br/portal/topics/301854-programa-de-parceiros/articles)
+1. [Programa de Parceiros Twitch Tv](https://help.twitch.tv/customer/pt_br/portal/topics/301854-programa-de-parceiros/articles)
 2. [Programa de Afiliados Twitch Tv](https://help.twitch.tv/customer/pt_br/portal/topics/1070347-programa-de-afiliados/articles)
 
 ## Para Coleta de Fatos
@@ -56,5 +56,3 @@ será guardado visando a Pré-Rastreabilidade.
 Caso a equipe valide o relatório de funcionalidades:
 
 * Quinta Etapa: A equipe utilizará da técnica MoSCoW para a priorização de tais funcionalidades do sistema.
-
-
