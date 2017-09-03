@@ -8,3 +8,12 @@ Na terceira etapa o uso do **Questionário** a **Entrevistas** e a **Introspecç
 A **Etnografia** é uma técnica que estará presente em todas as etapas do Plano de Elicitação, através dela pode-se compreender melhor os requisitos sociais e organizacionais, ou seja, entender a cultura que está presente na plataforma. Na quarta etapa será feita a priorização de requisitos e com ela usaremos a técnica **MOSCOW**, as categorias dessa técnicas são dividias em em "Must have", "Should have", "Could have" e "Won’t Have for Now". Isso facilitará na escolha de quais requisitos deverão ter importância melhor, melhorando o escopo do projeto.
 
 No fim das etapas temos a validação dos requisitos, onde a equipe decide se os requisitos escolhidos estão completos e consistentes com tudo que foi feito e se há concordância entre eles e os Stakeholders. Não havendo uma validão o processo segue de forma cíclica onde tudo recomeça novamente para uma nova validação.
+
+## 1.1 Técnicas Utilizadas
+* Etnografia
+* Observação
+* Brainstorming
+* Entrevista
+* Questionário
+* Introspecção
+* MOSCOW
