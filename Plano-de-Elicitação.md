@@ -18,7 +18,7 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 * Etnografia
 * Observação
 * Brainstorming
-* Entrevista
+* [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * Questionário
 * Introspecção
 * MOSCOW
