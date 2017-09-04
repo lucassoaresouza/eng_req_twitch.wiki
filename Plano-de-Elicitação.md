@@ -22,3 +22,9 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 * Questionário
 * Introspecção
 * MOSCOW
+
+## 1.3 Ilustração do Plano de Elicitação
+
+![Plano de Elicitação](https://s26.postimg.org/5rdejwurb/PLANO.jpg)
+
+[Clique aqui](https://s26.postimg.org/5rdejwurb/PLANO.jpg) para ampliar a imagem
