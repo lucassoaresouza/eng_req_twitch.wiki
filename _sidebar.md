@@ -26,6 +26,13 @@
 
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 * [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
+  * Etnografia
+  * Observação
+  * Brainstorming
+  * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
+  * Questionário
+  * Introspecção
+  * MOSCOW
 
 ----------------------------------------
 # Atas de Reunião
