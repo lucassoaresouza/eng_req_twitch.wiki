@@ -1,5 +1,7 @@
 # Lucas 
 
+![1](https://s26.postimg.org/y0dl3pgjt/argumentacao_lucas_soares_souza_140151257.jpg)
+[Clique aqui](https://s26.postimg.org/y0dl3pgjt/argumentacao_lucas_soares_souza_140151257.jpg) para ampliar a imagem
 
 # Stéfane
 
