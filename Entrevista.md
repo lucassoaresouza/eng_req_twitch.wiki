@@ -14,7 +14,7 @@ Conhecer os aspectos que motiva e justifica a utilização do sistema. Conhecer 
 ## Data
 
 ## Questões
-* Quais motivos o levaram a realizar stremers?
+* Quais motivos o levaram a realizar stream?
 * Como você conheceu a twitch?
 * Descreva qual o fluxo de passos que você utiliza para iniciar uma stream.
 * Em relação à pergunta anterior o  que pode dar errado e como é tratado?
