@@ -14,6 +14,8 @@
 
 # Emanoel
 
+![1](https://s26.postimg.org/88j2alyux/argumenta_o2.png)
+[Clique aqui](https://s26.postimg.org/88j2alyux/argumenta_o2.png) para ampliar a imagem
 
 # Vinícius
 
