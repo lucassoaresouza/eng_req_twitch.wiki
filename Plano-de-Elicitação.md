@@ -15,7 +15,7 @@ A **Etnografia** é uma técnica que estará presente em todas as etapas do Plan
 No fim das etapas temos a validação dos requisitos, onde a equipe decide se os requisitos escolhidos estão completos e consistentes com tudo que foi feito e se há concordância entre eles e os Stakeholders. Não havendo uma validão o processo segue de forma cíclica onde tudo recomeça novamente para uma nova validação.
 
 ## 1.1 Técnicas Utilizadas
-* Etnografia
+* [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
 * Observação
 * Brainstorming
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
