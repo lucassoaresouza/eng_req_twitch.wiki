@@ -20,3 +20,7 @@
 
 # Vinícius
 
+[![rich2.jpg](https://s20.postimg.org/aodq7ghfh/rich2.jpg)](https://postimg.org/image/h22tapmbd/)
+
+[Clique aqui](https://s20.postimg.org/aodq7ghfh/rich2.jpg) para ampliar a imagem
+
