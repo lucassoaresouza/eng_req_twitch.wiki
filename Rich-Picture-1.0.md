@@ -17,4 +17,6 @@
 
 
 # Vinícius
+[![rich1.jpg](https://s20.postimg.org/6dz2bvccd/rich1.jpg)](https://postimg.org/image/6qqgi1um1/)
 
+[Clique aqui](https://s20.postimg.org/6dz2bvccd/rich1.jpg) para ampliar a imagem
