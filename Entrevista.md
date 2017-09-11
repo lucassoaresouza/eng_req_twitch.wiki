@@ -22,5 +22,8 @@ Conhecer os aspectos que motiva e justifica a utilização do sistema. Conhecer 
 você realiza?
 * Durante o decorrer da stream, quais as formas de interação você tem com o telespectador?
 
+## Entrevistas
+[Entrevista01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
+
 
 
