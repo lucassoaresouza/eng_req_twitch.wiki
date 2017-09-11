@@ -3,6 +3,8 @@
 
 # Stéfane
 
+![1](https://i.imgur.com/A6xfgyK.png)
+[Clique aqui](https://i.imgur.com/A6xfgyK.png) para ampliar a imagem
 
 # Mateus
 
