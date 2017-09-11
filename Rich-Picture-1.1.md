@@ -11,6 +11,9 @@
 
 # Stéfane
 
+![1](https://i.imgur.com/NwbUXht.png)
+
+[Clique aqui](https://i.imgur.com/NwbUXht.png) para ampliar a imagem
 
 # Mateus
 [![unnamed.jpg](https://s26.postimg.org/9ip5qt5hl/unnamed.jpg)](https://postimg.org/image/95xrkmn7p/)
