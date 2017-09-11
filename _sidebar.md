@@ -30,7 +30,7 @@
   * Observação
   * Brainstorming
   * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
-  * Questionário
+  * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
   * Introspecção
   * MOSCOW
 
