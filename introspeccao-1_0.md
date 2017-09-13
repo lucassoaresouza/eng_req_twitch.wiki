@@ -15,25 +15,25 @@ Tentar visualizar o que os anunciantes de produtos desejam fazer dentro da Twitc
 A equipe realizou a introspecção respondendo algumas perguntas que seriam feitas diretamente para anunciantes.
 Tais perguntas eram:
 
-1 - A TwitchTv serve como meio de propaganda?  
-2 - Como divulgar produtos via TwitchTv?  
-3 - Como dar visibilidade as propagandas dentro da Twitch?  
-4 - Quais seriam os momentos onde eu poderia divulgar os meus produtos?  
-5 - ** "Patrocinar" um streamer seria uma boa ideia? **
+1. A TwitchTv serve como meio de propaganda?  
+2. Como divulgar produtos via TwitchTv?  
+3. Como dar visibilidade as propagandas dentro da Twitch?  
+4. Quais seriam os momentos onde eu poderia divulgar os meus produtos?    
+5. "Patrocinar" um streamer seria uma boa ideia?  
 
-Respostas:
+Respostas:  
 
 1 - Como a TwitchTv transmite stream para diversos usuários ela serve sim como meio de propaganda.
-Podendo, inclusive, atingir nichos específicos como fãs de e-sport e gamers.
+Podendo, inclusive, atingir nichos específicos como fãs de e-sport e gamers.  
 
-2 - Poderia divulgar durante transmições de stream, banners e pop-ups dentro do site.
+2 - Poderia divulgar durante transmições de stream, banners e pop-ups dentro do site.  
 
 3 - Para evitar ferramentas como AdBlock acredito que a melhor maneira de dar visibilidade as propagandas é gravando-as e as transmitindo
-dentro da própria stream. Assim a propaganda teria mais visibilidade e dificilmente seria ignorada.
+dentro da própria stream. Assim a propaganda teria mais visibilidade e dificilmente seria ignorada.  
 
-4 - Durante a transmição de streams, com banners nas telas de pesquisa de streams, durante a transmissão de campeonatos de e-sport e etc.
+4 - Durante a transmição de streams, com banners nas telas de pesquisa de streams, durante a transmissão de campeonatos de e-sport e etc.  
 
 5 - Caso o streamer transmita streams que atinjam o público alvo da minha empresa com toda certeza uma parceria com ele poderia fazer com que
-eu divulgue ainda mais os meus produtos.
+eu divulgue ainda mais os meus produtos.  
 
 
