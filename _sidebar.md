@@ -26,13 +26,13 @@
 
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 * [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
-  * [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
-  * Observação
-  * Brainstorming
-  * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
-  * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
-  * [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
-  * MoSCoW
+* [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
+* [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)
+* Brainstorming
+* [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
+* [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
+* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
+* MoSCoW
 
 ----------------------------------------
 # Atas de Reunião
