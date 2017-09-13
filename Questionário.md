@@ -1,20 +1,16 @@
 ## Questionário
-
+A técnica do questionário foi aplicada dentro do Perfil de Telespectadores da Twitch.
 ## Resultados
 <p align="center"> 
 <img src="https://i.imgur.com/MnE81bT.png">
 </p>
 
 <p align="center"> 
-<img src="https://i.imgur.com/MnE81bT.png">
+<img src="https://i.imgur.com/V0wnaG1.png">
 </p>
 
 <p align="center"> 
 <img src="https://i.imgur.com/UIGfXDU.png">
-</p>
-
-<p align="center"> 
-<img src="https://i.imgur.com/MnE81bT.png">
 </p>
 
 <p align="center"> 
@@ -55,4 +51,8 @@
 
 <p align="center"> 
 <img src="https://i.imgur.com/TOqE04f.png">
+</p>
+
+<p align="center"> 
+<img src="https://i.imgur.com/HlTd383.png">
 </p>
