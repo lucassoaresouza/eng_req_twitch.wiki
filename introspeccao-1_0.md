@@ -21,7 +21,7 @@ Tais perguntas eram:
 4. Quais seriam os momentos onde eu poderia divulgar os meus produtos?    
 5. "Patrocinar" um streamer seria uma boa ideia?  
 
-Respostas:  
+**Respostas**:  
 
 1 - Como a TwitchTv transmite stream para diversos usuários ela serve sim como meio de propaganda.
 Podendo, inclusive, atingir nichos específicos como fãs de e-sport e gamers.  
