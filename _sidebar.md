@@ -22,7 +22,7 @@
 * [Argumentação 1.1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Argumenta%C3%A7%C3%A3o-1.1)
 
 ---------------------------------------
-# Plano de Elicitação de Requisitos
+# Plano de Elicitação de Requisitos 1.0
 
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 * [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
@@ -31,8 +31,8 @@
   * Brainstorming
   * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
   * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
-  * Introspecção
-  * MOSCOW
+  * [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
+  * MoSCoW
 
 ----------------------------------------
 # Atas de Reunião
