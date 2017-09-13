@@ -15,11 +15,11 @@ Tentar visualizar o que os anunciantes de produtos desejam fazer dentro da Twitc
 A equipe realizou a introspecção respondendo algumas perguntas que seriam feitas diretamente para anunciantes.
 Tais perguntas eram:
 
-1 - A TwitchTv serve como meio de propaganda?
-2 - Como divulgar produtos via TwitchTv?
-3 - Como dar visibilidade as propagandas dentro da Twitch?
-4 - Quais seriam os momentos onde eu poderia divulgar os meus produtos?
-5 - "Patrocinar" um streamer seria uma boa ideia?
+1 - A TwitchTv serve como meio de propaganda?  
+2 - Como divulgar produtos via TwitchTv?  
+3 - Como dar visibilidade as propagandas dentro da Twitch?  
+4 - Quais seriam os momentos onde eu poderia divulgar os meus produtos?  
+5 - ** "Patrocinar" um streamer seria uma boa ideia? **
 
 Respostas:
 
