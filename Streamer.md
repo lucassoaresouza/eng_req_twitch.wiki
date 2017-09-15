@@ -1,4 +1,7 @@
-# Streamer
+1. Streamer
+2. Persona
 
-## Descrição
+## 1. Streamer
 É um tipo de usuário que utiliza um sistema para transmitir vídeos em tempo real.
+
+## 2. Persona
