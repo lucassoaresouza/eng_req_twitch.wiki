@@ -17,7 +17,7 @@
 
 * Este caso de uso se inicia quando o administrador acessa as Configurações.
 1. O sistema exibe a tela com os formulários de Editar Perfil. **[RN01]**
-2. O usuário inseri no formulário a opção que deseja editar. **[FA01, FA02, FA03]**
+2. O usuário inseri no formulário a opção que deseja editar. **[FA01, FA02, FA03, FA04]**
 3. O usuário clica em Salvar Alterações
 4. O caso de uso é encerrado. 
 
@@ -29,24 +29,29 @@
 
 **[FA02] - Inserir e-mail**
 1. No passo 2 do fluxo principal, o usuário deseja mudar apenas o e-mail.
-3. O usuário preenche o novo e-mail. **[FE01]**
+3. O usuário preenche o novo e-mail. **[FE02]**
 4. O usuário vai para o passo 3 do fluxo principal.
 
 **[FA03] - Inserir Biografia**
 1. No passo 2 do fluxo principal, o usuário deseja mudar apenas a biografia.
-3. O usuário preenche o nova biografia. **[FE01]**
+3. O usuário preenche o nova biografia. **[FE03]**
 4. O usuário vai para o passo 3 do fluxo principal. 
 
 **[FA04] - Inserir todos os dados**
 1. No passo 2 do fluxo principal, o usuário deseja mudar todos os dados do formulário.
-3. O usuário preenche todos os dados. **[FE01]**
+3. O usuário preenche todos os dados. **[FE01, FE02, FE03]**
 4. O usuário vai para o passo 3 do fluxo principal. 
 
 #### 4.3 Fluxo de Exceção
 
-**[FE01] - Dados Inválidos**
-1. No passo 2 do fluxo principal, selecionando a opção **[FA01]** ou **[FA02]** se o sistema identificar algum dado inválido é exibida uma mensagem de erro e retorna para a página de cadastro ou edição. 
-2. O sistema retorna para o passo 2 do fluxo principal.
+**[FE01] - Nome de usuário existente ou inválido**
+1. No passo 2 do fluxo principal, inserindo a opção **[FA01]** ou **[FA04]** se o sistema identificar que o usuário inseriu algum nome de usuário já existente ou que ultrapasse o máximo de caracteres permitido é exibida uma mensagem de erro alertando o que deve ser modificado. 
+
+**[FE02] - E-mail existente ou inválido**
+1. No passo 2 do fluxo principal, inserindo a opção **[FA02]** ou **[FA04]** se o sistema identificar que o usuário inseriu um e-mail já existente ou que ultrapasse o máximo de caracteres permitido é exibida uma mensagem de erro alertando o que deve ser modificado. 
+
+**[FE03] - Biografia inválida**
+1. No passo 2 do fluxo principal, inserindo a opção **[FA03]** ou **[FA04]** se o sistema identificar que o usuário inseriu uma biografia que ultrapasse o máximo de caracteres permitido é exibida uma mensagem de erro alertando o que deve ser modificado. 
 
 ### 5. Regra de Negócio
 
