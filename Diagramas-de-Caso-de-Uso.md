@@ -1,4 +1,4 @@
-UC01 - Editar Perfil 
+## UC01 - Editar Perfil 
 
 Caso de Uso feito de acordo com o cenário editar perfil 
 
@@ -6,7 +6,7 @@ Caso de Uso feito de acordo com o cenário editar perfil
 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
 
-UC02 - Adicionar Amigo
+## UC02 - Adicionar Amigo
 
 Caso de Uso feito de acordo com o cenário adicionar amigo
 
