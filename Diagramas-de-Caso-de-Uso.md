@@ -14,6 +14,14 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
+## UC03 - Transmitir Dados
+
+Caso de Uso feito de acordo com o cenário transmitir dados e obter streankey
+
+![Diagrama de Casos de Uso](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+[Clique aqui para visualizar melhor a imagem.](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+
+
 ## UC04 - Inscrever-se em um Canal
 
 Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
