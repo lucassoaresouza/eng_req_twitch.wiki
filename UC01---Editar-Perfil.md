@@ -15,7 +15,7 @@
 
 #### 4.1 Fluxo Principal
 
-* Este caso de uso se inicia quando o administrador acessa as Configurações.
+* Este caso de uso se inicia quando o usuário acessa as Configurações.
 1. O sistema exibe a tela com os formulários de Editar Perfil. **[RN01]**
 2. O usuário inseri no formulário a opção que deseja editar. **[FA01, FA02, FA03, FA04]**
 3. O usuário clica em Salvar Alterações
