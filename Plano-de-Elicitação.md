@@ -21,6 +21,7 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * Questionário
 * Introspecção
+* [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
 * MOSCOW
 
 ## 1.3 Ilustração do Plano de Elicitação
