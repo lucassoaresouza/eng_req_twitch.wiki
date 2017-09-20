@@ -5,3 +5,11 @@ Caso de Uso feito de acordo com o cenário editar perfil
 ![Diagrama de Casos de Uso](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
+
+UC02 - Adicionar Amigo
+
+Caso de Uso feito de acordo com o cenário adicionar amigo
+
+![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
+
+[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
