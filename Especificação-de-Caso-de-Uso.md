@@ -1,3 +1,5 @@
 * [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil) 
 * [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)
 * [UC04 - Inscrever-se em um Canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC04--Inscrever-se-em-um-canal)  
+* [UCx - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)
+* [UCx - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal)
