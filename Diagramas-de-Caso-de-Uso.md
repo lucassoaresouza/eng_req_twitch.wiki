@@ -13,3 +13,11 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 ![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
+
+## UC04 - Inscrever-se em um Canal
+
+Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
+
+![Diagrama de Casos de Uso](https://postimg.org/image/fxh2n37r9/)
+[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/fxh2n37r9/)
+
