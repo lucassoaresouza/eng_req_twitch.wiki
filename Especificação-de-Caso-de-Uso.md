@@ -5,3 +5,4 @@
 * [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)
 * [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal)  
 * [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)
+* [UC08 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCX---Assistir-canal)
