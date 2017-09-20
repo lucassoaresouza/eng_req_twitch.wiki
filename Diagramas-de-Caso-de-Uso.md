@@ -34,7 +34,7 @@ Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
 
 Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 
-![Diagrama de Casos de Uso](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg) 
+![Diagrama de Casos de Uso](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg) 
  
-[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)  
+[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)  
 
