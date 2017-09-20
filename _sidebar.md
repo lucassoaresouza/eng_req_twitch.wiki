@@ -42,7 +42,7 @@
 * [Léxicos]()
 * [Diagrama de Caso de Uso]()
 * [Especificação de Caso de Uso]()
-* [Especificação Suplementar]()
+* [Especificação Suplementar](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
 
 ----------------------------------------
 # Atas de Reunião
