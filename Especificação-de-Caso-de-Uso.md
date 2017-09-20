@@ -1,2 +1,2 @@
 * [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil)
-* [UC04 - Inscrever-se em um Canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02--Inscrever-se-em-um-canal)  
+* [UC04 - Inscrever-se em um Canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC04--Inscrever-se-em-um-canal)  
