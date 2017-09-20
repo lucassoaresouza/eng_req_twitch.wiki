@@ -24,7 +24,7 @@
 #### 4.2 Fluxo de Exceção
 
 **[FE01] - Nome de usuário existente ou inválido**
-1. No passo 1 do fluxo principal, quando o usuário inseri o nome de usuário na pesquisa se o sistema identificar que o usuário inseriu algum nome de usuário não existente é exibida uma mensagem de que o usuário não axiste. 
+1. No passo 1 do fluxo principal, quando o usuário inseri o nome de usuário na pesquisa se o sistema identificar que o usuário inseriu algum nome de usuário não existente é exibida uma mensagem de que o usuário não existe. 
 
 ### 6. Pós-condição
 
