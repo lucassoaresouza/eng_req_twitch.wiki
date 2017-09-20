@@ -1,0 +1,37 @@
+## Elicitação de Requisito - Observação Participativa
+
+A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, onde o engenheiro de requisitos passa a agir como um determinado usuário para entender suas necessidades e funcionalidades.
+Aqui a observação participativa será utilizada para o levantamento dos requisitos do ator streamer da TwitchTv.
+
+## Tipo de Usuário/Ator
+Streamer
+
+## Objetivos
+
+Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a twitch.
+
+## Observação Participativa
+
+#  **Iniciar uma stream**
+
+1 - Passo: Instação do software "Open broadcaster software"<br>
+2 - Passo: Com o software aberto, é necessário definir a chave de transmissão, o modo de transmissão e o serviço de streaming.<br>
+3 - Passo: Obtendo a stream key, foi necessário abrir a aplicação da twitch em www.twitch.tv<br>
+4 - Passo: Criar conta twitch<br>
+5 - Passo: Logar em sua conta twitch<br>
+6 - Passo: Abrir painel de controle<br>
+7 - Passo: Entrar em configurações<br>
+8 - Passo: Clicar em chave de transmissão<br>
+9 - Passo: Copiar streamkey<br>
+10 - Passo: Dentro do 'OBS', clicar em definições<br>
+11 - Passo: Clicar em Definições de stream<br>
+12 - Passo: Setar modo->Transmissão Ao vivo, Setar ServiçodeStreaming->Twitch, Setar PlayPath/Streamkey->Chave de transmissão obtida no passo 8. As demais configurações de streaming são setadas como default pelo software.<br>
+13 - Passo: Aplicar as alterações de definições.<br>
+14 - Passo: Clicar em Iniciar Stream.<br>
+
+# **Moderar chat**
+
+1 - Passo: Logar em sua conta twitch<br>
+2 - Passo: Abrir canal<br>
+3 - Passo: Clicando na engrenagem localizada a baixo do chat, aparece as ferramentas de moderador<br>
+4 - Passo: Clicando no nickname de um usuario no chat, e escolhando a opção "definir moderador"<br>
