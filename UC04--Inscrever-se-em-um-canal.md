@@ -1,4 +1,4 @@
-## UC02 - Inscrever-se em um canal
+## UC04 - Inscrever-se em um canal
 
 ### 1. Descrição
 
