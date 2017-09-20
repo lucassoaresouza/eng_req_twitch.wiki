@@ -39,4 +39,4 @@
 
 ### 6. Pós-condição
 
-* Não se aplica.
+1. O usuário é inscrito no canal.
