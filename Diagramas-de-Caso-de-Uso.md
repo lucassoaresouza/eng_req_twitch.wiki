@@ -52,4 +52,6 @@ Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
  
 [Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/giCpGHt.jpg)  
 
+## UCx - Assistir canal
 
+[![assistircanal.jpg](https://s26.postimg.org/64a72opwp/assistircanal.jpg)]
