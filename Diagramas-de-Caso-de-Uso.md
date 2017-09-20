@@ -18,6 +18,7 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 
 Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
 
-![Diagrama de Casos de Uso](https://postimg.org/image/fxh2n37r9/)
-[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/fxh2n37r9/)
+![Diagrama de Casos de Uso](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg) 
+ 
+[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)  
 
