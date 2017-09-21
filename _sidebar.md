@@ -1,5 +1,3 @@
-![logo](https://i.imgur.com/lclUU5U.png)
-
 * [Início](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
 ***
 
