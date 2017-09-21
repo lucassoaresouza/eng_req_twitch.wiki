@@ -24,7 +24,7 @@
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
 * [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
-* [Observação participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
+* [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
 * MoSCoW
 
 ----------------------------------------
@@ -35,6 +35,12 @@
 * [Especificação de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
   * [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso)
 * [Especificação Suplementar]()
+
+***
+# Análise
+
+***
+# Pós-Rastreabilidade
 
 ***
 ## Atas de Reunião
