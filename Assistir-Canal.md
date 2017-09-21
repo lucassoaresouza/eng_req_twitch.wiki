@@ -22,10 +22,10 @@ O caso de uso é destinado ao usuário que deseja assistir um canal da Twitch.
 
 ### 6. Fluxo de Exceção
 
-[FE01] - O player de vídeo der problema
+[FE01] - O player de vídeo encontra um erro.
 1. Usuário está assistindo o canal
-2. O player desse canal da problema.
-3. O Usuário recarrega ou sai da página
+2. O player desse canal encontra um erro.
+3. O Usuário recarrega ou sai da página.
 
 
 ### 7. Pós-Condição
