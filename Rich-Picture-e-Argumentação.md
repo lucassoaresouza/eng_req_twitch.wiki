@@ -1,6 +1,5 @@
-# Rich Picture e Argumentação
-
-<justify>O Módulo II da matéria de Requisitos de Software foi Pré-Rastreabilidade e nesse foram produzidos Rich Pictures e Argumentações que foram evoluídos de acordo com a dinâmicas. 
+### Rich Picture e Argumentação
+O Módulo II da matéria de Requisitos de Software foi Pré-Rastreabilidade e nesse foram produzidos Rich Pictures e Argumentações que foram evoluídos de acordo com a dinâmicas. 
 
 ## Rich Picture
 
