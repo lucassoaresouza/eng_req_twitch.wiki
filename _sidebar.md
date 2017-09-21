@@ -9,7 +9,7 @@
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 ***
 ## Atas de Reunião
-*[Ata 1]()
+* [Ata 1]()
 ----------------------------------------
 # Pré-rastreabilidade
 
