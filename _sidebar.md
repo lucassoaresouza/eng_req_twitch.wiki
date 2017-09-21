@@ -1,12 +1,14 @@
-# Seja Bem-vindo!
+![logo](https://i.imgur.com/lclUU5U.png)
 
-[Home](./Home)
-
----------------------------------------
+* [Início](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
+***
 
 ## Twitch.tv
 
 * [Sobre a Twitch](https://www.twitch.tv/p/about/)<br>
+* [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
+***
+## Atas de Reunião
 
 ----------------------------------------
 # Pré-rastreabilidade
@@ -22,10 +24,10 @@
 * [Argumentação 1.1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Argumenta%C3%A7%C3%A3o-1.1)
 
 ---------------------------------------
-# Plano de Elicitação de Requisitos 1.0
-
-* [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
+# Plano de Elicitação de Requisitos
 * [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
+
+### Técnicas Aplicadas
 * [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
 * [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)
 * Brainstorming
@@ -40,9 +42,7 @@
 
 * [Cenários]()
 * [Léxicos]()
-* [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso)
-* [Especificação de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
-* [Especificação Suplementar]()
 
-----------------------------------------
-# Atas de Reunião
+* [Especificação de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
+  * [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso)
+* [Especificação Suplementar]()
