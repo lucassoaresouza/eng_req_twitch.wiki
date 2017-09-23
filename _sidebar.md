@@ -33,7 +33,7 @@
 * [Léxicos]()
 * [Especificação de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
   * [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso)
-* [Especificação Suplementar]()
+* [Especificação Suplementar](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ***
 # Análise
