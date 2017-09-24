@@ -43,3 +43,11 @@
 | Requisito | Descrição |
 |-----------|--------------------------------------------------|
 | [RU01](https://help.twitch.tv/customer/pt_br/portal/articles/659095-comandos-de-modera%C3%A7%C3%A3o-de-chat) | O sistema deve possuir atalhos. |
+
+## 4. Confiabilidade
+
+### 4.1 Requisitos de Confiabilidade
+
+| Requisito | Descrição |
+|-----------|--------------------------------------------------|
+| [RC01](https://www.twitch.tv/p/legal/privacy-policy/) | O sistema deve assegurar a privacidade dos dados dos usuários. |
