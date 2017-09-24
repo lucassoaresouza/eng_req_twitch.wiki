@@ -3,12 +3,17 @@
 A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, onde o engenheiro de requisitos passa a agir como um determinado usuário para entender suas necessidades e funcionalidades.
 Aqui a observação participativa será utilizada para o levantamento dos requisitos do ator streamer da TwitchTv.
 
+
 ## Tipo de Usuário/Ator
 Streamer
 
 ## Objetivos
 
 Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a twitch.
+
+## Referência
+
+[Twitch.tv](https://help.twitch.tv/customer/pt_br/portal/articles)
 
 ## Observação Participativa
 
