@@ -27,3 +27,4 @@
 
 ### 1.4 Referências
 * [Twitch.tv](https://go.twitch.tv/)
+* [Help.Twitch](https://help.twitch.tv/customer/pt_br/portal/articles)
