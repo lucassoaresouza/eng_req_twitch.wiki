@@ -11,7 +11,7 @@ Streamer
 
 Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a twitch.
 
-## Referência
+## Referências
 
 [Twitch.tv](https://help.twitch.tv/customer/pt_br/portal/articles)
 
