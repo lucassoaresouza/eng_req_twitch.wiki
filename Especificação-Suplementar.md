@@ -28,3 +28,18 @@
 ### 1.4 Referências
 * [Twitch.tv](https://go.twitch.tv/)
 * [Help.Twitch](https://help.twitch.tv/customer/pt_br/portal/articles)
+
+## 2. Funcionalidade
+
+### 2.1 Requisitos Funcionais
+
+| Requisito | Descrição |
+|-----------|--------------------------------------------------|
+
+## 3. Usabilidade
+
+### 3.1 Requisitos de Usabilidade
+
+| Requisito | Descrição |
+|-----------|--------------------------------------------------|
+| [RU01](https://help.twitch.tv/customer/pt_br/portal/articles/659095-comandos-de-modera%C3%A7%C3%A3o-de-chat) | O sistema deve possuir atalhos. |
