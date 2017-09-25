@@ -61,7 +61,7 @@
 | Requisito | Descrição |
 |-----------|--------------------------------------------------|
 | [RD01]() | O sistema deve permitir que o chat consiga ser usado pelo maior número de pessoas simultaneamente. |
-| [RD02]() | O sistema deve permitir que a stream consiga ser visualizada pelo maior número de pessoas simultaneamente.|
+| [RD02](https://www.reddit.com/r/Twitch/comments/2xa024/what_is_the_record_for_most_concurrent_views_on/) | O sistema deve permitir que a stream consiga ser visualizada pelo maior número de pessoas simultaneamente.|
 | [RD03](https://discuss.dev.twitch.tv/t/max-messages-per-user-channel-ip/6321) | O sistema deve permitir no máximo 20 mensagens/comandos a cada 30 segundos por um usuário no chat.|
 | [RD04](https://discuss.dev.twitch.tv/t/max-messages-per-user-channel-ip/6321) | O sistema deve permitir no máximo 100 mensagens/comandos a cada 30 segundos por moderadores no chat.|
 
