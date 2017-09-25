@@ -35,8 +35,16 @@
 
 ### 2.1 Requisitos Funcionais
 
-| Requisito | Descrição |
-|-----------|--------------------------------------------------|
+| Requisito | Descrição | Requisito Não Funcional |
+|-----------|--------------------------------------------------| ------------------- |
+| [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil)  | Descrição | 
+| [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)  | Descrição |
+| [UC05 - Fazer Login na TwitchTv](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC05--Login-na-TwitchTv) | Descrição |
+| [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)    | Descrição |
+| [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal) | Descrição |[RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) |
+| [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | Descrição |
+| [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | Descrição |
+| [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)  | Descrição |
 
 ## 3. Usabilidade
 
