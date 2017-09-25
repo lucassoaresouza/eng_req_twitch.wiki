@@ -1,6 +1,8 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  24/09/2017    |  0.1  |  Início do documento, tópico Introdução    | Stéfane Souza |
+|  25/09/2017    |  0.2  |  Requisitos de Desempenho    | Taynara Carvalho |
+
 
 ----
 ## Índice
