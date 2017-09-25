@@ -64,7 +64,7 @@
 | [RD02](https://www.reddit.com/r/Twitch/comments/2xa024/what_is_the_record_for_most_concurrent_views_on/) | O sistema deve permitir que a stream consiga ser visualizada pelo maior número de pessoas simultaneamente.|
 | [RD03](https://discuss.dev.twitch.tv/t/max-messages-per-user-channel-ip/6321) | O sistema deve permitir no máximo 20 mensagens/comandos a cada 30 segundos por um usuário no chat.|
 | [RD04](https://discuss.dev.twitch.tv/t/max-messages-per-user-channel-ip/6321) | O sistema deve permitir no máximo 100 mensagens/comandos a cada 30 segundos por moderadores no chat.|
-| [RD05](https://help.twitch.tv/customer/portal/articles/1262922-open-broadcaster-software#GeneralSettings) | O sistema deve permitir que a resolução da stream seja de 240p, 360p, 480p, 720p e 1080p.|
+| [RD05](https://help.twitch.tv/customer/portal/articles/1262922-open-broadcaster-software#GeneralSettings) | O sistema deve permitir que a resolução da stream seja de 240p, 360p, 480p, 720p ou 1080p.|
 
 ## 5. Suportabilidade
 ### 5.1 Requisitos de Suportabilidade
