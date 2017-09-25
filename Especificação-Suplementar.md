@@ -54,9 +54,9 @@
 |-----------|--------------------------------------------------|
 | [RC01](https://www.twitch.tv/p/legal/privacy-policy/) | O sistema deve assegurar a privacidade dos dados dos usuários. |
 
-## 4. Desempenho
+## 5. Desempenho
 
-### 4.1 Requisitos de Desempenho
+### 5.1 Requisitos de Desempenho
 
 | Requisito | Descrição |
 |-----------|--------------------------------------------------|
