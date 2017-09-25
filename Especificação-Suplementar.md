@@ -60,6 +60,6 @@
 
 | Requisito | Descrição |
 |-----------|--------------------------------------------------|
-| [RD01]() | O sistema deve permitir que o chat consiga ser utilizado pelo maior número de pessoas possível. |
-| [RD02]() | O sistema deve permitir que a stream consiga ser visualizada pelo maior número de pessoas possível |
+| [RD01]() | O sistema deve permitir que o chat consiga ser utilizado pelo maior número de pessoas simultaneamente. |
+| [RD02]() | O sistema deve permitir que a stream consiga ser visualizada pelo maior número de pessoas simultaneamente.|
 
