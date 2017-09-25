@@ -1,7 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  24/09/2017    |  0.1  |  Início do documento, tópico Introdução    | Stéfane Souza |
-|  25/09/2017    |  0.2  |  Requisitos de Desempenho    | Taynara Carvalho |
+|  25/09/2017    |  0.2  |  Requisitos de Desempenho e Suportabilidade | Taynara Carvalho |
 
 
 ----
@@ -35,14 +35,14 @@
 
 ### 2.1 Requisitos Funcionais
 
-| Requisito | Descrição | Requisito Não Funcional |
+| Requisito Funcionais | Descrição | Requisito Não Funcionais |
 |-----------|--------------------------------------------------| ------------------- |
 | [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil)  | Descrição | 
 | [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)  | Descrição |
 | [UC05 - Fazer Login na TwitchTv](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC05--Login-na-TwitchTv) | Descrição |
 | [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)    | Descrição |
 | [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal) | Descrição |[RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) |
-| [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | Descrição |
+| [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | Descrição | [RD07](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário adicione no máximo 500 amigos.|
 | [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | Descrição |
 | [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)  | Descrição |
 
@@ -74,6 +74,7 @@
 | [RD04](https://discuss.dev.twitch.tv/t/max-messages-per-user-channel-ip/6321) | O sistema deve permitir no máximo 100 mensagens/comandos a cada 30 segundos por moderadores no chat.|
 | [RD05](https://help.twitch.tv/customer/portal/articles/1262922-open-broadcaster-software#GeneralSettings) | O sistema deve permitir que a resolução da stream seja de 240p, 360p, 480p, 720p ou 1080p.|
 | [RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário siga no máximo 2000 canais.|
+| [RD07](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário adicione no máximo 500 amigos.|
 
 ## 5. Suportabilidade
 ### 5.1 Requisitos de Suportabilidade
