@@ -4,6 +4,7 @@
 |  27/09/2017    |  0.2  |  Correção nas US07 até US12 | Mateus V. Roriz |
 |  27/09/2017    |  0.3 |  Corrigindo algumas histórias e fazendo novas histórias | Taynara Carvalho |
 |  27/09/2017    |  0.4  |  Fazendo novas histórias | Emanoel Belchior |
+| 27/09/2017     |  0.5 | Adição do campo "Prioridade" | Lucas S. Souza |
 
 ----
 
@@ -28,9 +29,9 @@
 | EP03 | [US15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US15-Transmitir-Stream-em-um-Canal) | Transmitir Stream em um Canal |  Não iniciada | Alta |
 | EP03 | [US16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US16-Parar-Trasmi%C3%A7%C3%A3o-de-Stream-em-um-Canal) | Parar Trasmição de Stream em um Canal |  Não iniciada | Média |
 | EP03 | [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal) | Editar Stream em um Canal |  Não iniciada | Média |
-| EPXX | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada | Alta |
+| - | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada | Alta |
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada | Média |
-| EPXX | US20 | Assistir Stream em um Canal |  Não iniciada | Alta |
+| - | US20 | Assistir Stream em um Canal |  Não iniciada | Alta |
 | EP04 | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) | Conversar via Chat da Stream |  Não iniciada | Alta |
 | EP04 | [US22]() | - |  Não iniciada | - |
 | EP04 | [US23]() | - |  Não iniciada | - |
