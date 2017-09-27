@@ -59,7 +59,7 @@
 | [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)    | O sistema deverá permitir que o usuário se cadastre respondendo o formulário de cadastro |
 | [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal) | O sistema deverá permitir que um usuário cadastrado siga um canal |[RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) |
 | [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | O sistema deverá permitir que um usuário faça uma conexão de amizade com um outro usuário cadastrado | [RD07](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário adicione no máximo 500 amigos.|
-| [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | O sistema deverá permitir que um usuário (cadastrado ou não) possa assisitr a transmição de stream |
+| [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | O sistema deverá permitir que um usuário (cadastrado ou não) possa assisitr a transmição de stream |[RD05](https://help.twitch.tv/customer/portal/articles/1262922-open-broadcaster-software#GeneralSettings)|
 | [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)  | O sistema deverá permitir que o streamer edite o nome da sua stream |
 
 ## 3. Usabilidade
