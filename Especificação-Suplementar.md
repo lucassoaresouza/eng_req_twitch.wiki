@@ -16,7 +16,7 @@
 [2. Funcionalidade](#2-funcionalidade)    
 &nbsp;&nbsp;[2.1. Requisitos Funcionais](#21-requisitos-funcionais)    
 [3. Usabilidade](#3-usabilidade)      
-&nbsp;&nbsp;[3.1. Requisitos de Funcionalidade](#31-requisitos-de-funcionalidade)   
+&nbsp;&nbsp;[3.1. Requisitos de Funcionalidade](#31-requisitos-de-usabilidade)   
 [4. Confiabilidade](#4-confiabilidade)     
 &nbsp;&nbsp;[4.1. Requisitos de Confiabilidade](#41-requisitos-de-confiabilidade)   
 [5. Desempenho](#5-desempenho)      
