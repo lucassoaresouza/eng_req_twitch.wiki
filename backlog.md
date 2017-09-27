@@ -19,7 +19,7 @@
 | EP02 | US09 | Deletar Canal de Stream |  Não iniciada |
 | EP02 | [US10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US10--Inscrever-se-em-um-Canal-de-Stream) | Inscrever-se em um Canal de Stream |  Não iniciada |
 | EP02 | [US11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US11--Seguir-Canal-de-Stream)| Seguir Canal de Stream |  Não iniciada |
-| EP03 | US12 | Gerar Stream Key para Transmição de Stream em um Canal |  Não iniciada |
+| EP03 | US12 | Gerar Stream Key para Transmissão de Stream em um Canal |  Não iniciada |
 | EP03 | US13 | Fazer Conexão da Stream com o OBS |  Não iniciada |
 | EP03 | US14 | Iniciar Stream em um Canal |  Não iniciada |
 | EP03 | US15 | Transmitir Stream em um Canal |  Não iniciada |
@@ -33,5 +33,5 @@
 | EP04 | US23 | Ler Mensagens no Chat da Stream |  Não iniciada |
 | EP04 | US24 | Trocar Mensagens entre Usuários no Chat da Stream |  Não iniciada |
 | EP04 | US25 | Eleger Moderador de Chat da Stream |  Não iniciada |
-| EP04 | US26 | Banir Usuário de Chat da Stream |  Não iniciada |
+| EP04 | [US26](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US26-Banir-Usu%C3%A1rio-de-Chat-da-Stream) | Banir Usuário de Chat da Stream |  Não iniciada |
 
