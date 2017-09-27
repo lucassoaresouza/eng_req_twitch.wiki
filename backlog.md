@@ -1,6 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  26/09/2017    |  0.1  |  Início do documento, US01 até US27 | Lucas S. Souza |
+|  27/09/2017    |  0.2  |  Corrigindo algumas histórias e US08 | Taynara Carvalho |
 
 ----
 
