@@ -1,0 +1,13 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  26/09/2017    |  0.1  |  Início do documento | Lucas S. Souza |
+
+----
+
+| US06 | Login de Usuário                                                   |
+|------|-------------------------------------------------------------|
+| Tipo | Funcional |
+| Eu como | Usuário |
+| Desejo | poder fazer um login seguro no site |
+| Pois | pois assim posso manter minhas informações seguras |
+| Comentario |  O login deve ser feito informando email e senha ou utilizando o login do facebook |
