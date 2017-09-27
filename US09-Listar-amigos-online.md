@@ -1,0 +1,15 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  27/09/2017    |  0.1  |  Início do documento | Taynara Carvalho |
+
+----
+
+| US09 | Listar amigos online                                              |
+|------|-------------------------------------------------------------|
+| Tipo | Funcional |
+| Eu como | Usuário |
+| Desejo | ver todos amigos que estão online |
+| Pois | pois assim posso me comunicar com ele |
+| Comentario |  O Usuário pode ver os amigos online na aba de "Amigos online" que se encontra na página inicial do site após logar.|
+
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
