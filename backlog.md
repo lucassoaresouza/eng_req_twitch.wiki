@@ -19,7 +19,7 @@
 | EP02 | US09 | Deletar Canal de Stream |  Não iniciada |
 | EP02 | [US10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US10--Inscrever-se-em-um-Canal-de-Stream) | Inscrever-se em um Canal de Stream |  Não iniciada |
 | EP02 | [US11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US11--Seguir-Canal-de-Stream)| Seguir Canal de Stream |  Não iniciada |
-| EP03 | US12 | Gerar Stream Key para Transmição de Stream em um Canal |  Não iniciada |
+| EP03 | US12 | Gerar Stream Key para Transmissão de Stream em um Canal |  Não iniciada |
 | EP03 | US13 | Fazer Conexão da Stream com o OBS |  Não iniciada |
 | EP03 | US14 | Iniciar Stream em um Canal |  Não iniciada |
 | EP03 | US15 | Transmitir Stream em um Canal |  Não iniciada |
