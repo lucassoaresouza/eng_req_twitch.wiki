@@ -13,11 +13,11 @@
 | Épico | História de Usuário | Nome | Status | Prioridade |
 |------|------|--------------------|------------------|----------|
 | - | [US01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US01--Visualizar-Home-da-TwitchTv) | Visualizar Home da TwitchTv |  Não iniciada | Alta |
-| EP01 | [US02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US02--Cadastro-de-Usuario) | Cadastrar Usuário |  Não iniciada | Alta |
+| EP01 | [US02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US02--Cadastro-de-Usuario) | Cadastrar Usuário |  Não iniciada | Média |
 | EP01 | [US03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US03--Visualizar-Usuario) | Visualizar Usuário |  Não iniciada | Média |
-| EP01 | [US04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US04--Deletar-Usuario) | Deletar Usuário |  Não iniciada | Média |
+| EP01 | [US04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US04--Deletar-Usuario) | Deletar Usuário |  Não iniciada | Baixa |
 | EP01 | [US05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US05--Editar-Usuario) | Editar Perfil de Usuário |  Não iniciada | Média |
-| EP01 | [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario) | Login de Usuário |  Não iniciada | Alta |
+| EP01 | [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario) | Login de Usuário |  Não iniciada | Média |
 | EP04 | [US07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US07--Adicionar-Amigos)| Adicionar amigos |  Não iniciada | Alta |
 | EP02 | [US08](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US08---Listar-canais-por-jogo) | Listar Canais por jogo|  Não iniciada | Média |
 | EP04 | [US09](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US09-Listar-amigos-online) | Listar amigos online |  Não iniciada | Média |
