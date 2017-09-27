@@ -30,7 +30,7 @@
 | EPXX | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada |
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada |
 | EPXX | US20 | Assistir Stream em um Canal |  Não iniciada |
-| EP04 | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) Conversar via chat |  Não iniciada |
+| EP04 | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) | Conversar via chat |  Não iniciada |
 | EP04 | [US22]() | - |  Não iniciada |
 | EP04 | [US23]() | - |  Não iniciada |
 | EP04 | [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | Trocar Mensagens entre Usuários no Chat da Stream |  Não iniciada |
