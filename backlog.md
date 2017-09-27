@@ -2,6 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  26/09/2017    |  0.1  |  Início do documento, US01 até US27 | Lucas S. Souza |
 |  27/09/2017    |  0.2  |  Corrigindo algumas histórias e fazendo novas histórias | Taynara Carvalho |
+|  27/09/2017    |  0.3  |  Fazendo novas histórias | Emanoel Belchior |
 
 ----
 
@@ -29,7 +30,7 @@
 | EPXX | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada |
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada |
 | EPXX | US20 | Assistir Stream em um Canal |  Não iniciada |
-| EP04 | US21 | Conversar via chat |  Não iniciada |
+| EP04 | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) Conversar via chat |  Não iniciada |
 | EP04 | [US22]() | - |  Não iniciada |
 | EP04 | [US23]() | - |  Não iniciada |
 | EP04 | [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | Trocar Mensagens entre Usuários no Chat da Stream |  Não iniciada |
