@@ -1,10 +1,10 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  26/09/2017    |  0.1  |  Início do documento, US01 até US27 | Lucas S. Souza |
+|  26/09/2017    |  0.1  |  Início do documento, EP01 até EP04 | Lucas S. Souza |
 
 ----
 
-## Epicos do Projeto
+## Épicos do Projeto
 
 | Épico | Descrição |
 |---------|---------------------------------------------------------|
