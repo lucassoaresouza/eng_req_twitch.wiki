@@ -9,7 +9,7 @@
 | Tipo | Funcional |
 | Eu como | Streamer |
 | Desejo | poder iniciar uma stream |
-| Pois | assim poderei transmitir conteúdo aos telespectadores   |
+| Pois | assim poderei iniciar transmissão de conteúdo aos telespectadores   |
 | Comentário |  O conteúdo transmitido é áudio-visual|
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
