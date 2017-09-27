@@ -22,7 +22,7 @@
 | EP03 | [US12](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US12--Gerar-Stream-Key-para-Transmiss%C3%A3o-de-Stream-em-um-Canal)| Gerar Stream Key para Transmissão de Stream em um Canal |  Não iniciada |
 | EP03 | [US13](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US13-Fazer-Conex%C3%A3o-da-Stream-com-o-OBS) | Fazer Conexão da Stream com o OBS |  Não iniciada |
 | EP03 | [US14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US14-Iniciar-Stream-em-um-Canal) | Iniciar Stream em um Canal |  Não iniciada |
-| EP03 | US15 | Transmitir Stream em um Canal |  Não iniciada |
+| EP03 | [US15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US15-Transmitir-Stream-em-um-Canal) | Transmitir Stream em um Canal |  Não iniciada |
 | EP03 | [US16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US16-Parar-Trasmi%C3%A7%C3%A3o-de-Stream-em-um-Canal) | Parar Trasmição de Stream em um Canal |  Não iniciada |
 | EP03 | US17 | Editar Stream em um Canal |  Não iniciada |
 | EPXX | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada |
