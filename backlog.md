@@ -7,7 +7,7 @@
 ## Backlog do Projeto
 
 | História de Usuário | Nome | Status |
-|---------------------|--------------------|------------------|      
+|------|--------------------|------------------|      
 | US01 | Visualizar Home da TwitchTv |  Não inciada |
 | US02 | Cadastrar Usuário |  Não inciada |
 | US03 | Visualizar Usuário |  Não inciada |
