@@ -12,7 +12,7 @@ US03 - Visualizar Usuário
 US04 - Deletar Usuário  
 US05 - Editar Perfil de Usuário  
 US06 - Login de Usuário  
-US07 - Amizade Entre Usuários    
+US07 - Adicionar amigos 
 US08 - Criar Canal de Stream  
 US09 - Listar Canal de Stream  
 US10 - Deletar Canal de Stream  
