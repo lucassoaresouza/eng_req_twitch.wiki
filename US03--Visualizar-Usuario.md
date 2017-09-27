@@ -1,0 +1,14 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  26/09/2017    |  0.1  |  Início do documento | Lucas S. Souza |
+
+----
+
+| US03 | Visualizar Usuário                                                   |
+|------|-------------------------------------------------------------|
+| Tipo | Funcional |
+| Eu como | Usuário |
+| Desejo | visualizar minhas informações de usuário |
+| Pois | assim posso saber se elas estão atuais ou não |
+| Comentario | |
+

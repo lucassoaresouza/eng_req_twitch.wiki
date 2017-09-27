@@ -10,6 +10,7 @@
 | Eu como | Usuário |
 | Desejo | me cadastrar no site da TwitchTv |
 | Pois | assim posso aproveitar de todas as funcionalidades gratuitas do sistema |
+| Comentario | |
 
 
 

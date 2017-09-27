@@ -1,0 +1,13 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  26/09/2017    |  0.1  |  Início do documento | Lucas S. Souza |
+
+----
+
+| US03 | Deletar Usuário                                                   |
+|------|-------------------------------------------------------------|
+| Tipo | Funcional |
+| Eu como | Usuário |
+| Desejo | poder deletar minha conta de usuário |
+| Pois | assim quando eu não quiser mais fazer parte do sistema poderei apagar minha conta |
+| Comentario | |
