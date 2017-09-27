@@ -27,7 +27,7 @@
 | EP03 | [US16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US16-Parar-Trasmi%C3%A7%C3%A3o-de-Stream-em-um-Canal) | Parar Trasmição de Stream em um Canal |  Não iniciada |
 | EP03 | [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal) | Editar Stream em um Canal |  Não iniciada |
 | EPXX | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada |
-| EPXX | US19 | Pararar de Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada |
+| - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada |
 | EPXX | US20 | Assistir Stream em um Canal |  Não iniciada |
 | EP04 | US21 | Criar Chat na Stream |  Não iniciada |
 | EP04 | [US22]() | Enviar Mensagens no Chat da Stream |  Não iniciada |
