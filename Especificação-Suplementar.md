@@ -2,7 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  24/09/2017    |  0.1  |  Início do documento, tópico Introdução    | Stéfane Souza |
 |  25/09/2017    |  0.2  |  Requisitos de Desempenho e Suportabilidade | Taynara Carvalho |
-|  26/09/2017    |  0.3  |  Adição das descrições dos casos de uso | Taynara Carvalho |
+|  26/09/2017    |  0.3  |  Adição das descrições dos casos de uso e criação do indice | Taynara Carvalho |
 
 
 ----
