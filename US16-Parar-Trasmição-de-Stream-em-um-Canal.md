@@ -4,7 +4,7 @@
 
 ----
 
-| US16 | Iniciar Stream em um Canal                                                |
+| US16 | Parar Trasmição de Stream em um Canal                                                |
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
 | Eu como | Streamer |
