@@ -15,7 +15,7 @@
 | EP01 | [US04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US04--Deletar-Usuario) | Deletar Usuário |  Não iniciada |
 | EP01 | [US05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US05--Editar-Usuario) | Editar Perfil de Usuário |  Não iniciada |
 | EP01 | [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario) | Login de Usuário |  Não iniciada |
-| EPXX | [US07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US07--Adicionar-Amigos)| Adicionar amigos |  Não iniciada |
+| EP04 | [US07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US07--Adicionar-Amigos)| Adicionar amigos |  Não iniciada |
 | EP02 | [US08](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US08---Listar-canais-por-jogo) | Listar Canais por jogo|  Não iniciada |
 | EP04 | [US09](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US09-Listar-amigos-online) | Listar amigos online |  Não iniciada |
 | EP02 | [US10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US10--Inscrever-se-em-um-Canal-de-Stream) | Inscrever-se em um Canal de Stream |  Não iniciada |
