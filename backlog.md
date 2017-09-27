@@ -9,7 +9,7 @@
 
 | Épico | História de Usuário | Nome | Status |
 |------|------|--------------------|------------------|
-| EPXX | [US01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US01--Visualizar-Home-da-TwitchTv) | Visualizar Home da TwitchTv |  Não iniciada |
+| - | [US01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US01--Visualizar-Home-da-TwitchTv) | Visualizar Home da TwitchTv |  Não iniciada |
 | EP01 | [US02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US02--Cadastro-de-Usuario) | Cadastrar Usuário |  Não iniciada |
 | EP01 | [US03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US03--Visualizar-Usuario) | Visualizar Usuário |  Não iniciada |
 | EP01 | [US04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US04--Deletar-Usuario) | Deletar Usuário |  Não iniciada |
