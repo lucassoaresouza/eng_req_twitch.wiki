@@ -8,7 +8,7 @@
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
 | Eu como | Usuário |
-| Desejo | enviar e receber mensagens |
+| Desejo | enviar e receber mensagens privadas |
 | Pois | conversar com outros usuários |
 | Comentário |  |
 
