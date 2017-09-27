@@ -8,7 +8,7 @@
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
 | Eu como | Usuário |
-| Desejo | me inscrever em um canal de stream |
+| Desejo | poder me inscrever em um canal de stream |
 | Pois | pois assim posso me inscrever nos canais de meu interesse |
 | Comentario |  O Usuário pode se inscrever em canais de stream procurando pelo canal que deseja inscrever-se clicando no botão Inscreve-se e pagar a taxa de $5 para completar a inscrição|
 
