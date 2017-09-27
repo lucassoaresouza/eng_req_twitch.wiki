@@ -17,8 +17,8 @@
 | EPXX | [US07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US07--Adicionar-Amigos)| Adicionar amigos |  Não inciada |
 | EP02 | US08 | Listar Canal de Stream |  Não inciada |
 | EP02 | US09 | Deletar Canal de Stream |  Não inciada |
-| EP02 | US10 | Inscrever-se em um Canal de Stream |  Não inciada |
-| EP02 | US11 | Seguir Canal de Stream |  Não inciada |
+| EP02 | [US10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US10--Inscrever-se-em-um-Canal-de-Stream) | Inscrever-se em um Canal de Stream |  Não inciada |
+| EP02 | [US11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US11--Seguir-Canal-de-Stream)| Seguir Canal de Stream |  Não inciada |
 | EP03 | US12 | Gerar Stream Key para Transmição de Stream em um Canal |  Não inciada |
 | EP03 | US13 | Fazer Conexão da Stream com o OBS |  Não inciada |
 | EP03 | US14 | Iniciar Stream em um Canal |  Não inciada |
