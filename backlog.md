@@ -32,6 +32,6 @@
 | EP04 | [US22]() | Enviar Mensagens no Chat da Stream |  Não iniciada |
 | EP04 | [US23]() | Ler Mensagens no Chat da Stream |  Não iniciada |
 | EP04 | [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | Trocar Mensagens entre Usuários no Chat da Stream |  Não iniciada |
-| EP04 | [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Eleger-Moderador-de-Chat-da-Stream) | Eleger Moderador de Chat da Stream |  Não iniciada |
+| EP04 | [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | Eleger Moderador de Chat da Stream |  Não iniciada |
 | EP04 | [US26](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US26-Banir-Usu%C3%A1rio-de-Chat-da-Stream) | Banir Usuário de Chat da Stream |  Não iniciada |
 
