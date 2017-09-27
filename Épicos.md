@@ -1,7 +1,8 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  26/09/2017    |  0.1  |  Início do documento, EP01 até EP04 | Lucas S. Souza |
-
+|  26/09/2017    |  0.2  |  EP4 | Taynara Carvalho |
+|  26/09/2017    |  0.3  |  EP5, EP6 | Stéfane Souza |
 ----
 
 ## Épicos do Projeto
