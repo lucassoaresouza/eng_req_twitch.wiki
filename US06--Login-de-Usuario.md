@@ -11,3 +11,5 @@
 | Desejo | poder fazer um login seguro no site |
 | Pois | pois assim posso manter minhas informações seguras |
 | Comentario |  O login deve ser feito informando email e senha ou utilizando o login do facebook |
+
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
