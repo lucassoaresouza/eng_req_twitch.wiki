@@ -4,7 +4,7 @@
 
 ----
 
-| US26 | Eleger Moderador de Chat da Stream                                                   |
+| US25 | Eleger Moderador de Chat da Stream                                                   |
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
 | Eu como | Streamer |
