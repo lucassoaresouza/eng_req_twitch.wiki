@@ -38,7 +38,7 @@
 * Ágil
    * Histórias de Usuário
    * [Backlog](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
-   * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/epicos)
+   * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos)
 
 ***
 # Análise
