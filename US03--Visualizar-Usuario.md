@@ -12,3 +12,4 @@
 | Pois | assim posso saber se elas estão atuais ou não |
 | Comentario | |
 
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  

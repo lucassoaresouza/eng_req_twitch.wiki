@@ -12,5 +12,7 @@
 | Pois | assim posso aproveitar de todas as funcionalidades gratuitas do sistema |
 | Comentario | |
 
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
+
 
 
