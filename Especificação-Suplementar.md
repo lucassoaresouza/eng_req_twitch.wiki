@@ -98,3 +98,4 @@
 | Requisito | Descrição |
 |-----------|--------------------------------------------------|
 | [RS01](https://help.twitch.tv/customer/portal/articles/2489984-supported-browser-versions) | O sistema deverá operar nos navegadores Google Chrome, Mozilla Firefox,  Apple Safari,  Microsoft Edge e Internet Explorer 11, atualizados na última versão lançada. |
+| [RS02](https://help.twitch.tv/customer/en/portal/topics/301855-twitch-mobile-applications/articles) | O sistema deverá operar em iOS (a partir da versão 9.0) e Android por meio de um aplicativo ou em navegadores mobile. |
