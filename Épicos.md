@@ -12,3 +12,5 @@
 | EP02 | Eu como streamer desejo poder gerenciar meu canal de transmição de videos na TwitchTv para facilitar meu controle sobre ele |
 | EP03 | Eu como streamer desejo poder gerenciar as transmições de stream do meu canal porque isso facilitaria meu controle sobre elas |
 | EP04 | Eu como usuário cadastrado desejo poder interagir com outros usuários para que eu possa continuar logado na plataforma e assistir transmissões. |
+| EP5 | Eu, como usuário, desejo interagir com streamers para que eu possa acompanhar as atualizações do canal e receber novidades. |
+| EP6 | Eu, como usuário, desejo interagir com a plataforma Twitch mesmo sem ter algum tipo de registro ou conta. |
