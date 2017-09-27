@@ -19,12 +19,12 @@
 ### Técnicas Aplicadas
 * [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
 * [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)
-* Brainstorming
+* [Brainstorming]()
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
 * [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
 * [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
-* MoSCoW
+* [MoSCoW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
 
 ----------------------------------------
 # Modelagem de Requisitos
