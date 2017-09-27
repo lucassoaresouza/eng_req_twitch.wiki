@@ -1,7 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  26/09/2017    |  0.1  |  Início do documento, US01 até US27 | Lucas S. Souza |
-|  27/09/2017    |  0.2  |  Correção nas US07 até US12 | Mateus V.Roriz |
+|  27/09/2017    |  0.2  |  Correção nas US07 até US12 | Mateus V. Roriz |
 |  27/09/2017    |  0.3 |  Corrigindo algumas histórias e fazendo novas histórias | Taynara Carvalho |
 |  27/09/2017    |  0.4  |  Fazendo novas histórias | Emanoel Belchior |
 
