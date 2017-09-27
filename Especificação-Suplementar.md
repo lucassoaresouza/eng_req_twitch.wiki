@@ -2,12 +2,13 @@
 |------------|--------|-----------------------------|------------------|
 |  24/09/2017    |  0.1  |  Início do documento, tópico Introdução    | Stéfane Souza |
 |  25/09/2017    |  0.2  |  Requisitos de Desempenho e Suportabilidade | Taynara Carvalho |
+|  26/09/2017    |  0.3  |  Adição das descrições dos casos de uso | Taynara Carvalho |
 
 
 ----
 ## Índice
 
-1. Introdução
+[1. Introdução](#1-introdução)
 
 ----
 
@@ -16,7 +17,7 @@
 ### 1.1 Finalidade
 <p align ="justify"> Este documento tem como objetivo a identificação de requisitos da plataforma Twitch (uma plataforma de streaming como o foco em transmissão de jogos e também competições de e-sports) que não capturados diretamente pela especificação dos casos de uso. Entre eles requisitos não funcionais, requisitos legais e reguladores além de atributos de qualidade (usabilidade, confiabilidade, desempenho e suportabilidade).
 
-### 1.2 Escopo 
+### 1.2 Escopo
 <p align ="justify"> As especificações presentes no documento estão associadas ao site Twitch. Este projeto consiste na pesquisa, identificação e levantamento de requisitos da plataforma escolhida para a matéria de Requisitos de Software da UnB campus Gama (FGA).
 
 ### 1.3 Definições, Acrônimos e Abreviações
@@ -37,14 +38,14 @@
 
 | Requisito Funcionais | Descrição | Requisito Não Funcionais |
 |-----------|--------------------------------------------------| ------------------- |
-| [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil)  | Descrição | 
-| [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)  | Descrição |
-| [UC05 - Fazer Login na TwitchTv](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC05--Login-na-TwitchTv) | Descrição |
-| [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)    | Descrição |
-| [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal) | Descrição |[RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) |
-| [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | Descrição | [RD07](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário adicione no máximo 500 amigos.|
-| [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | Descrição |
-| [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)  | Descrição |
+| [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil)  | O sistema deverá permitir que  o usuário edite os seus dados em seu perfil como nome, email e senha |
+| [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)  | O sistema transmitirá os dados da stream do streamer a partir do software OBS |
+| [UC05 - Fazer Login na TwitchTv](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC05--Login-na-TwitchTv) | O sistema deverá permitir que o usuário acesse o sistema a partir de um login com email e senha ou acesso pelo facebook |
+| [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Cadastrar-na-Twitch)    | O sistema deverá permitir que o usuário se cadastre respondendo o formulário de cadastro |
+| [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UCx---Seguir-Canal) | O sistema deverá permitir que um usuário cadastrado siga um canal |[RD06](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) |
+| [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02---Adicionar-Amigo)  | O sistema deverá permitir que um usuário faça uma conexão de amizade com um outro usuário cadastrado | [RD07](https://blog.twitch.tv/on-channel-following-limits-33997332dd34) | O sistema deve permitir que um usuário adicione no máximo 500 amigos.|
+| [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Assistir-Canal)  | O sistema deverá permitir que um usuário (cadastrado ou não) possa assisitr a transmição de stream |
+| [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)  | O sistema deverá permitir que o streamer edite o nome da sua stream |
 
 ## 3. Usabilidade
 
