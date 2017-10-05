@@ -9,7 +9,7 @@
 | Tipo | Funcional |
 | Eu como | Usuário |
 | Desejo | seguir um canal de stream |
-| Pois | pois assim posso seguir os canais de meu interesse |
+| Pois | Assim posso receber informações e notificações de canais de meu interesse |
 | Comentario |  O Usuário pode seguir canais de stream procurando pelo canal que deseja seguir e clicar no botão Seguir |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
