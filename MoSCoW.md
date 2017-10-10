@@ -6,3 +6,4 @@ Esse documento foi baseado nos resultados obtidos das técnicas que foram utiliz
 |Visualizar Stream	| Inscrever em um Canal|Passar anúncios | Transmitir Excesso de anúncios|
 |Cadastrar no site	|Moderação do chat|Listar Canais recomendados| |
 |Chat| Notificações |Equipes| |
+| | | Hostear outros canais|
