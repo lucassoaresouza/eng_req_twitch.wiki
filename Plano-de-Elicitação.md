@@ -42,3 +42,4 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 
 ### Anunciante
 
+![Anunciante](http://oi64.tinypic.com/2ibn95w.jpg)
