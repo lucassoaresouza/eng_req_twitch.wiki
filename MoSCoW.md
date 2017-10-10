@@ -2,7 +2,7 @@ Esse documento foi baseado nos resultados obtidos das técnicas que foram utiliz
 
 |              **MUST**                |            **SHOULD**             |     **COULD** |     **WON'T** |
 |:-------------------------------:|:---------------------------:|:---------------------------:|:---------------------:|  
-|Transmissão de Stream	|Seguir um  canal|Adicionar amigos | |
-|Visualizar Stream	| Inscrever em um Canal|Passar anúncios |
-|Cadastrar no site	|
-|Chat|
+|Transmissão de Stream	|Seguir um  canal|Adicionar amigos |Sistema de Cheer |
+|Visualizar Stream	| Inscrever em um Canal|Passar anúncios | Transmitir Excesso de anúncios|
+|Cadastrar no site	|Moderação do chat|Listar Canais recomendados| |
+|Chat| Notificações |Equipes| |
