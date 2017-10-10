@@ -16,13 +16,13 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 
 ## 1.1 Técnicas Utilizadas
 * [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)
-* Observação
-* Brainstorming
+* [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)
+* [Brainstorming]()
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
-* Questionário
-* Introspecção
+* [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
+* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
 * [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
-* MOSCOW
+* [MoSCoW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
 
 ## 1.3 Ilustração do Plano de Elicitação
 
