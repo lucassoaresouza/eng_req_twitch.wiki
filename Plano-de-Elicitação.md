@@ -36,3 +36,9 @@ No fim das etapas temos a validação dos requisitos, onde a equipe decide se os
 
 ![Espectador](http://oi67.tinypic.com/ebcubc.jpg)
 
+### Streamer
+
+![Streamer](http://oi65.tinypic.com/2nb7t5i.jpg)
+
+### Anunciante
+
