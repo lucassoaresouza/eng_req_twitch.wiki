@@ -1,0 +1,15 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  11/10/2017    |  0.1  |  Início do documento | Emanoel Belchior E. de França |
+
+----
+
+| US23 | Definir atraso de envio de mensagem no chat                                                |
+|------|-------------------------------------------------------------|
+| Tipo | Funcional |
+| Eu como | Moderador |
+| Desejo | Implementar uma cadência no envio das mensagens|
+| Pois | desejo acabar com o flood |
+| Comentário |  |
+
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
