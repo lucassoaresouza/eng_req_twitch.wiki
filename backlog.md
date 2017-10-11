@@ -5,6 +5,7 @@
 |  27/09/2017    |  0.3 |  Corrigindo algumas histórias e fazendo novas histórias | Taynara Carvalho |
 |  27/09/2017    |  0.4  |  Fazendo novas histórias | Emanoel Belchior |
 | 27/09/2017     |  0.5 | Adição do campo "Prioridade" | Lucas S. Souza |
+| 11/10/2017     |  0.6 | Criando a US22 e US23 | Emanoel Belchior |
 
 ----
 
