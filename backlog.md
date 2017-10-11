@@ -33,8 +33,8 @@
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada | Média |
 | - | US20 | Assistir Stream em um Canal |  Não iniciada | Alta |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) | Conversar via Chat da Stream |  Não iniciada | Alta |
-| [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US22]() | - |  Não iniciada | - |
-| [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US23]() | - |  Não iniciada | - |
+| [EP02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US22](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US-22-Restringir-chat-para-assinantes) | Restringir chat para assinantes |  Não iniciada | Média |
+| [EP02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US23](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US23-Definir-atraso-de-envio-de-mensagem-no-chat) | Definir atraso de envio de mensagem no chat |  Não iniciada | Alta |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | Trocar Mensagens entre Usuários no Chat |  Não iniciada | Média |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | Eleger Moderador de Chat da Stream |  Não iniciada | Alta |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US26](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US26-Banir-Usu%C3%A1rio-de-Chat-da-Stream) | Banir Usuário de Chat da Stream |  Não iniciada | Média |
