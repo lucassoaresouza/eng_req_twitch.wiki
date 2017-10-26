@@ -5,9 +5,7 @@
 | L08 | espectador |
 |----------------|-----------------------------|
 | **Nome** | espectador |
-| **Noção** | Pessoa que assiste a transmissão em determidado [canal](). |
+| **Noção** | Pessoa que assiste a transmissão em determidado [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal). |
 | **Classificação** | sujeito |
-| **Impacto(s)** | O espectador assiste [stream]() feita pelo [streamer](). |
+| **Impacto(s)** | O espectador assiste [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) feita pelo [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer). |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

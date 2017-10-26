@@ -7,7 +7,5 @@
 | **Nome** | stream |
 | **Noção** | Transmissão ao vivo de determinado conteúdo |
 | **Classificação** | objeto |
-| **Impacto(s)** | A stream é feita pelo [streamer](). |
+| **Impacto(s)** | A stream é feita pelo [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer). |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

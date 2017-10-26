@@ -5,9 +5,7 @@
 | L13 | inscrito |
 |----------------|-----------------------------|
 | **Nome** | inscrito |
-| **Noção** | Pessoa que paga para ser parceiro de determinado [canal]() |
+| **Noção** | Pessoa que paga para ser parceiro de determinado [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) |
 | **Classificação** | sujeito |
-| **Impacto(s)** | Quando o [usuário]() se inscreve em um [canal]() torna-se um inscrito. |
+| **Impacto(s)** | Quando o [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) se inscreve em um [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) torna-se um inscrito. |
 | **Sinônimo(s)** | subscriber. |
-
-Obs => Falta fazer linkagem de alguns léxicos

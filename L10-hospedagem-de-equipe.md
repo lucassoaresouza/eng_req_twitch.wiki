@@ -7,7 +7,5 @@
 | **Nome** | hospedagem de equipe |
 | **Noção** | Hospedar automaticamente um canal aleatório da sua equipe quando não estiver ao-vivo |
 | **Classificação** | objeto |
-| **Impacto(s)** | Espectadores do [canal]() assistem a [stream]() do [canal]() hospedado. |
+| **Impacto(s)** | Espectadores do [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) assistem a [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) do [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) hospedado. |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

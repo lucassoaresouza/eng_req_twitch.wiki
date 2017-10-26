@@ -5,9 +5,7 @@
 | L23 | stremando |
 |----------------|-----------------------------|
 | **Nome** | stremando |
-| **Noção** | Quando um [stream]() está online fazendo transmissão. |
+| **Noção** | Quando um [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) está online fazendo transmissão. |
 | **Classificação** | verbo |
-| **Impacto(s)** | O [stream]() está stremando agora. |
+| **Impacto(s)** | O [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) está stremando agora. |
 | **Sinônimo(s)** | fazendo stream. |
-
-Obs => Falta fazer linkagem de alguns léxicos

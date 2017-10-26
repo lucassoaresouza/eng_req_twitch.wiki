@@ -7,7 +7,5 @@
 | **Nome** | streaming |
 | **Noção** | Tecnologia que envia informações multimídia, através da transferência de dados, utilizando redes de computadores, especialmente a Internet, e foi criada para tornar as conexões mais rápidas. |
 | **Classificação** | objeto |
-| **Impacto(s)** | A Twitch é uma plataforma de streaming onde os [usuários]() podem transmitir e assistir [stream](). |
+| **Impacto(s)** | A Twitch é uma plataforma de streaming onde os [usuários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) podem transmitir e assistir [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream). |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

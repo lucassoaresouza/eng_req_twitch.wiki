@@ -7,7 +7,5 @@
 | **Nome** | inscrição |
 | **Noção** | Parceria paga entre canal e usuário. |
 | **Classificação** | objeto |
-| **Impacto(s)** | O [usuário]() se torna [inscrito]() de um [canal]() de um [streamer]() |
+| **Impacto(s)** | O [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) se torna [inscrito](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L13-inscrito) de um [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) de um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer). |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

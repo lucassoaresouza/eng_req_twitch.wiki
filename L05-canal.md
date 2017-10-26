@@ -5,9 +5,7 @@
 | L05 | canal |
 |----------------|-----------------------------|
 | **Nome** | canal |
-| **Noção** | Meio onde é transmitido a [stream]() de um [streamer]() |
+| **Noção** | Meio onde é transmitido a [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) de um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) |
 | **Classificação** | objeto |
-| **Impacto(s)** | O [streamer]() faz [stream]() no seu canal da Twitch |
+| **Impacto(s)** | O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) faz [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) no seu canal da Twitch |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

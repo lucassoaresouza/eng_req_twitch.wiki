@@ -7,7 +7,5 @@
 | **Nome** | bits |
 | **Noção** | São emoticons animados evoluídos |
 | **Classificação** | objeto |
-| **Impacto(s)** | Os [espectadores]() compram e usam Bits para enviar [cheer]() |
+| **Impacto(s)** | Os [espectadores](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L08-espectador) compram e usam Bits para enviar [cheer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L06-cheer)  |
 | **Sinônimo(s)** | - |
-
-Obs => Falta fazer linkagem de alguns léxicos

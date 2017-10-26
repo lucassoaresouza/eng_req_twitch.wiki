@@ -5,9 +5,7 @@
 | L15 | obs |
 |----------------|-----------------------------|
 | **Nome** | obs |
-| **Noção** | Software que realiza a [streaming]() de dados |
+| **Noção** | Software que realiza a [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming) de dados |
 | **Classificação** | objeto |
-| **Impacto(s)** | O obs transfre dados de video/audio do [streamer]() para a plataforma twitch. |
+| **Impacto(s)** | O obs transfre dados de video/audio do [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) para a plataforma twitch. |
 | **Sinônimo(s)** | openbroadcastersoftware, broadcaster.|
-
-Obs => Falta fazer linkagem de alguns léxicos
