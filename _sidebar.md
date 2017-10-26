@@ -39,6 +39,10 @@
    * Histórias de Usuário
    * [Backlog](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
    * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos)
+* i*
+   * [Strategic Dependency Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SD)
+   * [Strategic Rationale Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SR)
+
 
 ***
 # Análise

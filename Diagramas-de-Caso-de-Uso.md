@@ -59,3 +59,8 @@ Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 ## UC10 - Mudar nome da stream
 ![mudarnnomestrream.png](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/jfozcncp1/)
+
+## UC11 - Moderar chat
+
+![Diagrama de Casos de Uso](https://s1.postimg.org/3ccqhb93nj/Casode_Uso_Modera_o.jpg)
+[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/7h8btf69q3/)

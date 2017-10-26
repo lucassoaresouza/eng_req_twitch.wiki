@@ -1,15 +1,15 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  27/09/2017    |  0.1  |  Início do documento | Emanoel Belchior E. de França |
+|  11/10/2017    |  0.1  |  Início do documento | Emanoel Belchior E. de França |
 
 ----
 
-| US25 | Eleger Moderador de Chat da Stream                                                   |
+| US22 | Restringir chat para assinantes                                                  |
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
-| Eu como | Streamer |
-| Desejo | adicionar um novo moderador ao chat |
-| Pois | desejo que um usuário tenha os privilégios de moderação |
-| Comentário |  o usuário necessita estar visualizando o chat para ganhar privilegio de moderação |
+| Eu como | Moderador |
+| Desejo | Restringir o envio de mensagem no chat |
+| Pois | desejo que o chat seja usado apenas por assinantes|
+| Comentário | Apenas assinantes com um determinado tempo de assinatura deve pode usar o chat |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
