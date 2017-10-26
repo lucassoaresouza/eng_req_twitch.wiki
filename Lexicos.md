@@ -9,24 +9,24 @@
 | [L03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) | **anuncio** |
 | [L04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L04-bits) | **bits** |
 | [L05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canalg) | **canal** |
-| [L06]() | **cheer** |
-| [L07]() | **cheering** |
-| [L08]() | **espectador** |
-| [L09]() | **hospedagem automática** |
-| [L10]() | **hospedagem de equipe** |
-| [L11]() | **hot list** |
-| [L12]() | **inscrição** |
-| [L13]() | **inscrito** |
-| [L14]() | **moderador** |
-| [L15]() | **obs** |
-| [L16]() | **pulse** |
-| [L17]() | **seguidor** |
-| [L18]() | **seguir** |
-| [L19]() | **stream** |
-| [L20]() | **streamer** |
-| [L21]() | **streaming** |
-| [L22]() | **streamkey** |
-| [L23]() | **stremando** |
-| [L24]() | **twitch prime** |
-| [L25]() | **vods** |
-| [L26]() | **apreensibilidade** |
+| [L06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L06-cheer) | **cheer** |
+| [L07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L07-cheering) | **cheering** |
+| [L08](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L08-espectador) | **espectador** |
+| [L09](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L09-hospedagem-automatica) | **hospedagem automática** |
+| [L10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L10-hospedagem-de-equipe) | **hospedagem de equipe** |
+| [L11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L11-hot-list) | **hot list** |
+| [L12](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L12-inscri%C3%A7%C3%A3o) | **inscrição** |
+| [L13](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L13-inscrito) | **inscrito** |
+| [L14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L14-moderador) | **moderador** |
+| [L15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L15-obs) | **obs** |
+| [L16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L16-pulse) | **pulse** |
+| [L17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L17-seguidor) | **seguidor** |
+| [L18](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L18-seguir) | **seguir** |
+| [L19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream) | **stream** |
+| [L20](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) | **streamer** |
+| [L21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming) | **streaming** |
+| [L22](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L22-streamkey) | **streamkey** |
+| [L23](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L23-streamando) | **stremando** |
+| [L24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L24-twitch-prime) | **twitch prime** |
+| [L25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L25-vods) | **vods** |
+| [L26](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L26-apreensibilidade) | **apreensibilidade** |
