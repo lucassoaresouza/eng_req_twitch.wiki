@@ -8,7 +8,7 @@
 | [L02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L02-anunciante) | **anunciante** |
 | [L03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) | **anuncio** |
 | [L04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L04-bits) | **bits** |
-| [L05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) | **canal** |
+| [L05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canalg) | **canal** |
 | [L06]() | **cheer** |
 | [L07]() | **cheering** |
 | [L08]() | **espectador** |
