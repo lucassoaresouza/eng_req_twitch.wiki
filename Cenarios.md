@@ -4,7 +4,7 @@
 
 | ID | Descrição |
 |-----|-----------------------------------------|
-| [C01]() | adicionar amigos |
+| [C01]() | **adicionar amigos** |
 | [C02]() | assistir um canal na twitch |
 | [C03]() | cadastro na twitch  |
 | [C04]() | editar perfil |
