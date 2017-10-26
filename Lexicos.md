@@ -1,14 +1,14 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  26/09/2017    |  0.1  |  Início do documento | Lucas S. Souza |
+|  26/10/2017    |  0.1  |  Início do documento | Lucas S. Souza |
 
 | ID | Descrição|
 |-----|-------------------|
 | [L01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) | **usuário** |
-| [L02]() | **anunciante** |
-| [L03]() | **anuncio** |
-| [L04]() | **bits** |
-| [L05]() | **canal** |
+| [L02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L02-anunciante) | **anunciante** |
+| [L03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) | **anuncio** |
+| [L04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L04-bits) | **bits** |
+| [L05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) | **canal** |
 | [L06]() | **cheer** |
 | [L07]() | **cheering** |
 | [L08]() | **espectador** |
