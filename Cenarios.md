@@ -14,8 +14,8 @@
 | [C08](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C08-login-na-twitch) | **login na twitch** |
 | [C09](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C09-moderar-chat) | **moderar chat** |
 | [C10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C10-mudar-titulo-da-stream) | **mudar titulo da stream** |
-| [C11]() | **obter streamkey** |
-| [C12]() | **seguir um canal** |
-| [C13]() | **transmitir dados** |
-| [C14]() | **usar o chat** |
-| [C15]() | **ver canais** |
+| [C11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C11-obter-streamkey) | **obter streamkey** |
+| [C12](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C12-seguir-um-canal) | **seguir um canal** |
+| [C13](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C13-transmitir-dados) | **transmitir dados** |
+| [C14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C14-usar-o-chat) | **usar o chat** |
+| [C15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C15-ver-canais) | **ver canais** |
