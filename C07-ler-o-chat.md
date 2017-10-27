@@ -10,24 +10,24 @@ Descrever como funciona a leitura do chat na Twitch.
 
 ### Contexto
 
-**Local** - Lugar com acesso à internet.
-**Tempo** - Qualquer hora.
-**Pré-condição** - Ter acesso ao site.
+**Local** - Lugar com acesso à internet.  
+**Tempo** - Qualquer hora.   
+**Pré-condição** - Ter acesso ao site.   
 
 ### Atores
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario)
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario)   
 
 ### Recursos
 
-Computador, internet, site, chat, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).
+Computador, internet, site, chat, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) deseja participar do chat e precisa de [cadastro na twitch]().
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) deseja participar do chat e precisa de [cadastro na twitch]().  
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site da Twitch;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe o [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) de sua preferência;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) lê as informações do chat.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site da Twitch;   
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe o [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) de sua preferência;   
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) lê as informações do chat.   
