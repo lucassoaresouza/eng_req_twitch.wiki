@@ -10,13 +10,13 @@ Descreve como o [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wik
 
 ### Contexto
 
-**Local** - Computador que está fazendo [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming)
-**Tempo** - Durante uma [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).
-**Pré-condição** - Estar realizando uma [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream).
+**Local** - Computador que está fazendo [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming)  
+**Tempo** - Durante uma [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).  
+**Pré-condição** - Estar realizando uma [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream).  
 
 ### Atores
 
-[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer)
+[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer)  
 
 ### Recursos
 
@@ -24,10 +24,10 @@ Computador que esteja a transmitir dados.
 
 ### Exceção
 
-[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) não deseja finalizar sua [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).
+[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) não deseja finalizar sua [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).  
 
 ### Episódios
 
-[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) seleciona a aba de seu aplicativo de transmissão(obs);
-[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) clica na opção "Parar [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream)";
-[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) interrompe sua [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).
+[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) seleciona a aba de seu aplicativo de transmissão(obs);  
+[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) clica na opção "Parar [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream)";  
+[streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) interrompe sua [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).  

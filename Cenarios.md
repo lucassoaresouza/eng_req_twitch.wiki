@@ -9,11 +9,11 @@
 | [C03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C03-cadastro-na-twitch) | **cadastro na twitch**  |
 | [C04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C04-editar-perfil) | **editar perfil** |
 | [C05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C05-inscrever--se-em-um-canal) | **inscrever-se em um canal** |
-| [C06]() | **interromper stream** |
-| [C07]() | **ler o chat** |
-| [C08]() | **login na twitch** |
-| [C09]() | **moderar chat** |
-| [C10]() | **mudar titulo da stream** |
+| [C06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C06-interromper-stream) | **interromper stream** |
+| [C07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C07-ler-o-chat) | **ler o chat** |
+| [C08](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C08-login-na-twitch) | **login na twitch** |
+| [C09](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C09-moderar-chat) | **moderar chat** |
+| [C10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C10-mudar-titulo-da-stream) | **mudar titulo da stream** |
 | [C11]() | **obter streamkey** |
 | [C12]() | **seguir um canal** |
 | [C13]() | **transmitir dados** |
