@@ -24,7 +24,7 @@ Computador, internet, site, chat, [canal](https://github.com/lucassoaresouza/eng
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) deseja participar do chat e precisa de [cadastro na twitch]().
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) deseja participar do chat e precisa de [cadastro na twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C03-cadastro-na-twitch).
 
 ### Episódios
 

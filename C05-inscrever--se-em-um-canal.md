@@ -29,7 +29,7 @@ Computador, acesso a internet, site, [canal](https://github.com/lucassoaresouza/
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) faz o [login na Twitch]();
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) faz o [login na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C08-login-na-twitch);
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe um [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) para assistir;
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe as opções de [inscrição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L12-inscri%C3%A7%C3%A3o);
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) seleciona o tipo de assinatura;

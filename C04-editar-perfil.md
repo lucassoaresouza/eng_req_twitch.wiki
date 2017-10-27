@@ -29,7 +29,7 @@ Computador, internet, site, perfil de cadastro.
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) faz o [login na Twitch]();
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) faz o [login na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C08-login-na-twitch);
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica na "seta para baixo" do lado de seu nome de [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario);
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica em "Configurações";
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) modifica o que achar necessário;
