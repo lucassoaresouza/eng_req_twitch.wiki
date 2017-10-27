@@ -10,9 +10,9 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Contexto
 
-**Local** - Lugar com acesso á internet.
-**Tempo** - Qualquer hora.
-**Pré-condição** - Acesso à internet e ao site.
+**Local** - Lugar com acesso á internet.  
+**Tempo** - Qualquer hora.  
+**Pré-condição** - Acesso à internet e ao site.  
 
 ### Atores
 
@@ -20,14 +20,14 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Recursos
 
-Computador, internet, site.
+Computador, internet, site.  
 
 ### Execução
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) pesquisa o [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) desejado e não o encontra.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) pesquisa o [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) desejado e não o encontra.  
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site da Twitch;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe um [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) de sua preferência;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) assiste o conteúdo escolhido.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site da Twitch;  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) escolhe um [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) de sua preferência;  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) assiste o conteúdo escolhido.  
