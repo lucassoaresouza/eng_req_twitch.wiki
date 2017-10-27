@@ -4,8 +4,8 @@
 
 | ID | Descrição |
 |-----|-----------------------------------------|
-| [C01]() | **adicionar amigos** |
-| [C02]() | **assistir um canal na twitch** |
+| [C01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C01-adicionar-amigos) | **adicionar amigos** |
+| [C02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C02-assistir-um-canal-na-twitch) | **assistir um canal na twitch** |
 | [C03]() | **cadastro na twitch**  |
 | [C04]() | **editar perfil** |
 | [C05]() | **inscrever-se em um canal** |
