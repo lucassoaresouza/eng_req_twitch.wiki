@@ -10,9 +10,9 @@ Descrever o processo de cadastro no site Twitch.
 
 ### Contexto
 
-**Local** - Lugar com acesso à internet.
-**Tempo** - Qualquer hora.
-**Pré-condição** - Ter internet.
+**Local** - Lugar com acesso à internet.  
+**Tempo** - Qualquer hora.  
+**Pré-condição** - Ter internet.  
 
 ### Atores
 
@@ -24,14 +24,14 @@ Computador, acesso a internet, site.
 
 ### Execução
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não confirma email ou conta do facebook.
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) apenar usa o site como um visitante.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não confirma email ou conta do facebook.  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) apenar usa o site como um visitante.  
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) entra no site;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no botão de "Cadastrar-se" no canto superior;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) insere os dados: [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario), senha, data de nascimento Ou clica em "Conectar-se com o Facebook";
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no captcha "Não sou um robô";
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) confirma ligação com sua conta no facebook ou confirmação de email;
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) cadastrado.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) entra no site;  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no botão de "Cadastrar-se" no canto superior;    
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) insere os dados: [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario), senha, data de nascimento Ou clica em "Conectar-se com o Facebook";  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no captcha "Não sou um robô";  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) confirma ligação com sua conta no facebook ou confirmação de email;  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) cadastrado.  
