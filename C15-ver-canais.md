@@ -10,9 +10,9 @@ Descrever como se visualiza um [canal](https://github.com/lucassoaresouza/eng_re
 
 ### Contexto
 
-**Local** - Lugar com acesso à internet.
-**Tempo** - Qualquer hora.
-**Pré-condição** - Ter acesso ao site.
+**Local** - Lugar com acesso à internet.  
+**Tempo** - Qualquer hora.  
+**Pré-condição** - Ter acesso ao site.  
 
 ### Atores
 
@@ -20,15 +20,15 @@ Descrever como se visualiza um [canal](https://github.com/lucassoaresouza/eng_re
 
 ### Recursos
 
-Computador, internet, site, perfil.
+Computador, internet, site, perfil.  
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar o perfil.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar o perfil.  
 
 ### Episódios
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site.
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica na barra de pesquisa na parte superior do site.
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) digita o nome do [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) desejado.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) acessa o site.  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica na barra de pesquisa na parte superior do site.  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) digita o nome do [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) clica no [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal) desejado.  
