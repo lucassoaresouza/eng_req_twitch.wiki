@@ -6,14 +6,14 @@
 
 ## Preparação
 
-- NFR: Impactos incompletos, classificação de importância para certos softgol.
+- NFR: Alguns NFRs estavam sem classificação de priorização. Encontrou-se softgoals para aumentar a especificação de cada requisito não funcional.
 
 
 ## Reunião de Inspeção
-Individualmente cada pessoa fez elaborou a correção dos defeitos encontrados e verificação do que foi apontado como erro.
+Em reunião foi decidido que para cada NFR a pessoa deve elaborar a correção dos defeitos encontrados e verificação do que foi apontado como erro.
  
 ## Retrabalho
-Os membros do grupo identificaram os erros e a correção foi realizada e publicada. 
+Os membros do grupo especifico de cada NFR identificaram os erros e a correção foi realizada e publicada. 
 
 ## Acompanhamento
 Todos os erros encontrados foram corrigidos. 
