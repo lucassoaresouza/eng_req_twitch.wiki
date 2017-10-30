@@ -11,5 +11,6 @@
 | Desejo | poder adicionar amigos no site |
 | Pois | pois assim posso manter contato com meus amigos |
 | Comentario |  O Usuário deve adicionar amigos procurando pelo nome de usuário deles na barra de adicionar amigos e selecionando o ícone de adição |
+| Dependência |  US07 Adicionar Amigos depende de Login de usuário [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
