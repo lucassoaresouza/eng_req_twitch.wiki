@@ -10,19 +10,122 @@
 ----
 # Cronograma
 * Sprint 0:
-   * Duração:
+   * Duração: 1 semana.
 
 | História de Usuário | Prioridade |
 |---------------------|--------------|
-| US01 Página Inicial Twitch | 1 |
-| US01 Página Inicial Twitch | 1 |
-| US01 Página Inicial Twitch | 1 |
+| US01 Página Inicial Twitch | Alta |
+| US02 Cadastrar Usuário | Alta |
+| US03 Visualizar Usuário | Média |
+| US06 Login Usuário | Média |
 
-* Critérios de Aceitação 
-   * US00
+### Critérios de Aceitação 
+* US01
+   * Deve ser responsivo.
+   * Deve ser das cores oficiais da logo: roxo.
+   * Apresentar conteúdo importante.
 
-   * US01
+* US02
+   * Deve validar ter campos obrigatórios.
+   * Apresentar mensagem de erro em caso de falta de dados ou dados incorretos.
+   * Cadastrar com a conta da Twitch e com o Facebook.
 
+* US04
+   * Deve ter opção de login com a conta da Twitch.
+   * Login com o Facebook.
+
+* Sprint 1:
+   * Duração: 2 semanas.
+
+| História de Usuário | Prioridade |
+|---------------------|--------------|
+| US04 Deletar Usuário | Baixa |
+| US05 Editar Perfil de Usuário | Média |
+| US08 Listar Canais por Jogo | Média |
+| US10 Inscrever-se em um canal de stream | Alta |
+| US07 Adicionar amigos | Média |
+| US09 Listar amigos online | Média |
+
+### Critérios de Aceitação 
+* US04
+   * Exibir mensagem de confirmação ao clica no botão de deletar.
+
+* US05
+   * Deve validar ter campos obrigatórios.
+   * Apresentar mensagem de erro em caso de falta de dados ou dados incorretos.
+
+* US08
+   * Listar por categoria e gênero.
+   
+* US10
+   * Mensagem de confirmação para se inscrever no canal.
+   * Ter mais de uma opção de pagamento.
+
+* US07 e US09
+   * Ter ícones padrão para melhor identificação.
+   * Ícones das cores oficiais. 
+
+* Sprint 2:
+   * Duração: 2 semanas.
+
+| História de Usuário | Prioridade |
+|---------------------|--------------|
+| US11 Seguir Canal de Stream | Alta |
+| US14 Iniciar Stream em um Canal | Alta |
+| US12 Gerar Stream Key para Transmissão de Stream | Alta |
+| US13 Fazer Conexão da Stream com o OBS | Alta |
+| US15 Transmitir Stream em um Canal | Alta |
+| US16 Parar Transmissão de Stream em um Canal | Média |
+
+### Critérios de Aceitação 
+* US11
+   * Ter ícones padrão para melhor identificação.
+   * Ícones das cores oficiais.
+
+* US15 e US16
+   * Ter ícones padrão para melhor identificação.
+   * Ícones das cores oficiais.
+   * Exibir mensagem de confirmação para começar e parar a transmissão.
+
+* Sprint 3:
+   * Duração: 1 semana.
+
+| História de Usuário | Prioridade |
+|---------------------|--------------|
+| US17 Editar Dados da Stream | Média |
+| US18 Transmitir Anúncio em uma Stream | Alta |
+| US19 Listar Canais Recomendados | Média | 
+| US20 Assistir Stream | Alta |
+
+### Critérios de Aceitação 
+* US17
+   * Ter ícones padrão para melhor identificação.
+   * Ícones das cores oficiais.
+   * Mensagem de confirmação para erros ou falta de dados.
+
+* US19
+   * Separar em classificação de gênero, jogos mais assistidos. 
+
+* US20
+   * Ter vários tipos de resoluções. 
+
+* Sprint 4:
+   * Duração: 1 semana.
+
+| História de Usuário | Prioridade |
+|---------------------|--------------|
+| US21 Conversar via Chat da Stream | Alta |
+| US22 Restringir chat para assinantes | Média |
+| US23 Definir atraso de envio de mensagem no chat | Alta |
+| US24 Trocar Mensagens entre Usuários no Chat | Média |
+| US25 Eleger Moderador de Chat da Stream | Alta |
+| US26 Banir Usuário de Chat da Stream | Média |
+
+### Critérios de Aceitação 
+* US21 / US24 
+   * Ícones universais para melhor conhecimento do usuário.
+   * Cores padrão da Twitch.
+   * Mandar mensagem com código pelo chat.
 
 ----
 ## Backlog do Projeto

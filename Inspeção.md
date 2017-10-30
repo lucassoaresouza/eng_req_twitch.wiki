@@ -28,7 +28,8 @@
 - [Verificação dos Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 - [Verificação da Especificação dos Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-da-Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 - [Verificação das Histórias de Usuários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-Hist%C3%B3rias-de-Usu%C3%A1rio)
- 
+- [Verificação do NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-do-NFR)
+
 ## Apresentação
 Os papéis foram definidos, porém a equipe participou de forma geral em todos os documentos desenvolvidos e verificação de possíveis correções.
 
