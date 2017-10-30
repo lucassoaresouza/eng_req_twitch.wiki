@@ -13,3 +13,5 @@ Esse tipo de usuário não possui conta no site, logo não pode usar de todas as
 
 ## 3. Persona
 
+![Espectador](http://oi67.tinypic.com/ebcubc.jpg)
+
