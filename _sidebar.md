@@ -46,6 +46,8 @@
 
 ***
 # Análise
+* Identificação de Partes
+* Inspeção
 
 ***
 # Pós-Rastreabilidade
