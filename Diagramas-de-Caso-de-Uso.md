@@ -41,9 +41,9 @@ Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 
 ## UCx - Cadastrar na Twitch
 
-![Diagrama de Casos de Uso](https://i.imgur.com/TlgWZFf.jpg) 
+![Diagrama de Casos de Uso](https://i.imgur.com/Vp1rIuR.jpg) 
  
-[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/TlgWZFf.jpg)  
+[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/Vp1rIuR.jpg)  
 
 
 ## UCx - Seguir canal
