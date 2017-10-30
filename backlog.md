@@ -14,7 +14,9 @@
 
 | História de Usuário | Prioridade |
 |---------------------|--------------|
-| US | 1 |
+| US01 Página Inicial Twitch | 1 |
+| US01 Página Inicial Twitch | 1 |
+| US01 Página Inicial Twitch | 1 |
 
 * Critérios de Aceitação 
    * US00
