@@ -32,4 +32,4 @@ Retrabalho efetuado:
 
 ## Acompanhamento
 
-Todos os erros, defeitos e faltas encontrados até a atual data foram corrigidos e resolvidos.
+Todos os erros, defeitos e faltas encontrados até a atual data (30/10/2017) foram corrigidos e resolvidos.
