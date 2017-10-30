@@ -11,5 +11,6 @@
 | Desejo | ver todos amigos que estão online |
 | Pois | pois assim posso me comunicar com ele |
 | Comentario |  O Usuário pode ver os amigos online na aba de "Amigos online" que se encontra na página inicial do site após logar.|
+| Dependência |  US09 Listar Amigos Online depende de Adicionar Amigos [US07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US07--Adicionar-Amigos). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
