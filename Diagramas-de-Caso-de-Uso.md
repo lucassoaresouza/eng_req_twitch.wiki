@@ -16,7 +16,7 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 
 ## UC03 - Transmitir Dados
 
-Caso de Uso feito de acordo com o cenário transmitir dados e obter streankey
+Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey
 
 ![Diagrama de Casos de Uso](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
 [Clique aqui para visualizar melhor a imagem.](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
