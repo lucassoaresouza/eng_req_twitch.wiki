@@ -1,6 +1,27 @@
 ## Planejamento
 <p align ="justify"> Os membros do grupo revisaram os documentos visando a melhoria dos mesmos realizando o método escolhido para aplicação da Inspeção. Os documentos a serem inspecionados são de Elicitação e suas técnicas, Casos de Uso e Especificação dos Casos de Uso.
 
+## Definição de Papéis
+
+|              **Papel**                |            **Função**             |     **Nome** |
+|:-------------------------------:|:---------------------------:|:---------------------------:| 
+|Autor| é o próprio desenvolvedor do artefato que será inspecionado| Equipe |
+|Moderador| quem lidera a inspeção e as reuniões| Taynara Carvalho e Stéfane Bogéa |
+|Redator|é quem relata os defeitos encontrados e as soluções sugeridas durante a inspeção| Lucas Soares e Mateus Vieira |
+|Inspetor| membros da equipe que tentam encontrar erros no produto | Emanoel Belchior e Vinícius Oliveira Carvalho|
+
+## Cronograma
+
+| **Atividade** | **Data de Início** | **Data de Término** |
+|:-------------------------------:|:---------------------------:|:---------------------------:| 
+| Reunião de Planejamento | 19/10/2017 | - |
+| Preparação | 20/10/2017 | 22/10/2017 |
+| Fazer check-list | 23/10/2017 | 25/10/2016 |
+| Inspeção | 26/07/2017 | 27/07/2017 |
+| Correção | 28/07/2017 | 29/07/2017|
+
+
+
 ## Verificações Feitas
 
 * [Verificação da Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-Elicita%C3%A7%C3%A3o) 
