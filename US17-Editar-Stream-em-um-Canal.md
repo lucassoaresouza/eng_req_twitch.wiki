@@ -11,5 +11,7 @@
 | Desejo | poder editar uma stream |
 | Pois | assim poderei configurar uma transmissão com as características que eu desejo  |
 | Comentário |  O conteúdo transmitido é áudio-visual|
+| Dependência |  US17 Editar Stream em um Canal depende de Iniciar Stream em um canal [US14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US14-Iniciar-Stream-em-um-Canal). |
+
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog) 
