@@ -6,7 +6,7 @@
 
 ## Preparação
 
-- Casos de Uso: Alguns casos de uso estão com a notação errada (substantivos em vez de verbos).
+- Diagrama de Casos de Uso: Alguns casos de uso estão com a notação errada (substantivos em vez de verbos).
 
 
 ## Reunião de Inspeção
