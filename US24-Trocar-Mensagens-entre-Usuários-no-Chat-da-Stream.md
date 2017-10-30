@@ -11,5 +11,6 @@
 | Desejo | enviar mensagem no chat |
 | Pois | desejo interagir com outro usuário |
 | Comentário |  |
+| Dependência |  US24 Trocar Mensagens entre Usuários no Chat da Stream depende de Conversar via chat [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
