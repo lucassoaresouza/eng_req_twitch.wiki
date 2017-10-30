@@ -7,5 +7,5 @@
 ![Segurança de conta](https://s1.postimg.org/5wthpejra7/nfrste.jpg)
 
 * Qualidade STREAM
-![Qualidade STREAM](https://s1.postimg.org/1klqx5a5m7/qualidade321.jpg)
+![Qualidade STREAM](https://s1.postimg.org/3v8bkyb15b/quali222.jpg)
 versão anterior (https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jpg)
