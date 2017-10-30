@@ -50,7 +50,7 @@
 ---------------------------------------
 ***
 # Análise
-* [Identificação de Partes]()
+* [Identificação de Partes](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Identifica%C3%A7%C3%A3o-de-Partes)
 * [Inspeção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Inspe%C3%A7%C3%A3o)
 
 ***
