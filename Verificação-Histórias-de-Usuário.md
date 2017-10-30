@@ -6,8 +6,8 @@
 
 ## Preparação
 
-- Casos de Uso: O cronograma das casos de uso não estava separado corretamente, a divisão por sprints e incluindo mais critérios de aceitação. 
-
+- Histórias de usuário: O cronograma das histórias de usuário não estava separado corretamente, a divisão por sprints e incluindo mais critérios de aceitação. 
+- Dependência: Algumas histórias de usuário não estavam com as dependências documentadas.
 
 ## Reunião de Inspeção
 A equipe se reuniu para a elaboração do documento, a correção dos defeitos encontrados e verificação do que foi apontado como erro.
