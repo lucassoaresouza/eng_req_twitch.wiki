@@ -8,7 +8,21 @@
 | 11/10/2017     |  0.6 | Criando a US22 e US23 | Emanoel Belchior |
 
 ----
+# Cronograma
+* Sprint 0:
+   * Duração:
 
+| História de Usuário | Prioridade |
+|---------------------|--------------|
+| US | 1 |
+
+* Critérios de Aceitação 
+   * US00
+
+   * US01
+
+
+----
 ## Backlog do Projeto
 
 | Épico | História de Usuário | Nome | Status | Prioridade |
