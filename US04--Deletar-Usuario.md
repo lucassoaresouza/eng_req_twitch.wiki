@@ -11,5 +11,6 @@
 | Desejo | poder deletar minha conta de usuário |
 | Pois | assim quando eu não quiser mais fazer parte do sistema poderei apagar minha conta |
 | Comentario | |
+| Dependência |  US04 Deletar Usuário depende de Login de usuário [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
