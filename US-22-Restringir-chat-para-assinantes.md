@@ -11,5 +11,7 @@
 | Desejo | Restringir o envio de mensagem no chat |
 | Pois | desejo que o chat seja usado apenas por assinantes|
 | Comentário | Apenas assinantes com um determinado tempo de assinatura deve pode usar o chat |
+| Dependência |  US22 Restringir Chat para assinantes depende de Editar Stream em um Canal [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal). |
+
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
