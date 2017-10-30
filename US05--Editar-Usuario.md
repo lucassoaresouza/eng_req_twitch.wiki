@@ -11,5 +11,6 @@
 | Desejo | poder editar meu perfil de usuário |
 | Pois | pois assim posso manter meus dados pessoais atualizados |
 | Comentario | Dados pessoais são: email e senha |
+| Dependência |  US05 Editar Usuário depende de Login de usuário [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
