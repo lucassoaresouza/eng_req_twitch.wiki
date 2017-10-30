@@ -11,5 +11,7 @@
 | Desejo | enviar e receber mensagens privadas |
 | Pois | conversar com outros usuários |
 | Comentário |  |
+| Dependência |  US21 Conversar via chat depende de Login de usuário [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario). |
+
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
