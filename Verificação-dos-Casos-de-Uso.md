@@ -2,11 +2,11 @@
 <p align ="justify"> Os membros do grupo revisaram os documentos visando a melhoria dos mesmos realizando o método escolhido para aplicação da Inspeção. O documento a ser inspecionados é do de Casos de Uso.
 
 ## Apresentação
-* [Backlog e Critérios de Aceitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog) 
+* [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso) 
 
 ## Preparação
 
-- Casos de Uso: O cronograma das casos de uso não estava separado corretamente, a divisão por sprints e incluindo mais critérios de aceitação. 
+- Casos de Uso: Alguns casos de uso estão com a notação errada (substantivos em vez de verbos).
 
 
 ## Reunião de Inspeção
