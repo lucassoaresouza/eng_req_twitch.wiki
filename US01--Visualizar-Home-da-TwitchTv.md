@@ -11,5 +11,7 @@
 | Desejo | poder visualizar a home do site |
 | Pois | pois assim possuirei um ponto de referência inicial no site |
 | Comentario |  |
+| Dependência | Nenhum. |
+
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
