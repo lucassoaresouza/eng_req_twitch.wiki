@@ -11,5 +11,7 @@
 | Desejo | poder parar de transmitir uma stream |
 | Pois | assim poderei interromper uma transmissão quando for do meu interesse  |
 | Comentário | O conteúdo transmitido é áudio-visual |
+| Dependência |  US16 Parar Transmissão de Stream em um Canal depende de Iniciar Stream em um Canal [US14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US14-Iniciar-Stream-em-um-Canal). |
+
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
