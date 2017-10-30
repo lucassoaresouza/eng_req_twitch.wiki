@@ -11,5 +11,6 @@
 | Desejo | desvincular um telespectador do respectivo chat |
 | Pois | assim consigo restringir o chat |
 | Comentario |  O telespectador necessita estar visualizando o chat para ser banido |
+| Dependência |  US26 Banir Usuário de Chat da Stream depende de editar stream em um canal [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal). |
 
 [Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
