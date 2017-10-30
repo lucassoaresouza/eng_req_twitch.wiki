@@ -4,14 +4,13 @@
 ## Apresentação
 * [Plano de Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 * [Técnica de Elicitação: Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
+* [MOSCOW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
 
 ## Preparação
 
 - Plano de Elicitação: O grupo identificou três perfis, criou três personas e essas não foram colocados no documento.
 - Técnica de Elicitação: Alguns dados que foram colhidos durante o processo de elaboração dos documentos não foram registrados. Na técnica de Entrevista, ocorreu uma entrevista com um usuário de maneira informal e não está listada. Dados como a porcentagem de pessoas que usam a Twitch dividido por sexo e idade.
-
-### Papéis
-- Autor: Stéfane Souza.
+- MOSCOW: A técnica ainda não havia sido documentada pelo grupo.
 
 ## Reunião de Inspeção
 A equipe se reuniu para a elaboração do documento, a correção dos defeitos encontrados e verificação do que foi apontado como erro.
