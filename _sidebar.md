@@ -36,7 +36,7 @@
    * [Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso)
    * [Especificação Suplementar](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * Ágil
-   * Histórias de Usuário
+   * [Histórias de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#backlog-do-projeto)
    * [Backlog](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
    * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos)
 * i*
