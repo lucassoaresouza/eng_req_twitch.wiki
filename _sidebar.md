@@ -43,7 +43,11 @@
    * [Strategic Dependency Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SD)
    * [Strategic Rationale Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SR)
 
+* Intencional ou Orientada à Meta
+  * [NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/NFR)
 
+
+---------------------------------------
 ***
 # Análise
 * [Identificação de Partes]()
