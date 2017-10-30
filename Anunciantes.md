@@ -7,3 +7,5 @@ Tal tal grupo utiliza de videos-comercias duarante as Streams com links para os 
 de usuários do sistema TwitchTv.
 
 ## 2. Persona
+
+![Anunciante](http://oi64.tinypic.com/2ibn95w.jpg)
