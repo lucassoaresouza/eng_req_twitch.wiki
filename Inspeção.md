@@ -24,7 +24,7 @@
 
 ## Verificações Feitas
 
-* [Verificação da Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-Elicita%C3%A7%C3%A3o) 
+- [Verificação da Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-Elicita%C3%A7%C3%A3o) 
 - [Verificação dos Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 - [Verificação da Especificação dos Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-da-Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 - [Verificação das Histórias de Usuários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Verifica%C3%A7%C3%A3o-Hist%C3%B3rias-de-Usu%C3%A1rio)
