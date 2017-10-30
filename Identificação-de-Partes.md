@@ -7,9 +7,9 @@
 
 # Modelagem de Requisitos
 
-| **Requisitos Funcionais** | **Requisitos Não Funcionais** | 
-|:-------------------------:|:-----------------------------:|
-| [Cenários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Cenarios) | 
-| [Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso) |
-| [Histórias de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#backlog-do-projeto) |
+| **Requisitos Funcionais** | **Universo de Informações** |  **Elicitação** |
+|:-------------------------:|:-----------------------------:|:-----------------------------:|
+| [Cenários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Cenarios) | [Twitch Help Center](https://help.twitch.tv/customer/pt_br/portal/articles)| 
+| [Casos de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Diagramas-de-Caso-de-Uso) | [Twitch Help Center](https://help.twitch.tv/customer/pt_br/portal/articles) |
+| [Histórias de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#backlog-do-projeto) | [Twitch Help Center](https://help.twitch.tv/customer/pt_br/portal/articles)
 
