@@ -5,15 +5,16 @@ Data: 04/11/2016
 
 ### Checklist dos itens de inspeção
 
-- [x] Nome do ator
-- [x] Relacionamento entre atores e casos de uso
-- [x] Relacionamento entre casos de uso e casos de uso (se houver)
-- [x] Relacionamento entre casos de uso e atores
-- [x] Relacionamento de inclusão (se houver)
-- [x] Relacionamento de extensão (se houver)
-- [x] Relacionamento de generalização (se houver)
-- [x] Relacionamento entre atores e atores (se houver)
-- [x] Breve descrição 
+- [x] [Nome do ator](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#1---nome-do-ator)
+- [x] [Nome do caso de uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#2---nome-do-caso-de-uso)
+- [x] [Relacionamento entre atores e casos de uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#3---relacionamento-entre-atores-e-casos-de-uso)
+- [x] [Relacionamento entre casos de uso e casos de uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#4---relacionamento-entre-casos-de-uso-e-casos-de-uso-se-houver)
+- [x] [Relacionamento entre casos de uso e atores](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#5---relacionamento-entre-casos-de-uso-e-atores)
+- [x] [Relacionamento de inclusão](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#6---relacionamento-de-inclus%C3%A3o)
+- [x] [Relacionamento de extensão](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#7---relacionamento-de-extens%C3%A3o)
+- [x] [Relacionamento de generalização](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#8---relacionamento-de-generaliza%C3%A7%C3%A3o)
+- [x] [Relacionamento entre atores e atores](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#9---relacionamento-entre-atores-e-atores)
+- [x] [Breve descrição ](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#10---breve-descri%C3%A7%C3%A3o)
 
 ### 1 - Nome do ator
 | **Item de Inspeção** | Nome do ator|
