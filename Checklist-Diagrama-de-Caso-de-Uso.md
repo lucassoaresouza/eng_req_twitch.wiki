@@ -1,5 +1,3 @@
-## Checklist de inspeção do diagrama de caso de uso
-
 Inspetor: Taynara Carvalho <br>
 Data: 04/11/2016
 
