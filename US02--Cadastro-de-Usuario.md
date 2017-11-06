@@ -12,7 +12,8 @@
 | Pois | assim posso aproveitar de todas as funcionalidades gratuitas do sistema |
 | Comentario | |
 | Dependência |  US02 Cadastro de usuário depende de Visualizar Home da TwitchTv [US01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US01--Visualizar-Home-da-TwitchTv). |
-[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)  
+
+[Ir ao Backlog do Projeto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
 
 
 
