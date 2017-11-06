@@ -1,5 +1,3 @@
-## UC02 - Adicionar amigo
-
 ### 1. Descrição
 
 1. Descrição: Este caso de uso é destinado ao usuário e através deste é permitido adicionar amigo.
