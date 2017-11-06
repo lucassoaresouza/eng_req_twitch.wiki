@@ -15,7 +15,7 @@ Data: 04/11/2016
 | **Item de Inspeção** | Características do requisito funcional|
 |------------------|---|
 |      **Questões**     |  1. O nome do requisito funcional utiliza verbo seguido de substantivo(s), podendo o substantivo ter adjetivo, e o verbo se encontra no modo infinitivo ou no modo indicativo em tempo presente, e utiliza a voz ativa ao invés da passiva? (Ex: “Imprimir atestado” ou “Imprime atestado” e não “Impressão de atestado” ou “Atestado impresso”).<br> <br> 2. O nome do requisito funcional é de fácil compreensão e evita a utilização de verbos ou substantivos específicos de sistemas, de forma a tornar difícil a compreensão para o leitor, clientes e usuários?<br> <br> 3. A descrição do requisito funcional  transmite as características de sua funcionalidade claramente sem deixar espaço para ambiguidade?<br> |
-| **Resposta**         |1. Não <br> 2 . Sim <br> 3. Sim |
+| **Resposta**         |1. Sim <br> 2 . Sim <br> 3. Sim |
 | **Modificações**     | Nenhuma  |
 
 ### 2 - Descrição do requisitos de usabilidade 
