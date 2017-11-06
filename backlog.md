@@ -149,7 +149,7 @@
 | [EP03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US15-Transmitir-Stream-em-um-Canal) | Transmitir Stream em um Canal |  Não iniciada | Alta |
 | [EP03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US16-Parar-Trasmi%C3%A7%C3%A3o-de-Stream-em-um-Canal) | Parar Trasmição de Stream em um Canal |  Não iniciada | Média |
 | [EP03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal) | Editar Stream em um Canal |  Não iniciada | Média |
-| - | US18 | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada | Alta |
+| - | [US18](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US18-Transmitir-An%C3%BAncio-Durante-uma-Stream-em-um-Canal) | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada | Alta |
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada | Média |
 | - | US20 | Assistir Stream em um Canal |  Não iniciada | Alta |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) | Conversar via Chat da Stream |  Não iniciada | Alta |
