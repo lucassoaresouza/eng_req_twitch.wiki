@@ -4,14 +4,14 @@
 
 ### Checklist dos itens de inspeção
 
-- [x] [Estrutura Padrão]()
-- [x] [Título]()
-- [x] [Objetivo]()
-- [x] [Contexto]()
-- [x] [Atores]()
-- [x] [Recursos]()
-- [x] [Exceção]()
-- [x] [Episódios]()
+- [x] [Estrutura Padrão](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#1---estrutura-padr%C3%A3o)
+- [x] [Título](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#2---t%C3%ADtulo)
+- [x] [Objetivo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#3---objetivo)
+- [x] [Contexto](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#4---contexto)
+- [x] [Atores](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#5---atores)
+- [x] [Recursos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#6---recursos)
+- [x] [Exceção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#7---exce%C3%A7%C3%A3o)
+- [x] [Episódios](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios#8---epis%C3%B3dios)
 
 ### 1 - Estrutura Padrão
 
