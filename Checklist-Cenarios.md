@@ -27,7 +27,7 @@
 |-------------------------------------------------|----------------------------------------------------|
 | **Questões** | 1. Os títulos possuem verbo no infinitivo? <br> 2. Os títulos realmente referenciam ao cenário descrito?  |
 | **Resposta** | 1. Não <br> 2. Sim |
-| **Modificação** | O cenário que se refere ao ato de se cadastrar na Twitch não possue verbo no infinitivo no título. Recomenda-se alterar tal item para "Cadastrar-se na Twitch" |
+| **Modificação** | O cenário que se refere ao ato de se cadastrar na Twitch não possui verbo no infinitivo no título. Recomenda-se alterar tal item para "Cadastrar-se na Twitch" |
 
 ### 3 - Objetivo
 
@@ -49,7 +49,7 @@
 
 | **Item de Inspeção** | **Atores** |
 |-------------------------------------------------|----------------------------------------------------|
-| **Questões** | 1. Os atores são realmente agentes do cenário? <br> 2. Os cenários descrevem todos os atores envolvidos? |
+| **Questões** | 1. Os atores são realmente agentes do cenário? <br> 2. Cada cenário informa todos os seus atores? |
 | **Resposta** | 1. Sim <br> 2. Sim |
 | **Modificação** | Nenhuma |
 
@@ -57,9 +57,9 @@
 
 | **Item de Inspeção** | **Recursos** |
 |-------------------------------------------------|----------------------------------------------------|
-| **Questões** | 1. Os objetivos estão coerentes em relação ao cenário? |
-| **Resposta** | 1. Sim |
-| **Modificação** | Nenhuma |
+| **Questões** | 1. Cada cenário descreve seus recursos coerentemente? <br> 2. Os recursos são realmente utilizados durante a execução do cenário? <br> 3. Os recursos descritos são suficientes para a execução do cenário? |
+| **Resposta** | 1.  Sim <br> 2. Sim <br> 3. Não |
+| **Modificação** | Foram identificados recursos necessários não especificados em alguns cenários. Recomenda-se uma revisão dos recursos dos cenários [C02], [C03], [C06], [C07], [C08]  |
 
 ### 7 - Exceção
 
