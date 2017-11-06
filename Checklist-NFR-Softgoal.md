@@ -4,7 +4,8 @@ Data: 06/11/2016
 
 ### Checklist dos itens de inspeção
 
-- [x] [Nome do NFR Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#1---nome-do-ator)
+- [x] [Nome do NFR Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#1---Nome-do-NFR-Softgoal)
+
 
 
 ### 1 - Nome do NFR Softgoal
