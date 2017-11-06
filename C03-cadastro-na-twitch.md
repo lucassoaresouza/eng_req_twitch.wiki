@@ -2,7 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  27/10/2017    |  0.1  |  Migração do C & L | Lucas S. Souza |
 
-## C03 - cadastro na twitch
+## C03 - cadastrar-se na twitch
 
 ### Objetivo
 
