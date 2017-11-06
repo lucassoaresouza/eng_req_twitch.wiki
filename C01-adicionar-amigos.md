@@ -24,7 +24,7 @@ Computador, Internet, site, cadastro na twitch, perfil de outro [usuário](https
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) pesquisa e não acha o perfil que procura.
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) pesquisa e não acha o perfil que procura.  
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja mais adicionar perfil.
 
 ### Episódios
