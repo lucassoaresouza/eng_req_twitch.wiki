@@ -151,7 +151,7 @@
 | [EP03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal) | Editar Stream em um Canal |  Não iniciada | Média |
 | - | [US18](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US18-Transmitir-An%C3%BAncio-Durante-uma-Stream-em-um-Canal) | Transmitir Anúncio Durante uma Stream em um Canal |  Não iniciada | Alta |
 | - | [US19](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US19-Listar-Canais-Recomendados) | Listar Canais Recomendados |  Não iniciada | Média |
-| - | US20 | Assistir Stream em um Canal |  Não iniciada | Alta |
+| - | [US20](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US20-Assisitr-Stream-em-um-Canal) | Assistir Stream em um Canal |  Não iniciada | Alta |
 | [EP04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US21](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US21-Conversar-via-chat) | Conversar via Chat da Stream |  Não iniciada | Alta |
 | [EP02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US22](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US-22-Restringir-chat-para-assinantes) | Restringir chat para assinantes |  Não iniciada | Média |
 | [EP02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos) | [US23](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US23-Definir-atraso-de-envio-de-mensagem-no-chat) | Definir atraso de envio de mensagem no chat |  Não iniciada | Alta |
