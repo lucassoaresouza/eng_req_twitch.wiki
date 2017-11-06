@@ -20,7 +20,7 @@ Descrever um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L
 
 ### Recursos
 
-Computador, acesso a internet, cadastro na twitch, twitch em PT/BR  
+Computador, acesso a internet, cadastro na twitch, site twitch  
 
 ### Exceção
 
