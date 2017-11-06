@@ -6,10 +6,10 @@ Data: 06/11/2016
 
 - [x] [NFR softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#1---nfr-softgoal)
 - [x] [Operacionalização](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#2---nome-da-operacionaliza%C3%A7%C3%A3o)
-- [x] [Claim Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#3---clain-softgoal)
+- [x] [Claim Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#3---claim-softgoal)
 - [x] [Contribuições](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#4---contribui%C3%A7%C3%B5es)
 - [x] [Labels](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#5---labels)
-- [x] [Propagação de impactos]()
+- [x] [Propagação de impactos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#6---propaga%C3%A7%C3%A3o-de-impacto)
 
 ### 1 - NFR Softgoal
 | **Item de Inspeção** | NFR softgoal|
