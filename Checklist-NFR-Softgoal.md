@@ -13,7 +13,7 @@ Data: 06/11/2016
 ### 1 - NFR Softgoal
 | **Item de Inspeção** | NFR softgoal|
 |------------------|---|
-|      **Questões**     | 1. O nome do NFR Softgoal reflete uma característica abstrata dos sistema, do qual do qual se pretende ponderar  se será ou não implementada? |
+|      **Questões**     | 1. O nome do NFR Softgoal reflete uma característica abstrata dos sistema, do qual se pretende ponderar  se será ou não implementada? |
 | **Resposta**         | Sim  |
 | **Modificações**     | Nenhuma  |
 
@@ -24,10 +24,10 @@ Data: 06/11/2016
 | **Resposta**         | Sim  |
 | **Modificações**     | Nenhuma  |
 
-### 3 - Clain Softgoal
-| **Item de Inspeção** | Clain Softgoal|
+### 3 - Claim Softgoal
+| **Item de Inspeção** | Claim Softgoal|
 |------------------|---|
-|      **Questões**     | 3. O clain softgoal é um registro que expõem e esclarece algum ponto particular do modelo?<br><br>4. Foi usado linguagem natural na descrição do clain softgoal ?|
+|      **Questões**     | 3. O claim softgoal é um registro que expõem e esclarece algum ponto particular do modelo?<br><br>4. Foi usado linguagem natural na descrição do claim softgoal ?|
 | **Resposta**         | Sim<br>Sim  |
 | **Modificações**     | Nenhuma  |
 
