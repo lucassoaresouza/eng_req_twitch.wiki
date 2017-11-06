@@ -6,5 +6,5 @@
 * [UC06 - Cadastrar na Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC06--Cadastrar-na-Twitch)
 * [UC07 - Seguir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC07---Seguir-Canal)  
 * [UC08 - Adicionar amigo](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC08---Adicionar-Amigo)
-* [UC09 - Assistir canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC09-Assistir-Canal)
+* [UC09 - Assistir Stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC09-Assistir-Stream)
 * [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)
