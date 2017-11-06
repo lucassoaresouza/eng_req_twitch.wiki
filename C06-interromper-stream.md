@@ -6,7 +6,7 @@
 
 ### Objetivo
 
-Descreve como o [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) finaliza sua [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream).
+Descrever como o [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) finaliza sua [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream).
 
 ### Contexto
 
