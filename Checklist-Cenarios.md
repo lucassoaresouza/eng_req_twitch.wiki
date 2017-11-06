@@ -70,3 +70,9 @@
 | **Modificação** | Nenhuma |
 
 ### 8 - Episódios
+
+| **Item de Inspeção** | **Episódios** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os episódios estão claros? <br> 2. Os episódios possuem continuidade? <br> 3. Os episódios possuem ligação com outros cenários? |
+| **Resposta** | 1. Sim <br> 2. Sim <br> 3. Sim  |
+| **Modificação** | Nenhuma |
