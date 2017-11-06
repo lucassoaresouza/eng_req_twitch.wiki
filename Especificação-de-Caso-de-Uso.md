@@ -1,4 +1,5 @@
 * [UC01 - Editar Perfil](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC01---Editar-Perfil) 
+* [UC02 - Usar chat](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC02--Usar-Chat)
 * [UC03 - Transmitir Dados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC03-Transmitir-Dados)
 * [UC04 - Inscrever-se em um Canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC04--Inscrever-se-em-um-canal)  
 * [UC05 - Fazer Login na TwitchTv](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC05--Login-na-TwitchTv)   
