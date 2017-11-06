@@ -24,7 +24,7 @@ Computador, acesso a internet, site, [canal](https://github.com/lucassoaresouza/
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja pagar pela [inscrição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L12-inscri%C3%A7%C3%A3o).
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja pagar pela [inscrição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L12-inscri%C3%A7%C3%A3o).  
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não clica em "Continuar".
 
 ### Episódios
