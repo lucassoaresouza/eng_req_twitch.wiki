@@ -47,7 +47,19 @@
 
 ### 5 - Atores
 
+| **Item de Inspeção** | **Atores** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os atores são realmente agentes do cenário? <br> 2. Os cenários descrevem todos os atores envolvidos? |
+| **Resposta** | 1. Sim <br> 2. Sim |
+| **Modificação** | Nenhuma |
+
 ### 6 - Recursos
+
+| **Item de Inspeção** | **Recursos** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os objetivos estão coerentes em relação ao cenário? |
+| **Resposta** | 1. Sim |
+| **Modificação** | Nenhuma |
 
 ### 7 - Exceção
 
