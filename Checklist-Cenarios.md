@@ -2,14 +2,14 @@
 - Inspetor: Lucas S. Souza
 - Data: 06/11/017
 
-- [x][Estrutura Padrão]()
-- [x][Título]()
-- [x][Objetivo]()
-- [x][Contexto]()
-- [x][Atores]()
-- [x][Recursos]()
-- [x][Exceção]()
-- [x][Episódios]()
+- [x] [Estrutura Padrão]()
+- [x] [Título]()
+- [x] [Objetivo]()
+- [x] [Contexto]()
+- [x] [Atores]()
+- [x] [Recursos]()
+- [x] [Exceção]()
+- [x] [Episódios]()
 
 ### 1 - Estrutura Padrão
 
