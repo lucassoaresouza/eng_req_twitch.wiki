@@ -6,7 +6,7 @@
 
 ### Objetivo
 
-Impõe regras para o uso do chat.  
+Impor regras para o uso do chat.  
 
 ### Contexto
 
