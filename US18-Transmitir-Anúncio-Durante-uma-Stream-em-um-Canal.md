@@ -4,7 +4,7 @@
 
 ----
 
-| US16 | Transmitir Anúncio Durante uma Stream em um Canal                                                |
+| US18 | Transmitir Anúncio Durante uma Stream em um Canal                                                |
 |------|-------------------------------------------------------------|
 | Tipo | Funcional |
 | Eu como | Anunciante |
