@@ -21,18 +21,18 @@
 
 | ID | Requisito | Cenário | Caso de Uso | História de Usuário | i* | NFR |
 |----|-----------|---------|-------------|---------------------|----|-----|
-|RQ1 |Cadastrar na Twitch |  C03 | UC06  |   US02             | Hardgoal   |   -  |
-|RQ2  | Editar Perfil  |     C04    |     UC01       |     US05             |  Hardgoal  |     |
-|RQ3  |  Inscrever-se em um canal   |    C05     |     UC04        |       US10     |  Hardgoal  |  -   |
-|RQ4  |  Fazer Login   |    C04     |     UC05       |       US05     |  Hardgoal  |  Operacionalização   |
-|RQ5  |  Adicionar amigo   |    C01     |     UC08       |       US07     |  Hardgoal  |  Operacionalização   |
-|RQ6  |  Seguir Canal   |    C12     |     UC07       |       US11     |  Hardgoal  |  Operacionalização   |
-|RQ7  |  Assistir Stream   |    C02     |     UC09       |       US20     |  Hardgoal  |  -   |
-|RQ8  |  Mudar nome da Stream   |    C10     |     UC10      |       US17     |  Hardgoal  |  -   |
-|RQ9  |  Transmitir Stream   |    C13     |     UC03      |       US15     |  Hardgoal  |  -   |
-|RQ10  |  Passar anúncios   |    C16     |     UC11      |       US18     |  Hardgoal  |  Operacionalização   |
-|RQ11  |  Obter Streamkey   |    C11     |     UC12      |       US12     |  Task  |  -   |
-|RQ12  |  Usar chat  |    C14     |     UC02     |       US21 e US24     |  Hardgoal  |  Operacionalização   |
+|RQ1 | Habilidade de se cadastrar na Twitch |  C03 | UC06  |   US02             | Hardgoal   |   -  |
+|RQ2  | Habilidade de editar um perfil  |     C04    |     UC01       |     US05             |  Hardgoal  |     |
+|RQ3  |  Habilidade de inscrever-se em um canal   |    C05     |     UC04        |       US10     |  Hardgoal  |  -   |
+|RQ4  |  Habilidade de fazer Login   |    C04     |     UC05       |       US05     |  Hardgoal  |  Operacionalização   |
+|RQ5  |  Habilidade de adicionar amigo |    C01     |     UC08       |       US07     |  Hardgoal  |  Operacionalização |
+|RQ6  |  Habilidade de seguir um canal   |    C12     |     UC07       |       US11     |  Hardgoal  |  Operacionalização   |
+|RQ7  |  Habilidade de assistir uma stream   |    C02     |     UC09       |       US20     |  Hardgoal  |  -   |
+|RQ8  |  Habilidade de mudar nome da Stream   |    C10     |     UC10      |       US17     |  Hardgoal  |  -   |
+|RQ9  |  Habilidade de transmitir Stream   |    C13     |     UC03      |       US15     |  Hardgoal  |  -   |
+|RQ10  |  Habilidade de passar anúncios   |    C16     |     UC11      |     US18     |  Hardgoal  |  Operacionalização  |
+|RQ11  |   Habilidade de obter Streamkey   |    C11     |     UC12      |       US12     |  Task  |  -   |
+|RQ12  |  Habilidade de usar chat  |    C14     |     UC02     |      US21 e US24     |  Hardgoal  |  Operacionalização  |
 
 
 
