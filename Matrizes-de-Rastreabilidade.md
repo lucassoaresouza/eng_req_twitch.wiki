@@ -31,7 +31,7 @@
 |RQ8  |  Mudar nome da Stream   |    C10     |     UC10      |       US17     |  Hardgoal  |  -   |
 |RQ9  |  Transmitir Stream   |    C13     |     UC03      |       US15     |  Hardgoal  |  -   |
 |RQ10  |  Passar anúncios   |    C16     |     UC11      |       US18     |  Hardgoal  |  Operacionalização   |
-|RQ11  |  Obter Streamkey   |    C11     |     UC12      |       US12     |  Hardgoal  |  -   |
+|RQ11  |  Obter Streamkey   |    C11     |     UC12      |       US12     |  Task  |  -   |
 |RQ12  |  Usar chat  |    C14     |     UC02     |       US21 e US24     |  Hardgoal  |  Operacionalização   |
 
 
