@@ -29,11 +29,21 @@
 | **Resposta** | 1. Não <br> 2. Sim |
 | **Modificação** | O cenário que se refere ao ato de se cadastrar na Twitch não possue verbo no infinitivo no título. Recomenda-se alterar tal item para "Cadastrar-se na Twitch" |
 
-### 3 - Objetio
+### 3 - Objetivo
 
-
+| **Item de Inspeção** | **Objetivo** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. O objetivo de cada cenário está coerente? |
+| **Resposta** | 1. Sim |
+| **Modificação** | Nenhuma |
 
 ### 4 - Contexto
+
+| **Item de Inspeção** | **Contexto** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os contextos dos cenários possuem o padrão (estabelecido pelo time) **local, tempo e pré-condição"? <br> 2. As informações forencidas permitem a real contextualização do cenário? |
+| **Resposta** | 1. Sim <br> 2. Sim|
+| **Modificação** | Nenhuma |
 
 ### 5 - Atores
 
