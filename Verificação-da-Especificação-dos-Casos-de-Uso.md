@@ -15,3 +15,6 @@ Os membros do grupo identificaram os erros e a correção foi realizada e revisa
 
 ## Acompanhamento
 Todos os erros encontrados foram corrigidos. 
+
+## Checklist da Especificação de Caso de Uso
+- [Checklist da Especificação de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso)
