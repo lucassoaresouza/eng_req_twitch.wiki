@@ -8,6 +8,6 @@
 
 ## Matriz forward-from
 
-| ID  | Requisito           | Documento Fonte | Modelagem         | Verificação               |
+| ID  | Requisito           | Arquitetura | Componente         | Verificação               |
 |-----|---------------------|-----------------|-----------------------|--------------------------------------|
-| RQ1 | Cadastrar na Twitch | UC06            | Diagrama de Caso de Uso | Verificação do Caso de Uso |
+| RQ1 | Cadastrar na Twitch | Diagrama de Caso de Uso           | UC06 | Verificação do Caso de Uso |
