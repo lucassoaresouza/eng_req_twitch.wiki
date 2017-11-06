@@ -8,7 +8,7 @@ Data: 06/11/2016
 - [x] [Nome da Operacionalização](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#2---Nome-da-operacionalização)
 - [x] [Clain Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#3---Clain-Softgoal)
 - [x] [Contribuições](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#4)
-- [x] [Propagação de Impactos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#5)
+- [x] [Labels](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#5)
 
 ### 1 - Nome do NFR Softgoal
 | **Item de Inspeção** | Nome do NFR softgoal|
@@ -38,11 +38,11 @@ Data: 06/11/2016
 | **Resposta**         | Sim<br>Sim  |
 | **Modificações**     | Nenhuma  |
 
-### 5 - Propagação de Impactos
-| **Item de Inspeção** | Contribuições|
+### 5 - Labels
+| **Item de Inspeção** | Labels|
 |------------------|---|
-|      **Questões**     | 5.  |
-| **Resposta**         | Sim<br>Sim  |
+|      **Questões**     | 6.  As labels são utilizadas para indicar o cumprimento de um softogoal e é representada em um entre esses:<br>**Satisficed**: Softgoal pode ser cumprido segundo a análise, portanto, escolhido para ser implementado.<br>**Representação**: Um símbolo de checado ✔.<br>**Weakly Satisficed**: Existem indicadores positivos para o cumprimento do softgoal.<br>**Representação**: A letra dáblio com um sinal de mais sobrescrito <strong>W+</strong><br>**Undecided**: Realização do softgoal nem pode ser confirmada nem negada.<br>**Representação**: A letra <strong>U</strong><br>**Weakly Denied**: Existem indicadores contras para o pleno cumprimento do softgoal.<br>**Representação**: A letra dáblio com um sinal de menos sobrescrito <strong>W-</strong><br>**Denied**: Softgoal não pode ser cumprido segundo a análise, portanto, não escolhido para ser implementado.**Representação**: A letra <strong>X</strong><br>**Conflict**: Existem conflitos de interesse para o cumprimento do softgoal; alguns indicadores positivos outros negativos.<br>**Representação**: Um símbolo de um raio|
+| **Resposta**         | Sim  |
 | **Modificações**     | Nenhuma  |
 
 
