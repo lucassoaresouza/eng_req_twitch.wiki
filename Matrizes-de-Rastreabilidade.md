@@ -2,7 +2,7 @@
 
 | ID  | Requisito           | Documento Fonte | Stakeholders          | Técnica de Elicitação                |
 |-----|---------------------|-----------------|-----------------------|--------------------------------------|
-| RQ1 | Cadastrar na Twitch | UC06            | Streamer e Espectador | Entrevista, Questionário, Etnografia |
+| RQ1 | Cadastrar na Twitch | UC06, US02      | Streamer e Espectador | Entrevista, Questionário, Etnografia |
 | RQ2 | Editar Perfil       | UC01            | Streamer e Espectador |                                      |
 | RQ3 | Inscrever-se em um canal | UC04            | Espectador |                                      |
 
