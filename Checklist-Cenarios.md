@@ -63,4 +63,10 @@
 
 ### 7 - Exceção
 
+| **Item de Inspeção** | **Exceção** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os caminhos de exceção existentes nos cenários estão claros? <br> 2. Os caminhos de exceção existentes em cada cenário estão coerentes com o próprio? |
+| **Resposta** | 1. Sim <br> 2. Sim |
+| **Modificação** | Nenhuma |
+
 ### 8 - Episódios
