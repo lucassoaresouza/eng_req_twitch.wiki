@@ -14,7 +14,8 @@ O caso de uso é destinado ao usuário que deseja assistir um canal da Twitch.
 1. Usuário entra no site;
 2. Pesquisa o canal que deseja assistir;
 3. Seleciona o canal;
-5. Usuário está assistindo um canal.
+5. Usuário assiste  a stream. **[FE01]**
+6. O caso de uso é encerrado
 
 ### 5. Fluxos Alternativos
 
@@ -22,15 +23,14 @@ O caso de uso é destinado ao usuário que deseja assistir um canal da Twitch.
 
 ### 6. Fluxo de Exceção
 
-[FE01] - O player de vídeo encontra um erro.
+**[FE01] - O player de vídeo encontra um erro.**
 1. Usuário está assistindo o canal
 2. O player desse canal encontra um erro.
 3. O Usuário recarrega ou sai da página.
+4. O usuário retorna para o passo 5 do fluxo principal.
 
 
 ### 7. Pós-Condição
 
 * Não se aplica.
 
-### 8. Cenários Chave
-1. Assistir canal 
