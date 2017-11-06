@@ -6,7 +6,7 @@
 
 ### Objetivo
 
-Descreve como um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) faz [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).
+Descrever como um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) faz [streaming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L21-streaming).
 
 ### Contexto
 
