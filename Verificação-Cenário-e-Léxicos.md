@@ -33,3 +33,8 @@ Retrabalho efetuado:
 ## Acompanhamento
 
 Todos os erros, defeitos e faltas encontrados até a atual data (30/10/2017) foram corrigidos e resolvidos.
+
+## Checklist da Especificação de Cenários e Léxicos
+
+- [Checklist Cenários](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Cenarios)
+- [Checklist Léxicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Lexicos)
