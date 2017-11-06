@@ -5,10 +5,10 @@ Data: 04/11/2016
 ### Checklist dos itens de inspeção
 
 - [x] [Características do requisito funcional](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-Suplementar#1---Caracteristicas-do-requisito-funcional)
-- [x] [Descrição do requisitos de usabilidade](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#2---nome-do-caso-de-uso)
-- [x] [Descrição do requisito de confiabilidade](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#3---relacionamento-entre-atores-e-casos-de-uso)
-- [x] [Descrição do requisito de desempenho](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#4---relacionamento-entre-casos-de-uso-e-casos-de-uso-se-houver)
-- [x] [Descrição do requisito de suportabilidade](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso#5---relacionamento-entre-casos-de-uso-e-atores)
+- [x] [Descrição do requisito de usabilidade]((https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-Suplementar#2---Caracteristicas-do-requisito-de-usabilidade)
+- [x] [Descrição do requisito de confiabilidade]((https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-Suplementar#3---Caracteristicas-do-requisito-de-confibilidade)
+- [x] [Descrição do requisito de desempenho]((https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-Suplementar#4---Caracteristicas-do-requisito-de-desempenho)
+- [x] [Descrição do requisito de suportabilidade]((https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-Suplementar#5---Caracteristicas-do-requisito-de-suportabilidade)
 
 
 ### 1 - Características do requisito funcional
