@@ -5,8 +5,8 @@ Data: 06/11/2016
 ### Checklist dos itens de inspeção
 
 - [x] [Nome do NFR Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#1---Nome-do-NFR-softgoal)
-- [x] [Nome da Operacionalização](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#1---Nome-da-operacionalização)
-- [x] [Clain Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#1---Clain-Softgoal)
+- [x] [Nome da Operacionalização](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#2---Nome-da-operacionalização)
+- [x] [Clain Softgoal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal#3---Clain-Softgoal)
 
 
 ### 1 - Nome do NFR Softgoal
