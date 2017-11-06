@@ -24,7 +24,7 @@ Computador, internet, site, perfil de cadastro.
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não clica em "Salvar Alterações".
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não clica em "Salvar Alterações".  
 [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) entra na página e não deseja alterar nada.
 
 ### Episódios
