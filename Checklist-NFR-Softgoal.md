@@ -50,6 +50,6 @@ Data: 06/11/2016
 
 | **Item de Inspeção** | Impacto|
 |------------------|---|
-|      **Questões**     | 11. Caso exista decomposição de uma operacionalização, a avaliação de impacto ocorreu do operacionalização filha a operacionalização decomposta?<br><br> 12. Caso exista decomposição de um softgoal, a avaliação de impacto ocorreu do softgoal filho ao softgoal decomposto?<br><br>  |
+|      **Questões**     | 11. Caso exista decomposição de uma operacionalização, a avaliação de impacto ocorreu da operacionalização filha a operacionalização decomposta?<br><br> 12. Caso exista decomposição de um softgoal, a avaliação de impacto ocorreu do softgoal filho ao softgoal decomposto?<br><br>  |
 | **Resposta**         | 11. Não <br>12. Sim  |
 | **Modificações**     | Nenhuma  |
