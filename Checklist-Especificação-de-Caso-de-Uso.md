@@ -13,7 +13,7 @@
 - [x] [Pós-Condição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#8-p%C3%B3s-condi%C3%A7%C3%A3o)
 
 ### 1. Descrição
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Descrição |
 |------------------|---|
 |      **Questões**     | 1. A descrição feita aborda de forma sucinta a proposta do caso de uso?  |
 | **Resposta**         | Sim.  |
@@ -23,14 +23,14 @@
 | **Modificações**     | Nenhuma. |
 
 ### 2. Atores
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Atores|
 |------------------|---|
 |      **Questões**     | 1. Os atores identificados refletem o seu papel no caso de uso abordado?  |
 | **Resposta**         | Sim.  |
 | **Modificações**     | Nenhuma. |
 
 ### 3.  Pré-Condições 
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Pré-Condições|
 |------------------|---|
 |      **Questões**     | 1. As pré condições descritas possuem relação direta com o caso de uso, ou seja, precisam realmente acontecem previamente para a execução do caso de uso? |
 | **Resposta**         | Sim.  |
@@ -38,7 +38,7 @@
 
 
 ### 4. Fluxo de Eventos Principal
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Fluxo de Eventos Principal|
 |------------------|---|
 |      **Questões**     | 1. A descrição dos passos do fluxo principal segue o padrão adotada para a elaboração do documento?  |
 | **Resposta**         | Sim.  |
@@ -57,7 +57,7 @@
 | **Modificações**     | Nenhuma. |
 
 ### 5. Fluxos Alternativos
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Fluxos Alternativos |
 |------------------|---|
 |      **Questões**     | 1. É obrigatório todos os casos de uso possuírem fluxos alternativos?   |
 | **Resposta**         | Não, depende do caso de uso abordados. As espeficações X, Y não possuem. |
@@ -79,7 +79,7 @@
 | **Modificações**     | Nenhuma. |
 
 ### 6. Fluxo de Exceção
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Fluxo de Exceção|
 |------------------|---|
 |      **Questões**     | 1. É obrigatório todos os casos de uso possuírem fluxos exceção?   |
 | **Resposta**         | Não, depende do caso de uso abordados. Porém todos as especificações possuem. |
@@ -98,7 +98,7 @@
 | **Modificações**     | Nenhuma. |
 
 ### 7. Regra de Negócio
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Regra de Negócio|
 |------------------|---|
 |      **Questões**     | 1. É obrigatório todos os casos de uso possuírem regra de negócio?   |
 | **Resposta**         | Não, depende do caso de uso abordados. |
@@ -114,7 +114,7 @@
 | **Modificações**     | As especificações X e Y foram modificadas para esse padrão. |
 
 ### 8. Pós-Condição
-| **Item de Inspeção** | Nome do ator|
+| **Item de Inspeção** | Pós-Condição|
 |------------------|---|
 |      **Questões**     | 1. A pós-condição relatada é coerente, tendo em vista que será atingida depois da execução dos fluxos de eventos relatados?  |
 | **Resposta**         | Sim.  |
