@@ -3,14 +3,14 @@
 - Data: 04/11/017
 
 ### Checklist dos itens de inspeção
-- [x] Descrição
-- [x] Atores 
-- [x] Pré-Condições 
-- [x] Fluxo de Eventos Principal
-- [x] Fluxos Alternativos
-- [x] Fluxo de Exceção
-- [x] Regra de Negócio
-- [x] Pós-Condição
+- [x] [Descrição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o)
+- [x] [Atores](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#2-atores)
+- [x] [Pré-Condições](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#3--pr%C3%A9-condi%C3%A7%C3%B5es)
+- [x] [Fluxo de Eventos Principal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#4-fluxo-de-eventos-principal)
+- [x] [Fluxos Alternativos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#5-fluxos-alternativos)
+- [x] [Fluxo de Exceção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#6-fluxo-de-exce%C3%A7%C3%A3o)
+- [x] [Regra de Negócio](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#7-regra-de-neg%C3%B3cio)
+- [x] [Pós-Condição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#8-p%C3%B3s-condi%C3%A7%C3%A3o)
 
 ### 1. Descrição
 | **Item de Inspeção** | Nome do ator|
