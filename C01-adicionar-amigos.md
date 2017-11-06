@@ -10,9 +10,9 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Contexto
 
-**Local** -  Lugar com acesso à internet.
-**Tempo** - Qualquer hora.
-**Pré-condições** - Estar logado no site da Twitch.
+**Local** -  Lugar com acesso à internet.  
+**Tempo** - Qualquer hora.  
+**Pré-condições** - Estar logado no site da Twitch.  
 
 ### Atores
 
