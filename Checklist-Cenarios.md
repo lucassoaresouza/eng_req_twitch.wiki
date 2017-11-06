@@ -23,7 +23,15 @@
 
 ### 2 - Título
 
+| **Item de Inspeção** | **Título** |
+|-------------------------------------------------|----------------------------------------------------|
+| **Questões** | 1. Os títulos possuem verbo no infinitivo? <br> 2. Os títulos realmente referenciam ao cenário descrito?  |
+| **Resposta** | 1. Não <br> 2. Sim |
+| **Modificação** | O cenário que se refere ao ato de se cadastrar na Twitch não possue verbo no infinitivo no título. Recomenda-se alterar tal item para "Cadastrar-se na Twitch" |
+
 ### 3 - Objetio
+
+
 
 ### 4 - Contexto
 
