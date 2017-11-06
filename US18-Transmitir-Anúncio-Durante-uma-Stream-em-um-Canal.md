@@ -1,6 +1,6 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  27/09/2017    |  0.1  |  Início do documento | Vinícius O. Carvalho |
+|  06/11/2017    |  0.1  |  Início do documento | Lucas S. Souza |
 
 ----
 
