@@ -11,7 +11,7 @@
 | RQ7 | Assistir Stream | UC09  e US20            | Espectador |     Questionário                    |
 | RQ8 | Mudar nome da Stream | UC10  e US17            | Streamer |      Entrevista e  Observação    |
 | RQ9 | Transmitir Stream | UC03  e US15            | Streamer |       Entrevista e Observação       |
-| RQ10 | Passar anúncios | UC011 e US18 | Streamer e Anunciante | Questionário e Observação |
+| RQ10 | Passar anúncios | UC011 e US18 | Streamer e Anunciante | Questionário e Observação e Introspecção |
 | RQ11 | Obter Streamkey | UC012 e US12 | Streamer | Entrevista e Observação |
 
 
