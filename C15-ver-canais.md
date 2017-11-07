@@ -24,7 +24,7 @@ Computador, internet, site, perfil, [canais](https://github.com/lucassoaresouza/
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar o perfil.  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar os canais.  
 
 ### Episódios
 
