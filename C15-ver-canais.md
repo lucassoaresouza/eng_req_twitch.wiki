@@ -20,7 +20,7 @@ Descrever como se visualiza um [canal](https://github.com/lucassoaresouza/eng_re
 
 ### Recursos
 
-Computador, internet, site, perfil.  
+Computador, internet, site, perfil, [canais](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Exceção
 
