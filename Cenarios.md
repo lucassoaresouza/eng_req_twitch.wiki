@@ -20,3 +20,4 @@
 | [C14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C14-usar-o-chat) | **usar o chat** |
 | [C15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C15-ver-canais) | **ver canais** |
 | [C16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C16-transmitr-an%C3%BAncio-durante-stream) | **transmitir anúncio durante stream** |
+| [C17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/C17-transmitir-an%C3%BAncio-como-apresenta%C3%A7%C3%A3o) | **transmitir anúncio como apresentação** |
