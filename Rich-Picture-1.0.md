@@ -1,5 +1,8 @@
 # Lucas 
 
+![1](https://s1.postimg.org/2r7qof3fgf/RICHPICTURE_TWITCH.jpg)
+
+[Clique aqui](https://s1.postimg.org/2r7qof3fgf/RICHPICTURE_TWITCH.jpg) para ampliar a imagem
 
 # Stéfane
 
