@@ -20,7 +20,7 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Recursos
 
-Computador, acesso a internet, site, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal), cadastro na Twitch.
+Computador, acesso a internet, site, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal), cadastro na Twitch, dinheiro, cartão (débito ou crédito).
 
 ### Exceção
 
