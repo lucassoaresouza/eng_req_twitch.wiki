@@ -1,6 +1,6 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  27/10/2017    |  0.1  |  Migração do C & L | Lucas S. Souza |
+|  07/11/2017    |  0.1  |  Criação do cenário | Lucas S. Souza |
 
 ## C16 - Trasnmitir Anúncio Durante Stream
 
