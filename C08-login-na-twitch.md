@@ -20,7 +20,7 @@ Fazer login da sua conta no site.
 
 ### Recursos
 
-Computador, acesso a internet, site, conta, senha.   
+Computador, acesso a internet, site, dados de [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) (conta), dados de [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) do Facebook, senha.   
 
 ### Exceção
 
