@@ -10,9 +10,9 @@ Descrever como o anúnciante pode transmitir um [anúncio](https://github.com/lu
 
 ### Contexto
 
-**Local** -  TwitchTv
-**Tempo** - Em algum momento durante a interação do [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) com o site.
-**Pré-condições** - O [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) estar interagindo com o site em um determinado [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).
+**Local** -  TwitchTv.  
+**Tempo** - Em algum momento durante a interação do [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) com o site.  
+**Pré-condições** - O [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) estar interagindo com o site em um determinado [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Atores
 
@@ -24,12 +24,12 @@ Descrever como o anúnciante pode transmitir um [anúncio](https://github.com/lu
 
 ### Exceção
 
-O site perde a conexão com a internet.
-O anúncio é deletado.
+O site perde a conexão com a internet.  
+O anúncio é deletado.  
 
 ### Episódios
 
-O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) recebe a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) do [anunciante](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L02-anunciante);
-O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) adiciona a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) no seu canal;
-O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) define o momento em que a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) será transmitida;
-A [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) é transmitida de acordo com o momento configurado.
+O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) recebe a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) do [anunciante](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L02-anunciante);  
+O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) adiciona a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) no seu canal;  
+O [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) define o momento em que a [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) será transmitida;  
+A [propaganda](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio) é transmitida de acordo com o momento configurado.  

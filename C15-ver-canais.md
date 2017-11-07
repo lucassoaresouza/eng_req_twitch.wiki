@@ -20,11 +20,11 @@ Descrever como se visualiza um [canal](https://github.com/lucassoaresouza/eng_re
 
 ### Recursos
 
-Computador, internet, site, perfil.  
+Computador, internet, site, cadastro no site, [canais](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Exceção
 
-[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar o perfil.  
+[usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario) não deseja visualizar os [canais](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Episódios
 

@@ -20,7 +20,7 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Recursos
 
-Computador, internet, site, perfil de cadastro.
+Computador, internet, site, perfil de cadastro, alterações do perfil.
 
 ### Exceção
 

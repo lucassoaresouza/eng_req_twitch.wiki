@@ -20,7 +20,7 @@ Descrever como um [streamer](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Recursos
 
-Computador, acesso a internet, [obs](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L15-obs),[streamkey](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L22-streamkey).  
+Computador, acesso a internet, cadastro na Twitch, [obs](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L15-obs),[streamkey](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L22-streamkey).  
 
 ### Exceção
 

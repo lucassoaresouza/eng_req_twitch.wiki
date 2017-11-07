@@ -20,7 +20,7 @@ Descrever como o [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wi
 
 ### Recursos
 
-Computador, acesso a internet, cadastro na twitch  
+Computador, acesso a internet, cadastro na twitch, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal), [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream), antigo título, novo título.
 
 ### Exceção
 

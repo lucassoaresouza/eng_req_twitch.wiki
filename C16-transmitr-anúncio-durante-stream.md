@@ -20,7 +20,7 @@ Descrever como a Twitch transmite uma [propaganda](https://github.com/lucassoare
 
 ### Recursos
 
-[anúncio](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio), [streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer), internet, interface da twitch.
+[anúncio](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L03-anuncio), [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal), cadastro no site, [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream), internet, interface da twitch.
 
 ### Exceção
 

@@ -20,7 +20,7 @@ Descrever como um [usuário](https://github.com/lucassoaresouza/eng_req_twitch/w
 
 ### Recursos
 
-Computador, internet, site.
+Computador, internet, site, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal), [stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L19-stream).
 
 ### Exceção
 
