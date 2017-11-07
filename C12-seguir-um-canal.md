@@ -20,7 +20,7 @@ Descrever como [seguir](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L
 
 ### Recursos
 
-Computador, acesso a internet, site,[canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
+Computador, acesso a internet, site, cadastro no site, [canal](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L05-canal).  
 
 ### Exceção
 
