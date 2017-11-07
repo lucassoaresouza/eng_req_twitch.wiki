@@ -1,4 +1,4 @@
-### Interface Gráfica 08 - Usar Chat
+### Interface Gráfica 12 - Usar Chat
 
 ![Usar Chat](https://s1.postimg.org/3nazl3lwlb/chat-twitch.png)
 
