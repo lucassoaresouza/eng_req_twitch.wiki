@@ -20,7 +20,7 @@ Descrever o processo de cadastro no site Twitch.
 
 ### Recursos
 
-Computador, acesso a internet, site.
+Computador, acesso a internet, site, dados de [usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L01-usuario), dados do facebook.
 
 ### Exceção
 
