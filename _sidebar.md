@@ -1,5 +1,5 @@
 ***
-* [Início](https://github.com/fga-gpp-mds/mds-gpp-g2/wiki)
+* [Início](https://github.com/lucassoaresouza/eng_req_twitch/wiki)
 ***
 
 ## Twitch.tv
