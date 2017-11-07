@@ -21,18 +21,18 @@
 
 | ID | Requisito | Cenário | Caso de Uso | História de Usuário | i* | NFR | Interface Gráfica |
 |----|-----------|---------|-------------|---------------------|----|-----|-----------------|
-|RQ1 | Habilidade de se cadastrar na Twitch |  C03 | UC06  |   US02             | Hardgoal   |   -  | [IG01]() |
-|RQ2  | Habilidade de editar um perfil  |     C04    |     UC01       |     US05             |  Hardgoal  |     | [IG02]() |
-|RQ3  |  Habilidade de inscrever-se em um canal   |    C05     |     UC04        |       US10     |  Hardgoal  |  -   | [IG03]() |
-|RQ4  |  Habilidade de fazer Login   |    C04     |     UC05       |       US05     |  Hardgoal  |  Operacionalização   | [IG04]() |
-|RQ5  |  Habilidade de adicionar amigo |    C01     |     UC08       |       US07     |  Hardgoal  |  Operacionalização | [IG05]() |
-|RQ6  |  Habilidade de seguir um canal   |    C12     |     UC07       |       US11     |  Hardgoal  |  Operacionalização   | [IG06]() |
-|RQ7  |  Habilidade de assistir uma stream   |    C02     |     UC09       |       US20     |  Hardgoal  |  -   | [IG07]() |
+|RQ1 | Habilidade de se cadastrar na Twitch |  C03 | UC06  |   US02             | Hardgoal   |   -  | [IG01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG01-Cadastro) |
+|RQ2  | Habilidade de editar um perfil  |     C04    |     UC01       |     US05             |  Hardgoal  |     | [IG02](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG02-Editar-Perfil) |
+|RQ3  |  Habilidade de inscrever-se em um canal   |    C05     |     UC04        |       US10     |  Hardgoal  |  -   | [IG03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG03-Inscrever-se-em-um-Canal) |
+|RQ4  |  Habilidade de fazer Login   |    C04     |     UC05       |       US05     |  Hardgoal  |  Operacionalização   | [IG04](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG04-Login) |
+|RQ5  |  Habilidade de adicionar amigo |    C01     |     UC08       |       US07     |  Hardgoal  |  Operacionalização | [IG05](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG05-Add-amigo) |
+|RQ6  |  Habilidade de seguir um canal   |    C12     |     UC07       |       US11     |  Hardgoal  |  Operacionalização   | [IG06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG06-Seguir-Canal) |
+|RQ7  |  Habilidade de assistir uma stream   |    C02     |     UC09       |       US20     |  Hardgoal  |  -   | [IG07](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG07-Assistir-Stream) |
 |RQ8  |  Habilidade de mudar nome da Stream   |    C10     |     UC10      |       US17     |  Hardgoal  |  -   | [IG08]() |
 |RQ9  |  Habilidade de transmitir Stream   |    C13     |     UC03      |       US15     |  Hardgoal  |  -   | [IG09]() |
 |RQ10  |  Habilidade de passar anúncios   |    C16     |     UC11      |     US18     |  Hardgoal  |  Operacionalização  | [IG10]() |
 |RQ11  |   Habilidade de obter Streamkey   |    C11     |     UC12      |       US12     |  Task  |  -   | [IG11]() |
-|RQ12  |  Habilidade de usar chat  |    C14     |     UC02     |      US21 e US24     |  Hardgoal  |  Operacionalização  | [IG12]() |
+|RQ12  |  Habilidade de usar chat  |    C14     |     UC02     |      US21 e US24     |  Hardgoal  |  Operacionalização  | [IG12](https://github.com/lucassoaresouza/eng_req_twitch/wiki/IG12-Usar-Chat) |
 
 
 
