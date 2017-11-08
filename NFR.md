@@ -14,3 +14,9 @@ versão anterior (https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jp
 
 * Boa performance CHAT
 ![Performance chat](https://uploaddeimagens.com.br/images/001/162/681/original/chatperformance.jpg?1509979198)
+
+* Qualidade do Sistema
+
+![Qualidade do Sisema](http://oi66.tinypic.com/2wfs708.jpg)
+
+[Clique aqui](http://oi66.tinypic.com/2wfs708.jpg para ampliar a imagem.
