@@ -1,17 +1,20 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  04/10/2017    |  0.1  |  Início do documento | Emanoel Belchior |
-|  08/11/2017    |  0.2  | Correção rationale | Emanoel Belchior |
+|  08/11/2017    |  0.2  |  Inspeção rationale | Emanoel Belchior |
 
 ----
 
 ## Strategic Rationale Model
 
-### Usuário Rationale
+### Usuário Rationale 1.1
 
 ![Usuário Rationale](http://oi64.tinypic.com/15dqfwn.jpg)
 
 [Clique aqui](http://oi64.tinypic.com/15dqfwn.jpg) para ampliar a imagem.
+
+Versão 1.0: [Link 1.0]()
+* Acrescentando novos Hardgoals e mudando Softgoal de Interação
 
 ### Streamer Rationale 1.3
 
