@@ -16,3 +16,7 @@
 ![streamer](https://uploaddeimagens.com.br/images/001/162/664/original/streamestrela.png?1509978847)
 
 ### Espectador Rationale
+
+![Espectador Rationale](http://oi68.tinypic.com/qyzdeh.jpg)
+
+[Clique aqui](http://oi68.tinypic.com/qyzdeh.jpg) para ampliar a imagem.
