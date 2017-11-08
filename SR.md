@@ -12,7 +12,7 @@ Versão 1.0: [Link 1.0]()
 ### Streamer Rationale 1.3
 
 ![versão 1.3](https://uploaddeimagens.com.br/images/001/165/395/original/streamerestrela3.png?1510151351)
-*Versão 1.3: Adicionado a [Requisito de qualidade 10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from), [Requisito de qualidade 8](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from)
+*Versão 1.3: Adicionado a [RQ 10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from), [RQ 8](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from)
 
 Versão 1.2: [Link 1.2](https://uploaddeimagens.com.br/images/001/165/342/original/streamestrela12.png?1510149418)
 * Corrigido decomposição entre tasks
