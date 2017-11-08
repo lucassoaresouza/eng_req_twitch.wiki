@@ -2,18 +2,18 @@
 
 | ID  | Requisito           | Documento Fonte | Stakeholders          | Técnica de Elicitação                |
 |-----|---------------------|-----------------|-----------------------|--------------------------------------|
-| RQ1 | Habilidade de se cadastrar na Twitch | UC06 e US02      | Streamer e Espectador | Entrevista, Questionário, Etnografia |
-| RQ2 | Habilidade de editar um perfil       | UC01 e US05           | Streamer e Espectador | Questionário, Observação e Etnografia  |
-| RQ3 | Habilidade de inscrever-se em um canal | UC04  e US10     | Espectador |Questionário, Observação e Etnografia                           |
-| RQ4 | Habilidade de fazer login | UC05 e US06            | Streamer e Espectador |Questionário, Observação e Etnografia                                   |
-| RQ5 | Habilidade de adicionar um amigo | UC08  e US07            | Streamer e Espectador |Questionário, Observação e Etnografia                       |
-| RQ6 | Habilidade de seguir um canal | UC07  e US11            | Espectador |        Questionário                     |
-| RQ7 | Habilidade de assistir uma stream | UC09  e US20            | Espectador |     Questionário                    |
-| RQ8 | Habilidade de mudar nome da Stream | UC10  e US17            | Streamer |      Entrevista e  Observação    |
-| RQ9 | Habilidade de transmitir Stream | UC03  e US15            | Streamer |       Entrevista e Observação       |
-| RQ10 | Habilidade de passar anúncios | UC11 e US18 | Streamer e Anunciante | Questionário e Observação e Introspecção |
-| RQ11 | Habilidade de obter Streamkey | UC12 e US12 | Streamer | Entrevista e Observação |
-| RQ12 | Habilidade de usar chat | UC02 e US21 e US24 | Streamer | Entrevista e Observação |
+| RQ1 | Habilidade de se cadastrar na Twitch | UC06 e US02      | Streamer e Espectador | [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista), [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio), [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia) |
+| RQ2 | Habilidade de editar um perfil       | UC01 e US05           | Streamer e Espectador | [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio), [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) e [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)  |
+| RQ3 | Habilidade de inscrever-se em um canal | UC04  e US10     | Espectador |[Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio), [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) e [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)                           |
+| RQ4 | Habilidade de fazer login | UC05 e US06            | Streamer e Espectador |[Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio), [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) e [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)                                   |
+| RQ5 | Habilidade de adicionar um amigo | UC08  e US07            | Streamer e Espectador |[Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio), [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) e [Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia)                       |
+| RQ6 | Habilidade de seguir um canal | UC07  e US11            | Espectador |        [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio)                     |
+| RQ7 | Habilidade de assistir uma stream | UC09  e US20            | Espectador |     [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio)                    |
+| RQ8 | Habilidade de mudar nome da Stream | UC10  e US17            | Streamer |      [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista) e  [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)    |
+| RQ9 | Habilidade de transmitir Stream | UC03  e US15            | Streamer |       [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista) e [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes)       |
+| RQ10 | Habilidade de passar anúncios | UC11 e US18 | Streamer e Anunciante | [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio) e [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) e [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0) |
+| RQ11 | Habilidade de obter Streamkey | UC12 e US12 | Streamer | [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista) e [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) |
+| RQ12 | Habilidade de usar chat | UC02 e US21 e US24 | Streamer | [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista) e [Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes) |
 
 
 
