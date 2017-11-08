@@ -1,3 +1,11 @@
+## UC00 - Diagrama Geral de Casos de Uso
+
+Casos de Uso feitos de acordo com os rich pictures e cenários
+
+![Diagrama de Casos de Uso](https://s1.postimg.org/2kipnfm73z/Diagrama_Geral_da_Twitch.jpg)
+
+[Clique aqui para visualizar melhor a imagem.](https://s1.postimg.org/2kipnfm73z/Diagrama_Geral_da_Twitch.jpg)
+
 ## UC01 - Editar Perfil 
 
 Caso de Uso feito de acordo com o cenário editar perfil 
