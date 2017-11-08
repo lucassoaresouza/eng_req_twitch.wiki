@@ -13,7 +13,7 @@
 
 [Clique aqui](http://oi64.tinypic.com/15dqfwn.jpg) para ampliar a imagem.
 
-### Streamer Rationale
+### Streamer Rationale 1.3
 
 ![versão 1.3](https://uploaddeimagens.com.br/images/001/165/395/original/streamerestrela3.png?1510151351)
 *Versão 1.3: Adicionado a [Requisito de qualidade 10](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from), [Requisito de qualidade 8](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade#matriz-backward-from)
