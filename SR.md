@@ -6,6 +6,13 @@
 
 ## Strategic Rationale Model
 
-* Streamer Rationale
+### Usuário Rationale
+
+![Usuário Rationale](http://oi64.tinypic.com/15dqfwn.jpg)
+
+[Clique aqui](http://oi64.tinypic.com/15dqfwn.jpg) para ampliar a imagem.
+
+### Streamer Rationale
 ![streamer](https://uploaddeimagens.com.br/images/001/162/664/original/streamestrela.png?1509978847)
 
+### Espectador Rationale
