@@ -57,5 +57,3 @@
 * [Matrizes de Rastreabilidade](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Matrizes-de-Rastreabilidade)
 
 ***
-# Atas de Reunião
-* [Ata 1]()
