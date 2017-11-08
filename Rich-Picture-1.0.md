@@ -12,9 +12,10 @@
 
 # Mateus
 
+[![richpicture.png](https://s1.postimg.org/2kj80yjy27/richpicture.png)](https://postimg.org/image/6petd2h44r/)
+
 [Clique aqui](https://postimg.org/image/6petd2h44r/0ed930d8/) para ampliar a imagem
 
-[![richpicture.png](https://s1.postimg.org/2kj80yjy27/richpicture.png)](https://postimg.org/image/6petd2h44r/)
 
 # Taynara
 
