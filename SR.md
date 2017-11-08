@@ -1,5 +1,7 @@
 ## Strategic Rationale Model
 
+**Ferramenta utilizada:** OpenOME
+
 ### Usuário Rationale 1.1
 
 ![Usuário Rationale](http://oi64.tinypic.com/15dqfwn.jpg)
