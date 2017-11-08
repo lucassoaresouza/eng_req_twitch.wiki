@@ -2,7 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  07/11/2017    |  0.1  |  Criação do cenário | Lucas S. Souza |
 
-## C16 - Trasnmitir Anúncio Durante Stream
+## C16 - Transmitir Anúncio Durante Stream
 
 ### Objetivo
 
