@@ -30,8 +30,11 @@ Versão 1.1: [Link 1.1](https://uploaddeimagens.com.br/images/001/165/336/origin
 Versão 1.0: [Link 1.0](https://uploaddeimagens.com.br/images/001/162/664/original/streamestrela.png?1509978847)<br>
 * Versão inicial
 
-### Espectador Rationale
+### Espectador Rationale 1.1
 
 ![Espectador Rationale](http://oi68.tinypic.com/qyzdeh.jpg)
 
 [Clique aqui](http://oi68.tinypic.com/qyzdeh.jpg) para ampliar a imagem.
+
+Versão 1.0: [Link 1.0]()
+* Acrescentando novos Hardgoals e mudando Softgoal de Interação
