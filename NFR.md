@@ -19,4 +19,4 @@ versão anterior (https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jp
 
 ![Qualidade do Sisema](http://oi66.tinypic.com/2wfs708.jpg)
 
-[Clique aqui](http://oi66.tinypic.com/2wfs708.jpg para ampliar a imagem.
+[Clique aqui](http://oi66.tinypic.com/2wfs708.jpg) para ampliar a imagem.
