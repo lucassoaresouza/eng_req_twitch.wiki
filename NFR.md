@@ -20,3 +20,8 @@ versão anterior (https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jp
 ![Qualidade do Sisema](http://oi66.tinypic.com/2wfs708.jpg)
 
 [Clique aqui](http://oi66.tinypic.com/2wfs708.jpg) para ampliar a imagem.
+
+* Visibilidade Anuncio
+[![visibilidadeanuncio.jpg](https://s2.postimg.org/8vllvlcy1/visibilidadeanuncio.jpg)](https://postimg.org/image/q8vwag891/)
+
+[Clique aqui] (https://postimg.org/image/q8vwag891/) para ampliar a imagem.
