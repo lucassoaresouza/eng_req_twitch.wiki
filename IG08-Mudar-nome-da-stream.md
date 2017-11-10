@@ -1,5 +1,5 @@
 ### Interface Gráfica 08 - Mudar nome da stream
 
-![Mudar nome da srteam](https://s1.postimg.org/7s6kx7jptb/cadastro-twitch.png)
+![Mudar nome da stream](https://s2.postimg.org/kluxzat85/req8.png)
 
-[Clique aqui para visualizar melhor a imagem.](https://s1.postimg.org/7s6kx7jptb/cadastro-twitch.png)
+[Clique aqui para visualizar melhor a imagem.](https://s2.postimg.org/kluxzat85/req8.png)
