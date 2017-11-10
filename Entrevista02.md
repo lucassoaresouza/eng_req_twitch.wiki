@@ -26,9 +26,9 @@ Resposta: Estimado Mateus,
 Obrigado pela sua mensagem e lhes desejo boa sorte.<br>
 
 * Imagem do email
-[![entrevistaanunciante.png](https://s2.postimg.org/insvf083t/entrevistaanunciante.png)](https://postimg.org/image/pr0qumdj9/)
+[![entrevistaanunciante.png](https://s2.postimg.org/m8oqybs3t/entrevistaanunciante.png)](https://postimg.org/image/tbwmdxxj9/)
 
-[Clique aqui] (https://postimg.org/image/pr0qumdj9/) para ampliar a imagem.
+[Clique aqui] (https://postimg.org/image/tbwmdxxj9/) para ampliar a imagem.
 
  
 
