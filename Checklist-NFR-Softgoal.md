@@ -21,8 +21,8 @@ Data: 06/11/2016
 ### 2 - Operacionalização
 | **Item de Inspeção** | operacionalização|
 |------------------|---|
-|      **Questões**     | 3. O nome da operacionalização reflete uma forma exequível de realizar ou não as características abstratas, demonstrando uma ação, execução ou funcionalidade ?<br><br> 4. Em uma decomposição de operacionalização a operação pai está localizada acima das operacionalização filhas? |
-| **Resposta**         | 3. Sim<br> 4. Sim  |
+|      **Questões**     | 3. O nome da operacionalização devem ser escritas no infinitivo e refletem uma forma exequível de realizar ou não as características abstratas, demonstrando uma ação, execução ou funcionalidade ?<br><br> 4. Em uma decomposição de operacionalização a operação pai está localizada acima das operacionalização filhas? |
+| **Resposta**         | 3. Não<br> 4. Sim  |
 | **Modificações**     | Nenhuma  |
 
 ### 3 - Claim Softgoal
