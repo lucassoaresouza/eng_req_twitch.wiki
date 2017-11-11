@@ -4,12 +4,14 @@
 
 ### Usuário Rationale 1.1
 
-![Usuário Rationale](http://oi64.tinypic.com/15dqfwn.jpg)
+![Usuário Rationale](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/usuariorationale2.png)
 
 [Clique aqui](http://oi64.tinypic.com/15dqfwn.jpg) para ampliar a imagem.
 
-Versão 1.0: [Link 1.0]()
+Versão 1.0: [Link 1.0](https://camo.githubusercontent.com/67ce6de1e1052b663e5735c0bfd4b2522d08dffc/687474703a2f2f6f6936342e74696e797069632e636f6d2f3135647166776e2e6a7067)
 * Acrescentando novos Hardgoals e mudando Softgoal de Interação
+* Acrescentando Twitch como agente para dependência
+* Acrescentando softgoal de "Informações atualizadas"
 
 ### Streamer Rationale 1.3
 
