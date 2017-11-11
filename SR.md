@@ -27,9 +27,11 @@ Versão 1.0: [Link 1.0](https://uploaddeimagens.com.br/images/001/162/664/origin
 
 ### Espectador Rationale 1.1
 
-![Espectador Rationale](http://oi68.tinypic.com/qyzdeh.jpg)
+![Espectador Rationale](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/usuario2.png)
 
-[Clique aqui](http://oi68.tinypic.com/qyzdeh.jpg) para ampliar a imagem.
+[Clique aqui](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/usuario2.png) para ampliar a imagem.
 
-Versão 1.0: [Link 1.0]()
-* Acrescentando novos Hardgoals e mudando Softgoal de Interação
+Versão 1.0: [Link 1.0](https://camo.githubusercontent.com/03d966561c9ec006c416949ed7083c639a2b2fd9/687474703a2f2f6f6936382e74696e797069632e636f6d2f71797a6465682e6a7067)
+* Acrescentando novos Hardgoals 
+* Acrescentando Softgoal de colaboração
+* Acrescentando novas decomposições no Hardgoal "O usuário envie cheer"
