@@ -8,32 +8,6 @@
 | 11/10/2017     |  0.6 | Criando a US22 e US23 | Emanoel Belchior |
 
 ----
-# Cronograma
-* Sprint 0:
-   * Duração: 1 semana.
-
-| História de Usuário | Prioridade |
-|---------------------|--------------|
-| US01 Página Inicial Twitch | Alta |
-| US02 Cadastrar Usuário | Alta |
-| US03 Visualizar Usuário | Média |
-| US06 Login Usuário | Média |
-
-### Critérios de Aceitação 
-* US01
-   * Deve ser responsivo.
-   * Deve ser das cores oficiais da logo: roxo.
-   * Apresentar conteúdo importante.
-
-* US02
-   * Deve validar ter campos obrigatórios.
-   * Apresentar mensagem de erro em caso de falta de dados ou dados incorretos.
-   * Cadastrar com a conta da Twitch e com o Facebook.
-
-* US04
-   * Deve ter opção de login com a conta da Twitch.
-   * Login com o Facebook.
-
 * Sprint 1:
    * Duração: 2 semanas.
 
