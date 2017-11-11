@@ -10,7 +10,7 @@
 | [US03](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US03--Visualizar-Usuario) Visualizar Usuário | Média |
 | [US06](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US06--Login-de-Usuario) Login Usuário | Média |
 
-## Tasks e Critérios de aceitação
+## Tasks e Critérios de Aceitação
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
