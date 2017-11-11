@@ -1,7 +1,7 @@
 ## Strategic Dependency Model 1.1
 ![Dependência](http://oi63.tinypic.com/iyo0hd.jpg)
 
-[Clique aqui](http://oi63.tinypic.com/iyo0hd.jpg) para ampliar a imagem.
+[Clique aqui](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/dependenciaantigo.png) para ampliar a imagem.
 
 Versão 1.0: [Link 1.0]()
 * Acrescentando a Twitch como Agente
