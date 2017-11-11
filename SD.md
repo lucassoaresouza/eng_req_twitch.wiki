@@ -5,3 +5,4 @@
 
 Versão 1.0: [Link 1.0]()
 * Acrescentando a Twitch como Agente
+* Acrescentando dependências entre Twitch, Streamer, Usuário e Espectador.
