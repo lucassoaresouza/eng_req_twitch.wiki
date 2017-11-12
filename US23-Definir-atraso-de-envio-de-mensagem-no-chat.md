@@ -1,6 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  11/10/2017    |  0.1  |  Início do documento | Emanoel Belchior E. de França |
+|  28/10/2017    |  0.2 | Adicionando Dependência | Mateus Vieira |
 
 ----
 
