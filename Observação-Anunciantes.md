@@ -1,17 +1,18 @@
-## Elicitação de Requisito – Observação
-
-A observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implantado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. A observação nesse caso será utilizada para levantar as funcionalidades para anunciantes dentro da Twitch.
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  13/09/2017    |  0.1  |  Elicitação de Requisito – Observação    | Mateus Roriz |
+---
+# Observação
+<p align ="justify"> A observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implantado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. A observação nesse caso será utilizada para levantar as funcionalidades para anunciantes dentro da Twitch. </p>
 
 ## Tipo de Usuário/Ator
-Anunciantes
+* Anunciantes.
 
 ## Objetivos
-
-Procurar visualizar as funcionalidades reservadas para os anunciantes dentro da Twitch
+<p align ="justify"> Procurar visualizar as funcionalidades reservadas para os anunciantes dentro da Twitch. </p>
 
 ## Observação
-
-A equipe realizou a Observação analisando e monitorando as propagandas e como elas se comportavam no site, algumas funcionalidades levantadas foram:
+<p align ="justify"> A equipe realizou a Observação analisando e monitorando as propagandas e como elas se comportavam no site, algumas funcionalidades levantadas foram: </p>
 
 1. Capacidade de passar um vídeo curto da empresa durante Streams.
 
@@ -21,9 +22,6 @@ A equipe realizou a Observação analisando e monitorando as propagandas e como 
 
 4. Capacidade de fazer propagandas em blocos ao lado da tela de reprodução das Streams.
 
-5. Capacidade de fazer doação de jogos para usuários da Twitch Prime
+5. Capacidade de fazer doação de jogos para usuários da Twitch Prime.
 
-6. Capacidade de doar premios dentro de jogos para usuários da Twitch Prime
-
-
-
+6. Capacidade de doar premios dentro de jogos para usuários da Twitch Prime.
