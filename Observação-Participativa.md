@@ -1,21 +1,21 @@
-## Elicitação de Requisito - Observação Participativa
-
-A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, onde o engenheiro de requisitos passa a agir como um determinado usuário para entender suas necessidades e funcionalidades.
-Aqui a observação participativa será utilizada para o levantamento dos requisitos do ator streamer da TwitchTv.
-
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Observação Participativa, Iniciar Stream, Moderar Chat   | Emanoel Belchior |
+|  24/09/2017    |  0.2  |  Iniciar Stream, Moderar Chat    | Vinicius Carvalho |
+---
+# Observação Participativa
+<p align ="justify"> A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, onde o engenheiro de requisitos passa a agir como um determinado usuário para entender suas necessidades e funcionalidades. Aqui a observação participativa será utilizada para o levantamento dos requisitos do ator streamer da Twitch. </p>
 
 ## Tipo de Usuário/Ator
-Streamer
+* Streamer.
 
 ## Objetivos
-
-Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a twitch.
+<p align ="justify"> Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a Twitch. </p>
 
 ## Referências
+* [Twitch.tv](https://help.twitch.tv/customer/pt_br/portal/articles)
 
-[Twitch.tv](https://help.twitch.tv/customer/pt_br/portal/articles)
-
-## Observação Participativa
+## Observação Participativa (Streamers)
 
 #  **Iniciar uma stream**
 
