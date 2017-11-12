@@ -10,7 +10,7 @@
 * A ferramenta utilizada para a elaboração do questionários e coleta de dados foi o <b> Google Forms. </b>
 
 # Conclusão 
-Com os resultados de 130 respostas, podemos notar o tipo de usuário que utiliza a Twitch e os motivos pra isso, ou seja, os conteúdos que os usuários mais assistem. Também foi possível identificar os problemas mais frequentes por eles enfrentados, em sua maioria problemas de usabilidade, "bugs" no sistema e anúncios do meio das streams. Um problema encontrada também é que a rede não é muito utilizada para o meio social, 74,6% dos usuários não adicionam amigos na Twitch. Os usuários não doam dinheiro frequentemente para os canais que assistem, porém 56,9% é inscrito em canais (o que significa que ajudam financeiramente os canais). 
+<p align ="justify"> Com os resultados de 130 respostas, podemos notar o tipo de usuário que utiliza a Twitch e os motivos pra isso, ou seja, os conteúdos que os usuários mais assistem. Também foi possível identificar os problemas mais frequentes por eles enfrentados, em sua maioria problemas de usabilidade, "bugs" no sistema e anúncios do meio das streams. Um problema encontrada também é que a rede não é muito utilizada para o meio social, 74,6% dos usuários não adicionam amigos na Twitch. Os usuários não doam dinheiro frequentemente para os canais que assistem, porém 56,9% é inscrito em canais (o que significa que ajudam financeiramente os canais). </p>
 
 # Resultados
 * Obs.: Em questões com o resultados de 1 a 5, significa: 1 - Discordo plenamente e 5 - Concordo plenamente.
