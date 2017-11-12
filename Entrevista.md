@@ -4,7 +4,7 @@
 |  10/09/2017    |  0.2  |  2.5. Entrevista    | Vinícius Carvalho |
 |  30/09/2017    |  0.3  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Stéfane Souza |
 |  11/11/2017    |  0.4  |  1. Entrevistas    | Stéfane Souza |
-|  11/11/2017    |  0.5 |   4. Entrevista (Anunciante)   | Mateus Roriz |  
+|  11/11/2017    |  0.5 |   4. Entrevistas (Anunciante)   | Mateus Roriz |  
 
 ----
 # Índice
@@ -26,6 +26,11 @@
 &nbsp;&nbsp;[4.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#42-tipo-de-entrevista)
 &nbsp;&nbsp;[4.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#43-tipo-de-usu%C3%A1rio)
 &nbsp;&nbsp;[4.4 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#44-entrevista)
+[5. Entrevista (Anunciante)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#5-entrevista-anunciante)
+&nbsp;&nbsp;[5.1 Objetivo da Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#51-objetivo-da-entrevista)
+&nbsp;&nbsp;[5.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#52-tipo-de-entrevista)
+&nbsp;&nbsp;[5.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#53-tipo-de-usu%C3%A1rio)
+&nbsp;&nbsp;[5.4 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#54-entrevista)
 
 ----
 
@@ -102,7 +107,7 @@ Uma coisa legal é que se você coloca uma música com copyright na twitch, quan
 
 # 4. Entrevista (Anunciante)
 ## 4.1 Objetivo da Entrevista
-<p align ="justify"> Conhecer os aspectos que motivam e justifica a utilização do sistema para anunciar. Identificar os tipos de interações entre o Anunciante e outros atores do sistema. </p>
+<p align ="justify"> Conhecer os aspectos que motivam e justificam a utilização do sistema da Twitch para anunciar. Identificar os tipos de interações entre o Anunciante e outros atores do sistema. </p>
 
 ## 4.2 Tipo de Entrevista
 Fechada com questões pré-definidas.
@@ -130,6 +135,33 @@ Obrigado pela sua mensagem e lhes desejo boa sorte.<br>
 
 [Clique aqui] (https://postimg.org/image/tbwmdxxj9/) para ampliar a imagem.
 
+---
 
-# 5. Referência Bibliográfica
+# 5. Entrevista (Anunciante)
+## 5.1 Objetivo da Entrevista
+<p align ="justify"> Conhecer os aspectos que motivam e justificam a utilização do sistema da Twitch para anunciar. Identificar os tipos de interações entre o Anunciante e outros atores do sistema. </p>
+
+## 5.2 Tipo de Entrevista
+Fechada com questões pré-definidas.
+
+## 5.3 Tipo de Usuário
+* Anunciante.
+
+## 5.4 Entrevista
+#### Entrevistado: Anônimo. (Representante da Twitch).
+#### Entrevista feita por Mateus.
+
+**1. Quais papeis um possível anunciante parceiro do site poderia exercer no sistema?**
+
+**2. Em que maneiras um possível anunciante pode interagir com o site?**
+
+Resposta: Até o momento de revisão deste documento(12/11/2017) ainda não obtivemos resposta por parte da Twitch, além de uma mensagem automática que pode ser encontrada na imagem a seguir. 
+
+
+* Imagem do email
+[![entrevistatwitch.png](https://s1.postimg.org/1b364p0lqn/entrevistatwitch.png)](https://postimg.org/image/5fyrgsxrt7/)
+
+[Clique aqui] (https://postimg.org/image/5fyrgsxrt7/) para ampliar a imagem.
+
+# 6. Referência Bibliográfica
 * Para a elaboração do tópico 1, foi utilizado o material disponibilizado pelos professores da matéria relacionado com Módulo III - Elicitação. 
