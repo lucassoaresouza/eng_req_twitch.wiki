@@ -80,7 +80,7 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 ![Diagrama de Casos de Uso](https://s1.postimg.org/3ccqhb93nj/Casode_Uso_Modera_o.jpg)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/7h8btf69q3/)
 
-## UC14 - Usar Chat 
+## UC12 - Usar Chat 
 
 Caso de Uso feito de acordo com o cenário usar o chat
 
