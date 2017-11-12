@@ -101,6 +101,10 @@
    * Cores padrão da Twitch.
    * Mandar mensagem com código pelo chat.
 
+* US 25 / US26
+   * Usuários podem moderar o chat
+   * O moderador deve ser informado de seu cargo
+   * Bloquear acesso ao chat de um usuário cadastrado
 ----
 ## Backlog do Projeto
 
