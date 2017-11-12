@@ -22,7 +22,10 @@ Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey
 
 ![Diagrama de Casos de Uso](https://media.discordapp.net/attachments/379078973793107969/379079817162653696/UseCase-corrigido.jpg?width=491&height=474)
 
-[Versão anterior](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+[Clique aqui para visualizar melhor a imagem.](https://s20.postimg.org/hbe3grxn1/Use_Case-corrigido.jpg)
+
+Versão 1.0: [Link 1.0](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+
 * Remoção do ator telespectador
 
 
