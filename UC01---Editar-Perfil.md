@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Descrição, Atores, Pré-Condições, Fluxo de Eventos, Regra de Negócio, Pós-Condição    | Taynara Carvalho |
+---
 ## UC01 - Editar Pefil
 
 ### 1. Descrição
@@ -63,8 +67,6 @@
 | Biografia           | String de até 300 caracteres | Não             |Exemplo: Oi eu sou o Goku                  |
 | E-mail           | String de até 32 caracteres | Não            | Exemplo: gokupoderoso@gmail.com   |
 
-
-
 ### 6. Pós-condição
 
-* Não se aplica.
+* O perfil será atualizado.
