@@ -1,7 +1,8 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  13/09/2017    |  0.1  |  Resultado    | Stéfane Souza |
-|  11/11/2017    |  0.2  |  Questionário, Conclusão    | Stéfane Souza |
+|  13/09/2017    |  0.1  |  Criação das perguntas e divulgação | Taynara Carvalho |
+|  13/09/2017    |  0.2  |  Resultado    | Stéfane Souza |
+|  11/11/2017    |  0.3  |  Questionário, Conclusão    | Stéfane Souza |
 ---
 
 # Questionário
