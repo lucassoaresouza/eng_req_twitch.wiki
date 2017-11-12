@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Descrição, Atores, Pré-Condições, Fluxo de Eventos, Regra de Negócio, Pós-Condição    | Stéfane Souza |
+---
 ### 1. Descrição
 
 O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
@@ -10,7 +14,10 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 
 * Acesso à internet.
 
-### 4. Fluxo de Eventos Principal
+### 4. Fluxo de Eventos 
+#### 4.1 Fluxo Principal
+* Este caso de uso se inicia quando o usuário acessa o site.
+
 1. O usuário entra no site da Twitch.
 2. O usuário clica na opção "Cadastrar-se" no canto superior do site. [FA01]
 3. O usuário preenche os dados de usuário, email, senha, nascimento. [FE01]
@@ -19,7 +26,7 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 6. O usuário está cadastrado. 
 7. O caso de uso é encerrado.
 
-### 5. Fluxos Alternativos
+#### 4.2 Fluxos Alternativos
 [FA01] - Conectar com Facebook
 1. No passo 2 do fluxo principal, o usuário escolhe por Conectar com Facebook para o cadastro.
 2. Uma aba do facebook é apresentada;
@@ -30,13 +37,13 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 7. O usuário clica em "Cadastrar".
 8. Volta para o passo 6 do fluxo principal.
 
-### 6. Fluxo de Exceção
+#### 4.3 Fluxo de Exceção
 [FE01] - Dados duplicados 
 1. O usuário informa um dado solicitado no cadastro.
 2. O sistema retorna com a mensagem que já existe um usuário com o mesmo nome ou email já cadastrado.
 3. Volta para o passo 3 do fluxo principal.
 
-### 7. Regra de Negócio
+### 5. Regra de Negócio
 | Campo               | Obrigatoriedade | Valor               |
 |---------------------|-----------------|---------------------|
 | Email           | Sim             | Exemplo: exemplo@email.com        |
@@ -44,7 +51,5 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 | Usuário            | Sim             | Exemplo: nomeGames   |
 | Nascimento | Sim             | Exemplo: 04/10/1996                   |
 
-### 8. Pós-Condição
-* Não se aplica.
-### 9. Cenários Chave
-1. Cadastrar na Twitch
+### 6. Pós-Condição
+* O usuário está cadastrado na Twitch.
