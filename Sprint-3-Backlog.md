@@ -5,6 +5,7 @@
 * Sprint 3:
    * Duração: 1 semana.
 
+### Sprint Backlog
 | História de Usuário | Prioridade |
 |---------------------|--------------|
 | [US17](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US17-Editar-Stream-em-um-Canal) Editar Dados da Stream | Média |
