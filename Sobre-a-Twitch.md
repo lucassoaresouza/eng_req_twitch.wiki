@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  11/11/2017    |  0.1  |  Sobre a Twitch    | Stéfane Souza |
+---
 <p align="center"> 
 <img src="https://i.imgur.com/uAA56Ky.png">
 </p>
