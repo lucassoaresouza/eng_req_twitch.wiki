@@ -16,4 +16,8 @@ Em reunião foi decidido que para cada NFR a pessoa deve elaborar a correção d
 Os membros do grupo especifico de cada NFR identificaram os erros e a correção foi realizada e publicada. 
 
 ## Acompanhamento
-Todos os erros encontrados foram corrigidos. 
+Todos os erros encontrados foram corrigidos.
+
+## Checklist do NFR
+
+- [Checklist NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-NFR-Softgoal) 
