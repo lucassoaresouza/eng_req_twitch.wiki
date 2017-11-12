@@ -17,3 +17,7 @@ Os membros do grupo identificaram os erros e a correção foi realizada e revisa
 
 ## Acompanhamento
 Todos os erros encontrados foram corrigidos. 
+
+## Checklist dos Diagramas de Caso de Uso
+
+* [Checklist Diagrama de Caso de Uso](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Diagrama-de-Caso-de-Uso)
