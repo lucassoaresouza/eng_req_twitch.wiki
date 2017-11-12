@@ -6,7 +6,7 @@
 <img src="https://i.imgur.com/uAA56Ky.png">
 </p>
 
-Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o principal serviço de vídeo social e comunidade de cultura de videogames do mundo, que agora engloba uma variedade de conteúdo emergente surgido por seus usuários. Como resultado, 15 milhões de visitantes se reúnem diariamente para interagir sobre videogames, música, artes criativas, suas vidas e mais com mais de 2 milhões de criadores únicos que transmitem todos os meses.
+<p align ="justify"> Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o principal serviço de vídeo social e comunidade de cultura de videogames do mundo, que agora engloba uma variedade de conteúdo emergente surgido por seus usuários. Como resultado, 15 milhões de visitantes se reúnem diariamente para interagir sobre videogames, música, artes criativas, suas vidas e mais com mais de 2 milhões de criadores únicos que transmitem todos os meses. </p>
 
 # Dados / Números
 * 15 milhões de usuários ativos diariamente
@@ -18,7 +18,7 @@ Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o princip
 * 65+ milhões criados pela comunidade Twitch para instituições de caridade
 
 # Por que as pessoas fazem stream (transmitem conteúdo)?
-É divertido e representa uma nova rede social convincente para se conectar com amigos e fãs sobre um amor compartilhado de jogos e outros interesses. Muitos criadores de conteúdo estão ganhando a vida com o Twitch com base apenas em como eles entretam e interagem com seus públicos.
+<p align ="justify"> É divertido e representa uma nova rede social convincente para se conectar com amigos e fãs sobre um amor compartilhado de jogos e outros interesses. Muitos criadores de conteúdo estão ganhando a vida com o Twitch com base apenas em como eles entretam e interagem com seus públicos. </p>
 
 # Por que as pessoas estão assistindo o Twitch?
 * As pessoas gostam de assistir a outros que são altamente qualificados ou extremamente divertidos quando envolvem um interesse compartilhado.
@@ -34,4 +34,4 @@ Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o princip
 * Eventos: as convenções em todo o mundo abraçaram o Twitch para painéis, conferências de imprensa e atividades de show floor.
 
 # Referência
-* Tradução livre da página "About" do site da Twitch. Disponível em: [About](https://www.twitch.tv/p/about/)
+* Tradução livre da página "About" do site da Twitch. Disponível em: <https://www.twitch.tv/p/about/>
