@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Descrição, Atores, Pré-Condições, Fluxo de Eventos, Pós-Condição    | Taynara Carvalho |
+---
 ### 1. Descrição
 
 1. Descrição: Este caso de uso é destinado ao usuário e através deste é permitido adicionar amigo.
