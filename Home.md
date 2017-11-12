@@ -1,12 +1,15 @@
 <p align="center"> 
-<img src="https://i.imgur.com/lclUU5U.png">
+<img src="https://i.imgur.com/3cGOTAp.png">
 </p>
 
-## Sobre
+## Sobre o Projeto
+<p align ="justify">  Ao longo do semestre na matéria de Requisitos de Software do curso de Engenharia de Software da Universidade de Brasília - Campus Gama, o grupo deverá aplicar as técnicas, conceitos e utilizar ferramentas lecionadas pelos professores para elicitar, modelar e analisar requisitos da Twitch, plataforma escolhida pelo grupo. </p>
 
-Twitch é a principal plataforma de vídeo social e comunidade do mundo para a cultura de videogames. Além de streaming de jogos o site também exibe várias competições e eventos de e-sports.
+## A Twitch
+<p align ="justify"> Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o principal serviço de vídeo social e comunidade de cultura de videogames do mundo, que agora engloba uma variedade de conteúdo emergente surgido por seus usuários. Como resultado, 15 milhões de visitantes se reúnem diariamente para interagir sobre videogames, música, artes criativas, suas vidas e mais com mais de 2 milhões de criadores únicos que transmitem todos os meses. </p>
+<p align ="justify"> Twitch é a principal plataforma de vídeo social e comunidade do mundo para a cultura de videogames. Além de streaming de jogos o site também exibe várias competições e eventos de e-sports. </p>
 
-## Time
+## Integrantes do **Grupo 04**
 
 |              **Nome**                |            **__Email__**             |     **GitHub** |
 |:-------------------------------:|:---------------------------:|:---------------------------:| 
