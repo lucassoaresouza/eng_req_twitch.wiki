@@ -9,7 +9,7 @@
 [Clique aqui](https://i.imgur.com/fEeUYcD.png) para ampliar a imagem
 
 # Mateus
-[![argumentacao1.png](https://s8.postimg.org/3ntdvpvmd/argumentacao1.png)]
+![argumentacao1.png](https://s8.postimg.org/3ntdvpvmd/argumentacao1.png)
 [Clique aqui](https://postimg.org/image/4dc682w5t/) para ampliar a imagem
 
 # Taynara
