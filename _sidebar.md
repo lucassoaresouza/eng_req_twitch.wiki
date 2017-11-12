@@ -39,7 +39,7 @@
    * [Histórias de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#backlog-do-projeto)
    * [Backlog](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
    * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos)
-   * [Planejamento das Sprints](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#sprints)
+   * [Planejamento das Sprints](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#planejamento-das-sprints)
 
 * Intencional ou Orientada à Meta
 
