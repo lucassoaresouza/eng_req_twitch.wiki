@@ -12,80 +12,10 @@
 ### Sprints
 * [Sprint 0](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-0--Backlog)
 * [Sprint 1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-1-Backlog)
-* [Sprint 2]()
-* [Sprint 3]()
-* [Sprint 4]()
+* [Sprint 2](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-2-Backlog)
+* [Sprint 3](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-3-Backlog)
+* [Sprint 4](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-4-Backlog)
 
-* Sprint 2:
-   * Duração: 2 semanas.
-
-| História de Usuário | Prioridade |
-|---------------------|--------------|
-| US11 Seguir Canal de Stream | Alta |
-| US14 Iniciar Stream em um Canal | Alta |
-| US12 Gerar Stream Key para Transmissão de Stream | Alta |
-| US13 Fazer Conexão da Stream com o OBS | Alta |
-| US15 Transmitir Stream em um Canal | Alta |
-| US16 Parar Transmissão de Stream em um Canal | Média |
-
-### Critérios de Aceitação 
-* US11
-   * Ter ícones padrão para melhor identificação.
-   * Ícones das cores oficiais.
-
-* US15 e US16
-   * Ter ícones padrão para melhor identificação.
-   * Ícones das cores oficiais.
-   * Exibir mensagem de confirmação para começar e parar a transmissão.
-
-* Sprint 3:
-   * Duração: 1 semana.
-
-| História de Usuário | Prioridade |
-|---------------------|--------------|
-| US17 Editar Dados da Stream | Média |
-| US18 Transmitir Anúncio em uma Stream | Alta |
-| US19 Listar Canais Recomendados | Média | 
-| US20 Assistir Stream | Alta |
-
-### Critérios de Aceitação 
-* US17
-   * Ter ícones padrão para melhor identificação.
-   * Ícones das cores oficiais.
-   * Mensagem de confirmação para erros ou falta de dados.
-
-* US19
-   * Separar em classificação de gênero, jogos mais assistidos. 
-
-* US20
-   * Ter vários tipos de resoluções. 
-
-* Sprint 4:
-   * Duração: 1 semana.
-
-| História de Usuário | Prioridade |
-|---------------------|--------------|
-| US21 Conversar via Chat da Stream | Alta |
-| US22 Restringir chat para assinantes | Média |
-| US23 Definir atraso de envio de mensagem no chat | Alta |
-| US24 Trocar Mensagens entre Usuários no Chat | Média |
-| US25 Eleger Moderador de Chat da Stream | Alta |
-| US26 Banir Usuário de Chat da Stream | Média |
-
-### Critérios de Aceitação 
-* US21 / US24 
-   * Ícones universais para melhor conhecimento do usuário.
-   * Cores padrão da Twitch.
-   * Mandar mensagem com código pelo chat.
-
-* US 25
-   * Usuários podem moderar o chat
-   * O moderador deve ser informado de seu cargo
-   * Destacar a mensagem do moderador
-
-* US 26
-   * Bloquear acesso ao chat de um usuário cadastrado
-   * Informar ao usuário o bloqueio
 ----
 ## Backlog do Projeto
 
