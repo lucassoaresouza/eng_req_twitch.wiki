@@ -13,11 +13,11 @@
 versão anterior (https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jpg)
 
 * Boa performance CHAT
-![Performance chat](https://uploaddeimagens.com.br/images/001/162/681/original/chatperformance.jpg?1509979198)
+![Performance chat](https://cdn.discordapp.com/attachments/379078973793107969/379079376454549506/novo.jpg)
 
 * Qualidade do Sistema
 
-![Qualidade do Sisema](http://oi66.tinypic.com/2wfs708.jpg)
+![Qualidade do Sistema](http://oi66.tinypic.com/2wfs708.jpg)
 
 [Clique aqui](http://oi66.tinypic.com/2wfs708.jpg) para ampliar a imagem.
 
