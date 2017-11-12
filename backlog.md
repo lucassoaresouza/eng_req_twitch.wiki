@@ -9,36 +9,12 @@
 | 12/11/2017     |  0.7 | US24 e US26 | Emanoel Belchior |
 
 ----
-* Sprint 1:
-   * Duração: 2 semanas.
-
-| História de Usuário | Prioridade |
-|---------------------|--------------|
-| US04 Deletar Usuário | Baixa |
-| US05 Editar Perfil de Usuário | Média |
-| US08 Listar Canais por Jogo | Média |
-| US10 Inscrever-se em um canal de stream | Alta |
-| US07 Adicionar amigos | Média |
-| US09 Listar amigos online | Média |
-
-### Critérios de Aceitação 
-* US04
-   * Exibir mensagem de confirmação ao clica no botão de deletar.
-
-* US05
-   * Deve validar ter campos obrigatórios.
-   * Apresentar mensagem de erro em caso de falta de dados ou dados incorretos.
-
-* US08
-   * Listar por categoria e gênero.
-   
-* US10
-   * Mensagem de confirmação para se inscrever no canal.
-   * Ter mais de uma opção de pagamento.
-
-* US07 e US09
-   * Ter ícones padrão para melhor identificação.
-   * Ícones das cores oficiais. 
+### Sprints
+* [Sprint 0](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-0--Backlog)
+* [Sprint 1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-1-Backlog)
+* [Sprint 2]()
+* [Sprint 3]()
+* [Sprint 4]()
 
 * Sprint 2:
    * Duração: 2 semanas.
