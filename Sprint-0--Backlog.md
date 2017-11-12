@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  11/11/2017    |  0.1  |  Planejamento Sprint 0    | Taynara Carvalho |
+---
 * Sprint 0:
    * Duração: 1 semana.
 
