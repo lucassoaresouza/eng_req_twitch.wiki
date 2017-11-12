@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Descrição, Atores, Pré-Condições, Fluxo de Eventos, Regra de Negócio, Pós-Condição    | Lucas Soares |
+---
 ## UC04 - Inscrever-se em um canal
 
 ### 1. Descrição
@@ -18,11 +22,12 @@
 
 *   Este caso de uso se inicia quando o usuario loga no sistema
 1. O usuário acessa um canal.
-2. O usuário clica no botão "inscrever-se".
+2. O usuário clica no botão "Inscrever-se".
 3. O sistema fornece um formulário.
 4. O usuário preenche as opões de inscrição.
 5. O usuário preeche as opções de assinatura.
-6. O usuário confirma a inscrição.
+6. O usuário confirma a inscrição. **[FE01]**
+7. O caso de uso é encerrado. 
 
 #### 4.2 Fluxos Alternativos
 
