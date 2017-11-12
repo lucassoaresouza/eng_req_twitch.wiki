@@ -1,6 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  06/11/2017    |  0.1  |  Início do documento | Lucas S. Souza |
+|  28/10/2017    |  0.2 | Adicionando Dependência | Mateus Vieira |
 
 ----
 
