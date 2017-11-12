@@ -1,5 +1,5 @@
 Checklist de inspeção do Diagrama de Caso de Uso<br>
-Inspetor: Taynara Carvalho <br>
+Autor: Taynara Carvalho <br>
 Data: 04/11/2016
 
 ### Checklist dos itens de inspeção
