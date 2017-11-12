@@ -114,7 +114,7 @@ Fechada com questões pré-definidas.
 
 **2. Excluindo o relacionamento monetário, como tem sido a sua parceria com a Twitch?**
 
-**3. Em que maneiras vocês podem interagir com o site da Twitch? **
+**3. Em que maneiras vocês podem interagir com o site da Twitch?**
 
 Resposta(Tradução Livre): Estimado Mateus,
           Lamento informar-te que a informação que solicita é confidencial e não podemos compartilha-la com alguém que não seja o cliente. Minha recomendação é que se comunique com a Twitch para que eles possam ajudar a responder as suas perguntas.<br>
