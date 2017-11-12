@@ -1,3 +1,8 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  30/10/2017    |  0.1  |  Verificação dos Casos de Uso    | Stéfane Souza |
+|  05/11/2017    |  0.2  |  Correção da verificação dos Casos de Uso, Checklist    | Stéfane Souza |
+---
 ## Planejamento
 <p align ="justify"> Os membros do grupo revisaram os documentos visando a melhoria dos mesmos realizando o método escolhido para aplicação da Inspeção. O documento a ser inspecionados é o de Especificação de Caso de Uso.
 
