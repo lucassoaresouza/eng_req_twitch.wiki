@@ -33,5 +33,5 @@ Desde o lançamento em 2011, a Twitch desenvolveu sua reputação como o princip
 * Editorial: Todos os principais sites de mídia de videogames têm um canal Twitch para trazer conteúdo ao vivo para seus leitores.
 * Eventos: as convenções em todo o mundo abraçaram o Twitch para painéis, conferências de imprensa e atividades de show floor.
 
-## Referência
+# Referência
 * Tradução livre da página "About" do site da Twitch. Disponível em: [About](https://www.twitch.tv/p/about/)
