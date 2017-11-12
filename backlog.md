@@ -6,6 +6,7 @@
 |  27/09/2017    |  0.4  |  Fazendo novas histórias | Emanoel Belchior |
 | 27/09/2017     |  0.5 | Adição do campo "Prioridade" | Lucas S. Souza |
 | 11/10/2017     |  0.6 | Criando a US22 e US23 | Emanoel Belchior |
+| 12/11/2017     |  0.7 | US24 e US26 | Emanoel Belchior |
 
 ----
 * Sprint 1:
@@ -101,10 +102,14 @@
    * Cores padrão da Twitch.
    * Mandar mensagem com código pelo chat.
 
-* US 25 / US26
+* US 25
    * Usuários podem moderar o chat
    * O moderador deve ser informado de seu cargo
+   * Destacar a mensagem do moderador
+
+* US 26
    * Bloquear acesso ao chat de um usuário cadastrado
+   * Informar ao usuário o bloqueio
 ----
 ## Backlog do Projeto
 
