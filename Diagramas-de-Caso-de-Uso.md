@@ -25,6 +25,7 @@ Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey
 [Versão anterior](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
 * Remoção do ator telespectador
 
+
 ## UC04 - Inscrever-se em um Canal
 
 Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
