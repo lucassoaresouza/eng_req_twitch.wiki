@@ -8,12 +8,15 @@
 ### Facilidade de uso e segurança da conta 1.1
 ![Segurança de conta](https://s1.postimg.org/5wthpejra7/nfrste.jpg)
 
-### Qualidade da Stream 1.1
+### Qualidade da Stream 1.2
 
-![Qualidade STREAM](https://s1.postimg.org/3v8bkyb15b/quali222.jpg)
+![Qualidade STREAM](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/955d6ecde784012d5d1d0151ecd732b0e9d9d43c/NFRQualidade12.png)
+*Corrigindo priorização, adicionado claim para Selecionar idioma, corrigido nome do softgoal "Boa qualidade", padronizando nome
 
-[VERSÃO ANTERIOR](https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jpg)
+Versão 1.1: [Link 1.1](https://s1.postimg.org/3v8bkyb15b/quali222.jpg)
+*Corrigindo impactos
 
+Versão 1.0: [Link 1.0](https://s1.postimg.org/594xm5kndb/softgoal_Qualidade_Stream.jpg)
 ### Boa performance do Chat 1.1
 
 ![Performance chat](https://cdn.discordapp.com/attachments/379078973793107969/379079376454549506/novo.jpg)
