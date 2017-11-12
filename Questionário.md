@@ -1,6 +1,15 @@
-## Questionário
-A técnica do questionário foi aplicada dentro do Perfil de Telespectadores da Twitch.
-## Resultados
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  13/09/2017    |  0.1  |  Resultado    | Stéfane Souza |
+|  11/11/2017    |  0.2  |  Questionário    | Stéfane Souza |
+---
+
+# Questionário
+<p align ="justify"> Uma técnica capaz de lidar com grande número de pessoas. Portanto, é muito utilizada quando há indisponibilidade física, dispersão dos envolvidos ou, até mesmo, quando há necessidade de um levantamento estatístico sob qualquer aspecto envolvendo os interessados. Pode ser utilizado para identificar problemas na organização bem como propor possíveis melhorias dada implantação do sistema. A técnica do questionário foi aplicada dentro do <b> Perfil de Telespectadores </b> da Twitch. </p>
+
+* A ferramenta utilizada para a elaboração do questionários e coleta de dados foi o <b> Google Forms </b>.
+
+# Resultados
 <p align="center"> 
 <img src="https://i.imgur.com/MnE81bT.png">
 </p>
@@ -56,3 +65,6 @@ A técnica do questionário foi aplicada dentro do Perfil de Telespectadores da 
 <p align="center"> 
 <img src="https://i.imgur.com/HlTd383.png">
 </p>
+
+# Referência Bibliográfica
+* Foi utilizado o material disponibilizado pelos professores da matéria relacionado com Módulo III - Elicitação.
