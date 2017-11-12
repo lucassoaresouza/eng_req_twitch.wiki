@@ -89,3 +89,6 @@ Fechada com questões livres.
 A parte de não recomendar canais é ruim mas não afeta tanto, porque normalmente você vê os jogos que quer e conhece os streamers de outras mídias. Eles tão adicionando umas ferramentas pra você descobrir novas coisas. Porém, nada baseado no que você assiste.
 Modo noturno, mudar a cor do chat e principalmente, o player, são coisas que realmente incomodam. Mas acho que é só no Brasil. O youtube é melhor em alguns os sentidos. Mas a parte de streaming de jogos dele só começou por agora, e acredito que eles não tem uma monetização muito boa. 
 Uma coisa legal é que se você coloca uma música com copyright na twitch, quando for pra gravação eles simplesmente mudam a stream na parte da música. No youtube eles tiram toda a monetização do seu vídeo se você tiver algo com copyright. </p>
+
+# 4. Referência Bibliográfica
+* Para a elaboração do tópico 1, foi utilizado o material disponibilizado pelos professores da matéria relacionado com Módulo III - Elicitação. 
