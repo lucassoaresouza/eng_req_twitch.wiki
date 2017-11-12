@@ -20,9 +20,10 @@ Caso de Uso feito de acordo com o cenário editar perfil
 
 Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey
 
-![Diagrama de Casos de Uso](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
-[Clique aqui para visualizar melhor a imagem.](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+![Diagrama de Casos de Uso](https://media.discordapp.net/attachments/379078973793107969/379079817162653696/UseCase-corrigido.jpg?width=491&height=474)
 
+[Versão anterior](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+* Remoção do ator telespectador
 
 ## UC04 - Inscrever-se em um Canal
 
