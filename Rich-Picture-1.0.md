@@ -25,6 +25,8 @@
 
 # Emanoel
 
+![1](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/7b9eeb0b33194f1fabe560dc9467d2b64200a676/richpicturev1.png)
+[Clique aqui](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/7b9eeb0b33194f1fabe560dc9467d2b64200a676/richpicturev1.png) para amplicar a imagem
 
 # Vinícius
 [![rich1.jpg](https://s20.postimg.org/6dz2bvccd/rich1.jpg)](https://postimg.org/image/6qqgi1um1/)
