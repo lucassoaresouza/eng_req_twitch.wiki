@@ -1,3 +1,8 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  20/09/2017    |  0.1  |  Descrição, Atores, Pré-Condições, Fluxo de Eventos, Regra de Negócio, Pós-Condição    | Lucas Soares |
+|  27/09/2017    |  0.2  |  Correção de Erros    | Lucas Soares |
+---
 ## UC01 - Fazer Login na TwitchTv
 
 ### 1. Descrição
