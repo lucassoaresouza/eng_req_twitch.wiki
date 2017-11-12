@@ -35,7 +35,7 @@
 
 ### 5. Fluxo de Exceção
 **[FE01] - Erro na sincronização da Streamkey**
-1. No passo ? do fluxo principal...
+1. No passo 3 do fluxo principal se a streamkey for incorreta ou  inexistente é exibida uma mensagem de erro.
 
 ### 6. Pós-condição
 * Os dados são transmitidos corretamente e a stream é iniciada.
