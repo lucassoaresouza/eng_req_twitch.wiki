@@ -1,7 +1,6 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  20/09/2017    |  0.1  |  Rich Picture e Argumentação    | Stéfane Souza |
-|  11/11/2017    |  0.2  |  Sobre a Rich Picture, Sobre Arugumentação    | Stéfane Souza |
+|  20/09/2017    |  0.1  |  Sobre a Rich Picture, Sobre Argumentação    | Stéfane Souza |
 ---
 <p align ="justify"> O <b> Módulo II </b> da matéria de Requisitos de Software foi <b> Pré-Rastreabilidade </b> e nesse foram produzidos Rich Pictures e Argumentações que foram evoluídos de acordo com a dinâmicas. </p>
 
