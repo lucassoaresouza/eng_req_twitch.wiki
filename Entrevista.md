@@ -47,6 +47,7 @@ você realiza?
 
 ## 2.5 Entrevista
 #### Nome do Entrevistado: Anônimo.
+#### Entrevista feita por Emanoel e Vinicius.
 #### Data:  08/08/2017
 
 * Quais motivos o levaram a realizar stream?<br>
@@ -74,7 +75,8 @@ Fechada com questões livres.
 * Telepectador.
 
 ## 3.4 Entrevista
-#### Entrevistado: Anônimo. (Aluno da FGA do curso de Engenharia de Software)
+#### Entrevistado: Anônimo. (Aluno da FGA do curso de Engenharia de Software).
+#### Entrevista feita por Stéfane.
 
 **1. Quais são os maiores problemas encontrados, na sua opinião?**
 1) O player tem muitos defeitos. Não dá pra pausar a stream, nem voltar. Mudar a qualidade demora muito, muitas vezes trava a stream e você é obrigado a atualizar a página.
