@@ -1,6 +1,6 @@
 ***
-* [Início](https://github.com/lucassoaresouza/eng_req_twitch/wiki)
-* [Apresentação]()
+* [Home | Início](https://github.com/lucassoaresouza/eng_req_twitch/wiki)
+* [Apresentação](https://drive.google.com/open?id=13LCPvx0cKOW_pmJ8kDXyye2xe1XvNKp2Vv7HTrg8WvE)
 ***
 
 ## Twitch.tv
@@ -26,7 +26,6 @@
 * [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o)
 * [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
 * [MoSCoW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
-
 ----------------------------------------
 # Modelagem de Requisitos
 * Inicial
@@ -49,10 +48,7 @@
    * [i* - Strategic Rationale Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SR)
 
   * [NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/NFR)
-
-
 ---------------------------------------
-***
 # Análise de Requisitos
 * [Inspeção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Inspe%C3%A7%C3%A3o)
 
