@@ -51,6 +51,7 @@
 ---------------------------------------
 # Análise de Requisitos
 * [Inspeção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Inspe%C3%A7%C3%A3o)
+* [Verificações](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Inspe%C3%A7%C3%A3o#verifica%C3%A7%C3%B5es-feitas)
 
 ***
 # Pós-Rastreabilidade
