@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  11/11/2017    |  0.1  |  Sprint Backlog, Tasks e Critérios de Aceitação   | Taynara Carvalho |
+---
 * Sprint 1:
    * Duração: 2 semanas.
 
