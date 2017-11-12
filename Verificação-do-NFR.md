@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  30/10/2017    |  0.1  |  Verificação do NFR, Checklist    | Emanoel Belchior, Vinicius Carvalho |
+---
 ## Planejamento
 <p align ="justify"> Os membros participantes da elaboração de cada modelagem revisaram os documentos visando a melhoria dos mesmos a partir do método do framework. O documento a ser inspecionado é a modelagem NFR.
 
