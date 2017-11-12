@@ -39,15 +39,14 @@
    * [Histórias de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#backlog-do-projeto)
    * [Backlog](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog)
    * [Épicos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/%C3%89picos)
-   * [Sprint 0](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-0--Backlog)
-   * [Sprint 1](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sprint-1-Backlog)
+   * [Planejamento das Sprints](https://github.com/lucassoaresouza/eng_req_twitch/wiki/backlog#sprints)
 
 * Intencional ou Orientada à Meta
 
    * [i* - Strategic Dependency Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SD)
    * [i* - Strategic Rationale Model](https://github.com/lucassoaresouza/eng_req_twitch/wiki/SR)
+   * [NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/NFR)
 
-  * [NFR](https://github.com/lucassoaresouza/eng_req_twitch/wiki/NFR)
 ---------------------------------------
 # Análise de Requisitos
 * [Inspeção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Inspe%C3%A7%C3%A3o)
