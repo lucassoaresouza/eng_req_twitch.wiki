@@ -2,27 +2,29 @@
 |------------|--------|-----------------------------|------------------|
 |  03/09/2017    |  0.1  |  2. Entrevista (Streamer), 2.1, 2.2, 2.3. 2.4    | Vinícius Carvalho |
 |  10/09/2017    |  0.2  |  2.5. Entrevista    | Vinícius Carvalho |
-|  30/09/2017    |  0.1  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Vinícius Carvalho |
-|  11/11/2017    |  0.1  |  1. Entrevistas    | Stéfane Souza |
----
+|  30/09/2017    |  0.3  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Stéfane Souza |
+|  11/11/2017    |  0.4  |  1. Entrevistas    | Stéfane Souza |
+
+----
 # Índice
 
-[1. Entrevistas]()
-[2. Entrevista (Streamer)]()
-[2.1 Objetivo da Entrevista]
-[2.2 Tipo de Entrevista]
-[2.3 Tipo de Usuário]
-[2.4 Questões]
-[2.5 Entrevista]
-[3. Entrevista (Telespectador)]
-[3.1 Objetivo da Entrevista]
-[3.2 Tipo de Entrevista]
-[3.3 Tipo de Usuário]
-[3.4 Entrevista]
+[1. Entrevistas](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#1-entrevistas)
+[2. Entrevista (Streamer)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#2-entrevista-streamer)
+&nbsp;&nbsp;[2.1 Objetivo da Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#21-objetivo-da-entrevista)
+&nbsp;&nbsp;[2.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#22-tipo-de-entrevista)
+&nbsp;&nbsp;[2.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#23-tipo-de-usu%C3%A1rio)
+&nbsp;&nbsp;[2.4 Questões](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#24-quest%C3%B5es)
+&nbsp;&nbsp;[2.5 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#25-entrevista)
+[3. Entrevista (Telespectador)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#3-entrevista-telespectador)
+&nbsp;&nbsp;[3.1 Objetivo da Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#31-objetivo-da-entrevista)
+&nbsp;&nbsp;[3.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#32-tipo-de-entrevista)
+&nbsp;&nbsp;[3.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#33-tipo-de-usu%C3%A1rio)
+&nbsp;&nbsp;[3.4 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#34-entrevista)
 
----
+----
+
 # 1. Entrevistas
-A entrevista é uma técnica muito utilizada. Busca-se encontrar as requisitos ideais para o sistema. Assim, são formuladas questões. Essas, uma vez filtradas, acordam possíveis requisitos do sistema. Existem dois tipos de entrevistas: <b> Entrevistas fechadas </b>: nas quais perguntas são definidas previamente e os interessados irão respondê-las dá forma que foram especificadas; e <b> Entrevistas abertas </b>: nas quais há um roteiro predefinido de questões. Esse roteiro vai sendo modificado, ao longo da entrevistas, com a finalidade de obter uma maior compreensão sobre as necessidades dos interessados. 
+<p align ="justify"> A entrevista é uma técnica muito utilizada. Busca-se encontrar as requisitos ideais para o sistema. Assim, são formuladas questões. Essas, uma vez filtradas, acordam possíveis requisitos do sistema. Existem dois tipos de entrevistas: <b> Entrevistas fechadas </b>: nas quais perguntas são definidas previamente e os interessados irão respondê-las dá forma que foram especificadas; e <b> Entrevistas abertas </b>: nas quais há um roteiro predefinido de questões. Esse roteiro vai sendo modificado, ao longo da entrevistas, com a finalidade de obter uma maior compreensão sobre as necessidades dos interessados. </p>
 
 # 2. Entrevista (Streamer)
 ## 2.1 Objetivo da Entrevista
@@ -48,16 +50,16 @@ você realiza?
 #### Data:  08/08/2017
 
 * Quais motivos o levaram a realizar stream?<br>
-Na verdade eu não tinha intenção em fazer stream. Havia um programa na minha placa de vídeo que dizia “Faça stream em um clique”, apertei o botão mas não consegui, fui atrás de outro  programa  até conseguir a partir daí não parei mais até hoje.
+<p align ="justify"> Na verdade eu não tinha intenção em fazer stream. Havia um programa na minha placa de vídeo que dizia “Faça stream em um clique”, apertei o botão mas não consegui, fui atrás de outro  programa  até conseguir a partir daí não parei mais até hoje. </p>
 
 * Como você conheceu a twitch?<br>
 Exatamente nesse dia.
 
 * Descreva qual o fluxo de passos que você utiliza para iniciar uma stream.<br>
-Tem duas situações uma para quem é iniciante, que o básico é ter uma conta na twitch abrir o jogo e começar a transmitir, é importante ter um segundo monitor para ler o chat que é o grande diferencial da twitch, a interação como público. O segundo para quem tem mais experiência com a twitch, esse depende cada vez mais de ferramentas para não depender somente do obs,open broadcaster software, do jogo e do chat ,eu uso alguns recursos de navegador, atalhos para alguns sons, tem uma outra ferramenta que controla o que acontece do outro lado da tela, se alguém  está te seguindo se inscrevendo ou fez alguma contribuição, suponha que eu perdi esse momento eu posso repetir o alerta na tela, mais um player de música que se integre com o sistema no caso eu uso o spotify, o discord é  importante também ter,  porque às vezes estou jogando em equipe e o pessoal quer entrar e jogar com você, e todas as redes sociais possíveis.
+<p align ="justify"> Tem duas situações uma para quem é iniciante, que o básico é ter uma conta na twitch abrir o jogo e começar a transmitir, é importante ter um segundo monitor para ler o chat que é o grande diferencial da twitch, a interação como público. O segundo para quem tem mais experiência com a twitch, esse depende cada vez mais de ferramentas para não depender somente do obs,open broadcaster software, do jogo e do chat ,eu uso alguns recursos de navegador, atalhos para alguns sons, tem uma outra ferramenta que controla o que acontece do outro lado da tela, se alguém  está te seguindo se inscrevendo ou fez alguma contribuição, suponha que eu perdi esse momento eu posso repetir o alerta na tela, mais um player de música que se integre com o sistema no caso eu uso o spotify, o discord é  importante também ter,  porque às vezes estou jogando em equipe e o pessoal quer entrar e jogar com você, e todas as redes sociais possíveis. </p>
 
 * Em relação à pergunta anterior o  que pode dar errado e como é tratado?<br>
-Com frequência acontecem erros por exemplo hoje mesmo foi solucionado um problema sobre os painés,  eu gosto de colocar a agenda, as últimas contribuições e todo dia tem que atualizar aquilo ali, e eu não conseguia editar, mandei mensagem para o suporte e é o mesmo que nada.
+<p align ="justify"> Com frequência acontecem erros por exemplo hoje mesmo foi solucionado um problema sobre os painés,  eu gosto de colocar a agenda, as últimas contribuições e todo dia tem que atualizar aquilo ali, e eu não conseguia editar, mandei mensagem para o suporte e é o mesmo que nada. </p>
 
 ---
 
@@ -87,9 +89,3 @@ Fechada com questões livres.
 A parte de não recomendar canais é ruim mas não afeta tanto, porque normalmente você vê os jogos que quer e conhece os streamers de outras mídias. Eles tão adicionando umas ferramentas pra você descobrir novas coisas. Porém, nada baseado no que você assiste.
 Modo noturno, mudar a cor do chat e principalmente, o player, são coisas que realmente incomodam. Mas acho que é só no Brasil. O youtube é melhor em alguns os sentidos. Mas a parte de streaming de jogos dele só começou por agora, e acredito que eles não tem uma monetização muito boa. 
 Uma coisa legal é que se você coloca uma música com copyright na twitch, quando for pra gravação eles simplesmente mudam a stream na parte da música. No youtube eles tiram toda a monetização do seu vídeo se você tiver algo com copyright. </p>
-
-
-
-
-
-
