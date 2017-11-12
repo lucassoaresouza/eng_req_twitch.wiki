@@ -5,7 +5,7 @@
 
 ## Twitch.tv
 
-* [Sobre a Twitch](https://www.twitch.tv/p/about/)<br>
+* [Sobre a Twitch](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Sobre-a-Twitch)<br>
 * [Fontes de Informação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Fontes-de-Informação)
 
 ----------------------------------------
@@ -23,7 +23,7 @@
 * [Brainstorming]()
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
-* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
+* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o)
 * [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
 * [MoSCoW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
 
