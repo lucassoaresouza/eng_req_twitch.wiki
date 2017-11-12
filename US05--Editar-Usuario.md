@@ -1,7 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  26/09/2017    |  0.1  |  Início do documento | Lucas S. Souza |
-
+|  28/10/2017    |  0.2 | Adicionando Dependência | Mateus Vieira |
 ----
 
 | US03 | Editar Usuário                                                   |
