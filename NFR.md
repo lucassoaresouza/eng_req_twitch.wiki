@@ -15,11 +15,15 @@
 * Boa performance CHAT
 ![Performance chat](https://cdn.discordapp.com/attachments/379078973793107969/379079376454549506/novo.jpg)
 [VERSÃO ANTERIOR](https://camo.githubusercontent.com/ca35be2d704edbad1dc44dec5fe3f1231bd91f3f/68747470733a2f2f75706c6f61646465696d6167656e732e636f6d2e62722f696d616765732f3030312f3136322f3638312f6f726967696e616c2f63686174706572666f726d616e63652e6a70673f31353039393739313938)
-* Qualidade do Sistema
 
-![Qualidade do Sistema](http://oi66.tinypic.com/2wfs708.jpg)
+* NFR - Qualidade do Sistema 1.1
 
-[Clique aqui](http://oi66.tinypic.com/2wfs708.jpg) para ampliar a imagem.
+![Qualidade do Sistema](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/NFRQUALIDADE.jpg)
+
+[Clique aqui](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/NFRQUALIDADE.jpg) para ampliar a imagem.
+
+Versão 1.0: [Link 1.0](https://camo.githubusercontent.com/04003e3b89eeae1f3e9f4741e0a72b9c0feaba47/687474703a2f2f6f6936362e74696e797069632e636f6d2f327766733730382e6a7067)
+* Adicionando propagação de impactos pra um nível mais alto.
 
 * Visibilidade Anuncio
 [![visibilidadeanuncio.jpg](https://s2.postimg.org/8vllvlcy1/visibilidadeanuncio.jpg)](https://postimg.org/image/q8vwag891/)
