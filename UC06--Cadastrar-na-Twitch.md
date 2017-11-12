@@ -19,15 +19,15 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 * Este caso de uso se inicia quando o usuário acessa o site.
 
 1. O usuário entra no site da Twitch.
-2. O usuário clica na opção "Cadastrar-se" no canto superior do site. [FA01]
-3. O usuário preenche os dados de usuário, email, senha, nascimento. [FE01]
+2. O usuário clica na opção "Cadastrar-se" no canto superior do site. **[FA01]**
+3. O usuário preenche os dados de usuário, email, senha, nascimento. **[FE01]**
 4. O usuário clica no captcha "Não sou um robô".
 5. O usuário confirma o seu email.
 6. O usuário está cadastrado. 
 7. O caso de uso é encerrado.
 
 #### 4.2 Fluxos Alternativos
-[FA01] - Conectar com Facebook
+**[FA01] - Conectar com Facebook**
 1. No passo 2 do fluxo principal, o usuário escolhe por Conectar com Facebook para o cadastro.
 2. Uma aba do facebook é apresentada;
 3. Usuário clica em "Continuar com o Facebook".
@@ -38,7 +38,7 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 8. Volta para o passo 6 do fluxo principal.
 
 #### 4.3 Fluxo de Exceção
-[FE01] - Dados duplicados 
+**[FE01] - Dados duplicados**
 1. O usuário informa um dado solicitado no cadastro.
 2. O sistema retorna com a mensagem que já existe um usuário com o mesmo nome ou email já cadastrado.
 3. Volta para o passo 3 do fluxo principal.
