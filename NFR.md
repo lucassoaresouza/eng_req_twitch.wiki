@@ -24,4 +24,4 @@
 * Visibilidade Anuncio
 [![visibilidadeanuncio.jpg](https://s2.postimg.org/8vllvlcy1/visibilidadeanuncio.jpg)](https://postimg.org/image/q8vwag891/)
 
-[Clique aqui] (https://postimg.org/image/q8vwag891/) para ampliar a imagem.
+[Clique aqui](https://postimg.org/image/q8vwag891/) para ampliar a imagem.
