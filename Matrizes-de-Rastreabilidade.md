@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  05/11/2017    |  0.1  |   Criação e preenchimento da Matriz backward-from e Matriz forward-from| Taynara Carvalho |
+
 ## Matriz backward-from
 
 | ID  | Requisito           | Documento Fonte | Stakeholders          | Técnica de Elicitação                |
