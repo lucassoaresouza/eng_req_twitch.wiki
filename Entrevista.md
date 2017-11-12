@@ -4,7 +4,7 @@
 |  10/09/2017    |  0.2  |  2.5. Entrevista    | Vinícius Carvalho |
 |  30/09/2017    |  0.3  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Stéfane Souza |
 |  11/11/2017    |  0.4  |  1. Entrevistas    | Stéfane Souza |
-|  11/11/2017    |  0.5 |   4. Entrevistas (Anunciante)   | Mateus Roriz |  
+|  11/11/2017    |  0.5 |   4. Entrevistas (Anunciante)4.1, 4.2, 4.3, 4.4, 5.1, 5.2, 5.3, 5.4   | Mateus Roriz |  
 
 ----
 # Índice
