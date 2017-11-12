@@ -24,19 +24,19 @@
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-|[US22](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US-22-Restringir-chat-para-assinantes) | T1 - Fazer layout da página inicial <br>  | T1, T2, e T4 - Deve ser responsivo <br> |
+|[US22](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US-22-Restringir-chat-para-assinantes) | T1 - Informar ao usuário o motivo de não ter acesso <br>  | T1 - Exibir mensagem <br> |
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-| [US23](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US23-Definir-atraso-de-envio-de-mensagem-no-chat) | T1 - Fazer layout da página inicial <br>  | T1, T2, e T4 - Deve ser responsivo <br> |
+| [US23](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US23-Definir-atraso-de-envio-de-mensagem-no-chat) | T1 - Informar o usuário do atraso <br>  | T1 - Exibir mensagem <br> |
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-| [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | T1 - Fazer layout da página inicial <br>  | T1, T2, e T4 - Deve ser responsivo <br> |
+| [US24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US24-Trocar-Mensagens-entre-Usu%C3%A1rios-no-Chat-da-Stream) | T1 - Deve permitir o uso de código no chat <br>  | T1 - Uso de HTML,  Deve ter ícones universais nas cores oficiais do site ou padrão para melhor entendimento do usuário  <br> |
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-| [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | T1 - Usuários podem moderar o chat <br> T2 - O moderador deve ser informado de seu cargo <br> T3 - Destacar a mensagem do moderador | T1, T2, e T4 - Deve ser responsivo <br> |
+| [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | T1 - Usuários podem moderar o chat <br> T2 -  | T1 - O moderador deve ser informado de seu cargo, Destacar a mensagem do moderador <br> |
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
