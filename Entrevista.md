@@ -1,19 +1,40 @@
-## Elicitação de Requisito Entrevistas Pessoais
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  03/09/2017    |  0.1  |  2. Entrevista (Streamer), 2.1, 2.2, 2.3. 2.4    | Vinícius Carvalho |
+|  10/09/2017    |  0.2  |  2.5. Entrevista    | Vinícius Carvalho |
+|  30/09/2017    |  0.1  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Vinícius Carvalho |
+|  11/11/2017    |  0.1  |  1. Entrevistas    | Stéfane Souza |
+---
+# Índice
 
-## Tipo de Entrevista
-Fechada questões pré-definidas.
+[1. Entrevistas]()
+[2. Entrevista (Streamer)]()
+[2.1 Objetivo da Entrevista]
+[2.2 Tipo de Entrevista]
+[2.3 Tipo de Usuário]
+[2.4 Questões]
+[2.5 Entrevista]
+[3. Entrevista (Telespectador)]
+[3.1 Objetivo da Entrevista]
+[3.2 Tipo de Entrevista]
+[3.3 Tipo de Usuário]
+[3.4 Entrevista]
 
-## Nome do Entrevistado
+---
+# 1. Entrevistas
+A entrevista é uma técnica muito utilizada. Busca-se encontrar as requisitos ideais para o sistema. Assim, são formuladas questões. Essas, uma vez filtradas, acordam possíveis requisitos do sistema. Existem dois tipos de entrevistas: <b> Entrevistas fechadas </b>: nas quais perguntas são definidas previamente e os interessados irão respondê-las dá forma que foram especificadas; e <b> Entrevistas abertas </b>: nas quais há um roteiro predefinido de questões. Esse roteiro vai sendo modificado, ao longo da entrevistas, com a finalidade de obter uma maior compreensão sobre as necessidades dos interessados. 
 
-## Tipo de Usuário
-Streamer.
+# 2. Entrevista (Streamer)
+## 2.1 Objetivo da Entrevista
+<p align ="justify"> Conhecer os aspectos que motiva e justifica a utilização do sistema. Conhecer as impressões do entrevistado sobre o estado corrente do sistema, por meio de descrição de cenários. Identificar os tipos de interações entre o streamer e outros  atores do sistema. </p>
 
-## Objetivos
-Conhecer os aspectos que motiva e justifica a utilização do sistema. Conhecer as impressões do entrevistado sobre o estado corrente do sistema, por meio de descrição de cenários. Identificar os tipos de interações entre o streamer e outros  atores do sistema.
+## 2.2 Tipo de Entrevista
+Fechada com questões pré-definidas.
 
-## Data
+## 2.3 Tipo de Usuário
+* Streamer.
 
-## Questões
+## 2.4 Questões
 * Quais motivos o levaram a realizar stream?
 * Como você conheceu a twitch?
 * Descreva qual o fluxo de passos que você utiliza para iniciar uma stream.
@@ -22,13 +43,36 @@ Conhecer os aspectos que motiva e justifica a utilização do sistema. Conhecer 
 você realiza?
 * Durante o decorrer da stream, quais as formas de interação você tem com o telespectador?
 
-## Entrevistas
-[Entrevista01](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista01)
+## 2.5 Entrevista
+#### Nome do Entrevistado: Anônimo.
+#### Data:  08/08/2017
 
-## Entrevista com o Usuário (Telespectador)
-O grupo fez uma entrevista de maneira informal para entender os maiores problemas encontrados por usuários que usam a Twitch como telespectadores:
+* Quais motivos o levaram a realizar stream?<br>
+Na verdade eu não tinha intenção em fazer stream. Havia um programa na minha placa de vídeo que dizia “Faça stream em um clique”, apertei o botão mas não consegui, fui atrás de outro  programa  até conseguir a partir daí não parei mais até hoje.
 
-Entrevistado: X (Aluno da FGA)
+* Como você conheceu a twitch?<br>
+Exatamente nesse dia.
+
+* Descreva qual o fluxo de passos que você utiliza para iniciar uma stream.<br>
+Tem duas situações uma para quem é iniciante, que o básico é ter uma conta na twitch abrir o jogo e começar a transmitir, é importante ter um segundo monitor para ler o chat que é o grande diferencial da twitch, a interação como público. O segundo para quem tem mais experiência com a twitch, esse depende cada vez mais de ferramentas para não depender somente do obs,open broadcaster software, do jogo e do chat ,eu uso alguns recursos de navegador, atalhos para alguns sons, tem uma outra ferramenta que controla o que acontece do outro lado da tela, se alguém  está te seguindo se inscrevendo ou fez alguma contribuição, suponha que eu perdi esse momento eu posso repetir o alerta na tela, mais um player de música que se integre com o sistema no caso eu uso o spotify, o discord é  importante também ter,  porque às vezes estou jogando em equipe e o pessoal quer entrar e jogar com você, e todas as redes sociais possíveis.
+
+* Em relação à pergunta anterior o  que pode dar errado e como é tratado?<br>
+Com frequência acontecem erros por exemplo hoje mesmo foi solucionado um problema sobre os painés,  eu gosto de colocar a agenda, as últimas contribuições e todo dia tem que atualizar aquilo ali, e eu não conseguia editar, mandei mensagem para o suporte e é o mesmo que nada.
+
+---
+
+# 3. Entrevista (Telespectador)
+## 3.1 Objetivo da Entrevista
+<p align ="justify"> Conhecer os aspectos que realmente incomodam o telespectador da Twitch, conhecer os pontos bons e ruins pelo seu ponto de vista. </p>
+
+## 3.2 Tipo de Entrevista
+Fechada com questões livres.
+
+## 3.3 Tipo de Usuário
+* Telepectador.
+
+## 3.4 Entrevista
+#### Entrevistado: Anônimo. (Aluno da FGA do curso de Engenharia de Software)
 
 **1. Quais são os maiores problemas encontrados, na sua opinião?**
 1) O player tem muitos defeitos. Não dá pra pausar a stream, nem voltar. Mudar a qualidade demora muito, muitas vezes trava a stream e você é obrigado a atualizar a página.
@@ -42,7 +86,7 @@ Entrevistado: X (Aluno da FGA)
 <p align ="justify"> A barra de rolagem por exemplo, é um problema que pouca gente tem.
 A parte de não recomendar canais é ruim mas não afeta tanto, porque normalmente você vê os jogos que quer e conhece os streamers de outras mídias. Eles tão adicionando umas ferramentas pra você descobrir novas coisas. Porém, nada baseado no que você assiste.
 Modo noturno, mudar a cor do chat e principalmente, o player, são coisas que realmente incomodam. Mas acho que é só no Brasil. O youtube é melhor em alguns os sentidos. Mas a parte de streaming de jogos dele só começou por agora, e acredito que eles não tem uma monetização muito boa. 
-Uma coisa legal é que se você coloca uma música com copyright na twitch, quando for pra gravação eles simplesmente mudam a stream na parte da música. No youtube eles tiram toda a monetização do seu vídeo se você tiver algo com copyright.
+Uma coisa legal é que se você coloca uma música com copyright na twitch, quando for pra gravação eles simplesmente mudam a stream na parte da música. No youtube eles tiram toda a monetização do seu vídeo se você tiver algo com copyright. </p>
 
 
 
