@@ -1,3 +1,7 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  06/11/2017    |  0.1  |  Verificação Cenários e Léxicos, Checklist    | Lucas Soares |
+---
 ## Planejamento
 <p align = "justify"> Os membros do grupo revisaram os documentos visando a melhoria dos mesmos realizando o método escolhido para aplicação da Inspeção. O documento a ser inspecionados é do de Casos de Uso.
 <p align = "justify"> Os cenários e léxicos do sistema Twitch foram reunidos para que o grupo pudesse verificar seus eventuais erros e defeitos.
