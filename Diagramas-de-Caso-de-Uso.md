@@ -14,13 +14,7 @@ Caso de Uso feito de acordo com o cenário editar perfil
 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
 
-## UC02 - Adicionar Amigo
 
-Caso de Uso feito de acordo com o cenário adicionar amigo
-
-![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
-
-[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
 ## UC03 - Transmitir Dados
 
@@ -59,6 +53,14 @@ Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 ![Diagrama de Casos de Uso](https://i.imgur.com/giCpGHt.jpg) 
  
 [Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/giCpGHt.jpg)  
+
+## UC08 - Adicionar Amigo
+
+Caso de Uso feito de acordo com o cenário adicionar amigo
+
+![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
+
+[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
 ## UC9 - Assistir canal
 ![assistirstreamcorreto.png](https://s26.postimg.org/hqbaqu7m1/assistirstreamcorreto.png)
