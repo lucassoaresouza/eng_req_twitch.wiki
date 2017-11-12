@@ -4,6 +4,7 @@
 |  10/09/2017    |  0.2  |  2.5. Entrevista    | Vinícius Carvalho |
 |  30/09/2017    |  0.3  |  3. Entrevista (Telespectador), 3.1, 3.2, 3.2, 3.4 | Stéfane Souza |
 |  11/11/2017    |  0.4  |  1. Entrevistas    | Stéfane Souza |
+|  11/11/2017    |  0.5 |   4. Entrevista (Anunciante)   | Mateus Roriz |  
 
 ----
 # Índice
@@ -20,6 +21,7 @@
 &nbsp;&nbsp;[3.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#32-tipo-de-entrevista)
 &nbsp;&nbsp;[3.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#33-tipo-de-usu%C3%A1rio)
 &nbsp;&nbsp;[3.4 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#34-entrevista)
+[4. Entrevista (Anunciante)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#4-entrevista-anunciante)
 
 ----
 
@@ -92,5 +94,38 @@ A parte de não recomendar canais é ruim mas não afeta tanto, porque normalmen
 Modo noturno, mudar a cor do chat e principalmente, o player, são coisas que realmente incomodam. Mas acho que é só no Brasil. O youtube é melhor em alguns os sentidos. Mas a parte de streaming de jogos dele só começou por agora, e acredito que eles não tem uma monetização muito boa. 
 Uma coisa legal é que se você coloca uma música com copyright na twitch, quando for pra gravação eles simplesmente mudam a stream na parte da música. No youtube eles tiram toda a monetização do seu vídeo se você tiver algo com copyright. </p>
 
-# 4. Referência Bibliográfica
+---
+
+# 4. Entrevista (Anunciante)
+## 4.1 Objetivo da Entrevista
+<p align ="justify"> Conhecer os aspectos que motivam e justifica a utilização do sistema para anunciar. Identificar os tipos de interações entre o Anunciante e outros atores do sistema. </p>
+
+## 4.2 Tipo de Entrevista
+Fechada com questões pré-definidas.
+
+## 4.3 Tipo de Usuário
+* Anunciante.
+
+## 4.4 Entrevista
+#### Entrevistado: Anônimo. (Representante de uma empresa que mantem relações de anuncio com a twitch).
+#### Entrevista feita por Mateus.
+
+**1. Quais motivos o levaram a procurar a twitch para anunciar a sua marca ?**
+
+**2. Excluindo o relacionamento monetário, como tem sido a sua parceria com a Twitch?**
+
+**3. Em que maneiras vocês podem interagir com o site da Twitch? **
+
+Resposta(Tradução Livre): Estimado Mateus,
+          Lamento informar-te que a informação que solicita é confidencial e não podemos compartilha-la com alguém que não seja o cliente. Minha recomendação é que se comunique com a Twitch para que eles possam ajudar a responder as suas perguntas.<br>
+
+Obrigado pela sua mensagem e lhes desejo boa sorte.<br>
+
+* Imagem do email
+[![entrevistaanunciante.png](https://s2.postimg.org/m8oqybs3t/entrevistaanunciante.png)](https://postimg.org/image/tbwmdxxj9/)
+
+[Clique aqui] (https://postimg.org/image/tbwmdxxj9/) para ampliar a imagem.
+
+
+# 5. Referência Bibliográfica
 * Para a elaboração do tópico 1, foi utilizado o material disponibilizado pelos professores da matéria relacionado com Módulo III - Elicitação. 
