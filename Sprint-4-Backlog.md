@@ -1,7 +1,7 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
 |  11/11/2017    |  0.1  |  Sprint Backlog, Tasks e Critérios de Aceitação   | Stéfane Souza |
-|  11/11/2017    |  0.1  |  Tasks US 25, 26  | Emanoel Belchior |
+|  11/11/2017    |  0.2  |  Tasks US 25, 26  | Emanoel Belchior |
 ---
 
 * Sprint 4:
@@ -36,7 +36,7 @@
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-| [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | T1 - Usuários podem moderar o chat <br> T2 -  | T1 - O moderador deve ser informado de seu cargo, Destacar a mensagem do moderador <br> |
+| [US25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US25-Eleger-Moderador-de-Chat-da-Stream) | T1 - Usuários podem moderar o chat <br> | T1 - O moderador deve ser informado de seu cargo, Destacar a mensagem do moderador <br> |
 
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
