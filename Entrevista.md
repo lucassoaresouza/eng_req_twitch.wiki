@@ -25,7 +25,7 @@
 &nbsp;&nbsp;[4.1 Objetivo da Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#41-objetivo-da-entrevista)
 &nbsp;&nbsp;[4.2 Tipo de Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#42-tipo-de-entrevista)
 &nbsp;&nbsp;[4.3 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#43-tipo-de-usu%C3%A1rio)
-&nbsp;&nbsp;[4.4 Tipo de Usuário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#44-entrevista)
+&nbsp;&nbsp;[4.4 Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista#44-entrevista)
 
 ----
 
