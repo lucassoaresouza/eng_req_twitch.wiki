@@ -1,5 +1,5 @@
 <p align="center"> 
-<img src="https://i.imgur.com/3cGOTAp.png">
+<img src="https://i.imgur.com/bshcTdM.png">
 </p>
 
 ## Sobre o Projeto
