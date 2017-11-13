@@ -6,13 +6,13 @@
 
 # Índice
 
-[1. Observação Participativa]()  
-[2. Tipo de Usuário/Ator]()  
-[3. Objetivos]()  
-[4. Referências]()  
-[5. Observação Participativa (Streamers)]()  
-&nbsp;&nbsp;[5.1 Iniciar uma stream]()  
-&nbsp;&nbsp;[5.2 Moderar chat]()  
+[1. Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#1-observa%C3%A7%C3%A3o-participativa)  
+[2. Tipo de Usuário/Ator](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#2-tipo-de-usu%C3%A1rioator)  
+[3. Objetivos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#3-objetivos)  
+[4. Referências](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#4-refer%C3%AAncias)  
+[5. Observação Participativa (Streamers)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#5-observa%C3%A7%C3%A3o-participativa-streamers)  
+&nbsp;&nbsp;[5.1 Iniciar uma stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#51-iniciar-uma-stream)  
+&nbsp;&nbsp;[5.2 Moderar chat](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa#52-moderar-chat)  
 
 
 # 1. Observação Participativa
