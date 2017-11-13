@@ -72,10 +72,15 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_can
 ![mudarnnomestrream.png](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/jfozcncp1/)
 
-## UC11 - Moderar chat 1.1
+## UC11 - Moderar chat 1.2
 
-![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/e06dd30035aed007b80cef4e44086ecb6609be95/moderarchar12.png)
-[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/e06dd30035aed007b80cef4e44086ecb6609be95/moderarchar12.png)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11ModerarChat.png)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11ModerarChat.png)
 * Corrigido nome do subsistema
 
-Versão 1.0 [LINK 1.0](https://postimg.org/image/7h8btf69q3/)
+Versão 1.0 [Link 1.0](https://postimg.org/image/7h8btf69q3/)
+
+Versão 1.1 [Link 1.1](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/e06dd30035aed007b80cef4e44086ecb6609be95/moderarchar12.png)
+* Adicionando novo extend no caso de uso
+* Mudando posição do moderador
+* Nova anotação
