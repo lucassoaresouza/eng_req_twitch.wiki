@@ -2,7 +2,7 @@
 |------|--------|------------------------|-----------|
 | 13/11/2017| 0.1 | Criação do Documento sobre Brainstorming | Lucas Soares |
 
-# Índice
+## Índice
 
 [1. Introdução]()
 
