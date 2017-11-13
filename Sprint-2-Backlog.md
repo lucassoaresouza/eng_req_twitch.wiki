@@ -17,9 +17,6 @@
 ## Tasks e Critérios de Aceitação
 |US | Tasks | Critérios de Aceitação |
 |---------------------|--------------|--------------|
-|[US11] | T1 -  <br>  | T1 -   <br>   |
-|[US12] | T1 -  <br>  | T1 -   <br>   |
-|[US13] | T1 -  <br>  | T1 -   <br>   |
-|[US14] | T1 -  <br>  | T1 -   <br>   |
-|[US15] | T1 -  <br>  | T1 -   <br>   |
-|[US16] | T1 -  <br>  | T1 -   <br>   |
+|US | Tasks | Critérios de Aceitação |
+|---------------------|--------------|--------------|
+|[US11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US11--Seguir-Canal-de-Stream)| T1 - Validar conta <br> T2 - Criar botão "seguir" | T1 - Deve estar logado <br> T2 - Ter ícones padrão para melhor identificação. <br> T2 - Ícones das cores oficiais. |
