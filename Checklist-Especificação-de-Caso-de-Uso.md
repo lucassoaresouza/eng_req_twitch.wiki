@@ -45,7 +45,7 @@
 | **Modificações**     | Nenhuma. |
 |      **Questões**     | 2. Os fluxos principais são iniciados com uma breve descrição de que momento o caso de uso se inicia?  |
 | **Resposta**         | Não.  |
-| **Modificações**     | As especificações X, Y foram modificadas para esse padrão. |
+| **Modificações**     | As especificações 03, 06 e 07 foram modificadas para esse padrão. |
 |      **Questões**     | 3. Os passos do fluxo principal foram escritos de maneira objetiva e sucinta para melhor compreensão do leitor seguindo o padrão adotado? |
 | **Resposta**         | Sim.  |
 | **Modificações**     | Nenhuma. |
@@ -60,7 +60,7 @@
 | **Item de Inspeção** | Fluxos Alternativos |
 |------------------|---|
 |      **Questões**     | 1. É obrigatório todos os casos de uso possuírem fluxos alternativos?   |
-| **Resposta**         | Não, depende do caso de uso abordados. As espeficações X, Y não possuem. |
+| **Resposta**         | Não, depende do caso de uso abordados. As espeficações 02, 04, 07, 09, 10 não possuem. |
 | **Modificações**     | Nenhuma. |
 |      **Questões**     | 2. O nome do fluxo alternativo está escrito de forma objetiva causando a compreensão rápido do leitor?  |
 | **Resposta**         | Sim.  |
@@ -105,13 +105,13 @@
 | **Modificações**     | Nenhuma. |
 |      **Questões**     | 2. Todos as especificações seguem um padrão com descrição das regras de negócio com quatro colunas (campo, formato, obrigatoriedade e valor)?  |
 | **Resposta**         | Não.  |
-| **Modificações**     | As especificações X e Y foram alteradas para o padrão descrito. |
+| **Modificações**     | A especificação 06 foi modificada para esse padrão. |
 |      **Questões**     | 3. Os dados preenchidos em cada coluna estão descritos de forma objetiva e de fácil compreensão do leitor? |
 | **Resposta**         | Sim.  |
 | **Modificações**     | Nenhuma. |
 |      **Questões**     | 4. As regras de negócio foram referenciadas no fluxo de eventos indicando o momento em que serão utilizadas? |
 | **Resposta**         | Não.  |
-| **Modificações**     | As especificações X e Y foram modificadas para esse padrão. |
+| **Modificações**     | A especificação 03 foi modificada para esse padrão. |
 
 ### 8. Pós-Condição
 | **Item de Inspeção** | Pós-Condição|
@@ -121,4 +121,4 @@
 | **Modificações**     | Nenhuma. |
 |      **Questões**     | 2. Os casos de uso relatados no trabalho possuem pós-condições?  |
 | **Resposta**         | Não.  |
-| **Modificações**     | As espeficicações X e Y foram modificadas.  |
+| **Modificações**     | As especificações 01, 03, 06, 07 e 10 foram modificadas.  |
