@@ -2,17 +2,26 @@
 |------------|--------|-----------------------------|------------------|
 |  13/09/2017    |  0.1  |  Introspecção    | Lucas Soares |
 ---
-# Introspecção
+
+# Índice  
+
+[]()  
+[]()  
+[]()  
+[]() 
+[]()   
+
+# 1. Introspecção
 <p align ="justify" >A introspecção é uma técnica de elicitação de requistos que visa entender o que o sistema deve possuir para que ele atenda as necessidades do usuário/ator. </p>
 <p align ="justify">Aqui a introspecção será utilizada para o levantamento dos requisitos do ator anunciante da Twitch. </p>
 
-## Tipo de Usuário/Ator
+# 2. Tipo de Usuário/Ator
 * Anunciantes.
 
-## Objetivos
+# 3. Objetivos
 <p align ="justify"> Tentar visualizar o que os anunciantes de produtos desejam fazer dentro da Twitch. </p>
 
-## Introspecção (Anunciantes)
+# 4. Introspecção (Anunciantes)
 <p align ="justify"> A equipe realizou a introspecção respondendo algumas perguntas que seriam feitas diretamente para anunciantes. Tais perguntas eram: </p>
 
 * 1. A Twitch serve como meio de propaganda?  
@@ -21,7 +30,7 @@
 * 4. Quais seriam os momentos onde eu poderia divulgar os meus produtos?    
 * 5. "Patrocinar" um streamer seria uma boa ideia?  
 
-## Respostas
+# 5. Respostas
 
 1 - Como a TwitchTv transmite stream para diversos usuários ela serve sim como meio de propaganda.
 Podendo, inclusive, atingir nichos específicos como fãs de e-sport e gamers.  
