@@ -5,10 +5,10 @@
 
 # Índice
 
-[1. Observação]()  
-[2. Tipo de Usuário/Ator]()  
-[3. Objetivos]()  
-[4. Observação]()  
+[1. Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes#1-observa%C3%A7%C3%A3o)  
+[2. Tipo de Usuário/Ator](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes#2-tipo-de-usu%C3%A1rioator)  
+[3. Objetivos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes#3-objetivos)  
+[4. Observação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Anunciantes#4-observa%C3%A7%C3%A3o)  
 
 
 # 1. Observação
