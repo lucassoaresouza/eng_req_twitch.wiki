@@ -25,11 +25,16 @@
 * Versão 1.0: [Link 1.0](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
    * Remoção do ator telespectador
 
-## UC04 - Inscrever-se em um Canal
+## UC04 - Inscrever-se em um Canal 1.1
 * Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal.
 
-![Diagrama de Casos de Uso](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg) 
-[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)
+![Diagrama de Caso de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC04Inscrever.png)
+
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC04Inscrever.png)
+
+Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)
+* Mudando fluxo do caso de uso
+* Concertando nome dos casos de uso
 
 ## UC05 - Fazer Login na TwitchTv
 * Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
