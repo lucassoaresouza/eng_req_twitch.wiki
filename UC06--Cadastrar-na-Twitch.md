@@ -44,12 +44,12 @@ O caso de uso é destinado ao usuário para efetuar o cadastro na Twitch.
 3. Volta para o passo 3 do fluxo principal.
 
 ### 5. Regra de Negócio
-| Campo               | Obrigatoriedade | Valor               |
-|---------------------|-----------------|---------------------|
-| Email           | Sim             | Exemplo: exemplo@email.com        |
-| Senha               | Sim             | Exemplo: abc123                   |
-| Usuário            | Sim             | Exemplo: nomeGames   |
-| Nascimento | Sim             | Exemplo: 04/10/1996                   |
+| Campo       | Formato | Obrigatoriedade | Valor  |
+|-------------|-----------|----------------|----------------|
+| Email      | String de até 32 caracteres      | Sim | Exemplo: exemplo@email.com |
+| Senha      | String de no minimo 6 caracteres | Sim | Exemplo: abc123  |
+| Usuário    | String de até 15 caracteres      | Sim | Exemplo: nomeGames |
+| Nascimento | Data/mês/ano | Sim | Exemplo: 04/10/1996  |
 
 ### 6. Pós-Condição
 * O usuário está cadastrado na Twitch.
