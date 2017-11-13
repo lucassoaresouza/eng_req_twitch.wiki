@@ -31,5 +31,5 @@
 
 ## CARD 6
 ![CARD 6](https://i.imgur.com/aiZwjJr.png)
-*Versão 1.0[Clique aqui](https://i.imgur.com/1nSjevw.png)
-*Versão 1.1[Clique aqui](https://i.imgur.com/aiZwjJr.png)
+*Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
+*Versão 1.1: [Clique aqui](https://i.imgur.com/aiZwjJr.png)
