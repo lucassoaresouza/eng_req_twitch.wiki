@@ -74,8 +74,8 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_can
 
 ## UC11 - Moderar chat 1.2
 
-![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11ModerarChat.png)
-[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11ModerarChat.png)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11Moderar.png)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC11Moderar.png)
 * Corrigido nome do subsistema
 
 Versão 1.0 [Link 1.0](https://postimg.org/image/7h8btf69q3/)
