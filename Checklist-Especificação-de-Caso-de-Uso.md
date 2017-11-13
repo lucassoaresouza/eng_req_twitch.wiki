@@ -1,6 +1,6 @@
 - Checklist de Inspeção da Especificação de Caso de Uso
 - Inspetor: Stéfane Souza
-- Data: 04/11/017
+- Data: 04/11/2017
 
 ### Checklist dos itens de inspeção
 - [x] [Descrição](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso#1-descri%C3%A7%C3%A3o)
