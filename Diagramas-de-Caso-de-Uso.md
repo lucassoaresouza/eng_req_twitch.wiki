@@ -36,7 +36,7 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_can
 * Mudando fluxo do caso de uso
 * Concertando nome dos casos de uso
 
-## UC05 - Fazer Login na TwitchTv
+## UC05 - Fazer Login na Twitch 1.1
 * Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 
 ![UC05](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC05Login.png)
