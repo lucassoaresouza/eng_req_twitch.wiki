@@ -28,9 +28,9 @@
 ## UC04 - Inscrever-se em um Canal 1.1
 * Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal.
 
-![Diagrama de Caso de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC04Inscrever.png)
+![Diagrama de Caso de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/d9ec9153a0bc1931208ee9b387a7836735f02729/UC04Inscrever.png)
 
-[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC04Inscrever.png)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/d9ec9153a0bc1931208ee9b387a7836735f02729/UC04Inscrever.png)
 
 Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)
 * Mudando fluxo do caso de uso
