@@ -1,6 +1,6 @@
 | Data       | Versão | Descrição                                                                                                                | Autor            |
 |------------|--------|-----------------------------|------------------|
-|  11/11/2017    |  0.1  |  CARD 1, CARD 2, Alterações CARD 3  | Stéfane Souza |
+|  11/11/2017    |  0.1  |  CARD 1, CARD 2, padronização dos CARDS  | Stéfane Souza |
 |  11/11/2017    |  0.2  |  CARD 3    | Vinicius Carvalho |
 |  11/11/2017    |  0.2  |  CARD 4, CARD 5    | Emanoel Belchior |
 ---
