@@ -2,6 +2,11 @@
 |------------|--------|-----------------------------|------------------|
 |  04/09/2017    |  0.1  | Etnografia    | Taynara Carvalho |
 ---
+
+# Índice
+
+[Etnografia](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Etnografia#etnografia)  
+
 # Etnografia
 
 <p align ="justify"> A Etnografia é uma técnica que estará presente em todas as etapas do Plano de Elicitação, através dela pode-se compreender melhor os requisitos sociais e organizacionais, ou seja, entender a cultura que está presente na plataforma. </p>
