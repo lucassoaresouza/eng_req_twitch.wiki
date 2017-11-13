@@ -76,10 +76,14 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)
 Versão 1.0: [Link 1.0](https://s26.postimg.org/hqbaqu7m1/assistirstreamcorreto.png)
 
 
-## UC10 - Mudar nome da stream
+## UC10 - Mudar nome da stream 1.1
 
-![mudarnnomestrream.png](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
+![UC10](https://github.com/lucassoaresouza/eng_req_twitch/blob/master/UC10MudarNome.png)
+
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/jfozcncp1/)
+
+Versão 1.0:[Link 1.0](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
+
 
 ## UC11 - Moderar chat 1.2
 
