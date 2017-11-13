@@ -9,3 +9,4 @@
 * [UC09 - Assistir Stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC09-Assistir-Stream)
 * [UC10 - Mudar nome da stream](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC10--Mudar-nome-da-stream)
 * [UC11 - Moderar chat](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC11-Moderar-chat)
+* [UC12 - Obter streamkey](https://github.com/lucassoaresouza/eng_req_twitch/wiki/UC12-Obter-streamkey)
