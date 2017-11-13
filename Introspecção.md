@@ -5,11 +5,11 @@
 
 # Índice  
 
-[]()  
-[]()  
-[]()  
-[]() 
-[]()   
+[1. Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o#1-introspec%C3%A7%C3%A3o)  
+[2. Tipo de Usuário/Ator](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o#2-tipo-de-usu%C3%A1rioator)  
+[3. Objetivos](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o#3-objetivos)  
+[4. Introspecção (Anunciantes)](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o#4-introspec%C3%A7%C3%A3o-anunciantes) 
+[5. Respostas](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o#5-respostas)   
 
 # 1. Introspecção
 <p align ="justify" >A introspecção é uma técnica de elicitação de requistos que visa entender o que o sistema deve possuir para que ele atenda as necessidades do usuário/ator. </p>
