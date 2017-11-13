@@ -1,77 +1,69 @@
 ## UC00 - Diagrama Geral de Casos de Uso
-
-Casos de Uso feitos de acordo com os rich pictures e cenários
+* Casos de Uso feitos de acordo com os rich pictures e cenários.
 
 ![Diagrama de Casos de Uso](https://s1.postimg.org/2kipnfm73z/Diagrama_Geral_da_Twitch.jpg)
-
 [Clique aqui para visualizar melhor a imagem.](https://s1.postimg.org/2kipnfm73z/Diagrama_Geral_da_Twitch.jpg)
 
 ## UC01 - Editar Perfil 
-
-Caso de Uso feito de acordo com o cenário editar perfil 
+* Caso de Uso feito de acordo com o cenário editar perfil.
 
 ![Diagrama de Casos de Uso](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
-
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/j55lt2b8n/Use_Case_Diagram04.jpg)
 
+## UC02 - Usar Chat 
+* Caso de Uso feito de acordo com o cenário usar o chat
 
+![Diagrama de Casos de Uso](https://s20.postimg.org/gaduriym5/Use_Case-_Usarchat.jpg)
+[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/lyk5if2yh/) 
 
 ## UC03 - Transmitir Dados
-
-Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey
+* Caso de Uso feito de acordo com o cenário transmitir dados e obter streamkey.
 
 ![Diagrama de Casos de Uso](https://media.discordapp.net/attachments/379078973793107969/379079817162653696/UseCase-corrigido.jpg?width=491&height=474)
-
 [Clique aqui para visualizar melhor a imagem.](https://s20.postimg.org/hbe3grxn1/Use_Case-corrigido.jpg)
 
-Versão 1.0: [Link 1.0](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
-
-* Remoção do ator telespectador
-
+* Versão 1.0: [Link 1.0](https://s20.postimg.org/ncakrw01p/Use_Case_Diagram0.jpg)
+   * Remoção do ator telespectador
 
 ## UC04 - Inscrever-se em um Canal
-
-Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal
+* Caso de Uso feito de acordo com o cenário Inscrever-se em um Canal.
 
 ![Diagrama de Casos de Uso](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg) 
- 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_canal.jpg)
 
 ## UC05 - Fazer Login na TwitchTv
-
-Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
+* Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 
 ![Diagrama de Casos de Uso](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg) 
- 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)  
 
-
 ## UC06 - Cadastrar na Twitch
+* Caso de uso feito de acordo com o cenário Cadastrar na Twitch.
 
-![Diagrama de Casos de Uso](https://i.imgur.com/Vp1rIuR.jpg) 
- 
-[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/Vp1rIuR.jpg)  
-
+![Diagrama de Casos de Uso](https://i.imgur.com/KxZjVoE.jpg) 
+[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/KxZjVoE.jpg)  
+* Versão 1.0: [Clique aqui](https://i.imgur.com/Vp1rIuR.jpg) 
 
 ## UC07 - Seguir canal
+* Cado de uso feito de acordo com o cenário Seguir Canal.
 
-![Diagrama de Casos de Uso](https://i.imgur.com/giCpGHt.jpg) 
- 
-[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/giCpGHt.jpg)  
+![Diagrama de Casos de Uso](https://i.imgur.com/3EkAUZQ.jpg) 
+[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/3EkAUZQ.jpg)  
+* Versão 1.0: [Clique aqui](https://i.imgur.com/giCpGHt.jpg)  
 
 ## UC08 - Adicionar Amigo
+* Caso de Uso feito de acordo com o cenário adicionar amigo
 
-Caso de Uso feito de acordo com o cenário adicionar amigo
-
-![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
-
+![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg) 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
 ## UC9 - Assistir canal
+
 ![assistirstreamcorreto.png](https://s26.postimg.org/hqbaqu7m1/assistirstreamcorreto.png)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/k7n1y3rid/)
 
 ## UC10 - Mudar nome da stream
+
 ![mudarnnomestrream.png](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/jfozcncp1/)
 
@@ -80,9 +72,3 @@ Caso de Uso feito de acordo com o cenário adicionar amigo
 ![Diagrama de Casos de Uso](https://s1.postimg.org/3ccqhb93nj/Casode_Uso_Modera_o.jpg)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/7h8btf69q3/)
 
-## UC12 - Usar Chat 
-
-Caso de Uso feito de acordo com o cenário usar o chat
-
-![Diagrama de Casos de Uso](https://s20.postimg.org/gaduriym5/Use_Case-_Usarchat.jpg)
-[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/lyk5if2yh/) 
