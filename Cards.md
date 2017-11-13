@@ -1,3 +1,9 @@
+| Data       | Versão | Descrição                                                                                                                | Autor            |
+|------------|--------|-----------------------------|------------------|
+|  11/11/2017    |  0.1  |  CARD 1, CARD 2, Alterações CARD 3  | Stéfane Souza |
+|  11/11/2017    |  0.2  |  CARD 3    | Vinicius Carvalho |
+|  11/11/2017    |  0.2  |  CARD 4, CARD 5    | Emanoel Belchior |
+---
 * Cards foram feitas com base nos exemplos mostrados em sala de aula.
 
 ## CARD 1
@@ -10,8 +16,14 @@
 * Versão 1.0: [Clique aqui](https://i.imgur.com/1QVAm58.png) 
 * Versão 2.0: [Clique aqui](https://i.imgur.com/pDErCil.png) 
 
-
 ## CARD 3
-![CARD 3]() 
-[Clique aqui para visualizar melhor a imagem.]()  
-* Versão 1.0: [Clique aqui]() 
+![CARD 3](https://i.imgur.com/zJF6Gap.png) 
+* Versão 1.0: [Clique aqui](https://i.imgur.com/5VYUIDl.png) 
+
+## CARD 4
+![CARD 4](https://i.imgur.com/xEhItYA.png) 
+* Versão 1.0: [Clique aqui](https://i.imgur.com/K23TbmS.jpg) 
+
+## CARD 5
+![CARD 5](https://i.imgur.com/E6HaT8F.png) 
+* Versão 1.0: [Clique aqui](https://i.imgur.com/pnfvGez.jpg) 
