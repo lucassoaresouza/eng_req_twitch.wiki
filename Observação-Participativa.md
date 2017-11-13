@@ -3,21 +3,33 @@
 |  20/09/2017    |  0.1  |  Observação Participativa, Iniciar Stream, Moderar Chat   | Emanoel Belchior |
 |  24/09/2017    |  0.2  |  Iniciar Stream, Moderar Chat    | Vinicius Carvalho |
 ---
-# Observação Participativa
+
+# Índice
+
+[1. Observação Participativa]()  
+[2. Tipo de Usuário/Ator]()  
+[3. Objetivos]()  
+[4. Referências]()  
+[5. Observação Participativa (Streamers)]()  
+&nbsp;&nbsp;[5.1 Iniciar uma stream]()  
+&nbsp;&nbsp;[5.2 Moderar chat]()  
+
+
+# 1. Observação Participativa
 <p align ="justify"> A observação participativa é uma técnica usada para elicitar requisitos de uma forma participativa, onde o engenheiro de requisitos passa a agir como um determinado usuário para entender suas necessidades e funcionalidades. Aqui a observação participativa será utilizada para o levantamento dos requisitos do ator streamer da Twitch. </p>
 
-## Tipo de Usuário/Ator
+# 2. Tipo de Usuário/Ator
 * Streamer.
 
-## Objetivos
+# 3. Objetivos
 <p align ="justify"> Entender como funciona o processo de streaming, ferramentas de comunicação com outros atores, uso de ferramentas secundarias de interação com a Twitch. </p>
 
-## Referências
+# 4. Referências
 * [Twitch.tv](https://help.twitch.tv/customer/pt_br/portal/articles)
 
-## Observação Participativa (Streamers)
+# 5. Observação Participativa (Streamers)
 
-#  **Iniciar uma stream**
+## 5.1 **Iniciar uma stream**
 
 1 - Passo: Instação do software "Open broadcaster software"<br>
 2 - Passo: Com o software aberto, é necessário definir a chave de transmissão, o modo de transmissão e o serviço de streaming.<br>
@@ -34,7 +46,7 @@
 13 - Passo: Aplicar as alterações de definições.<br>
 14 - Passo: Clicar em Iniciar Stream.<br>
 
-# **Moderar chat**
+## 5.2 **Moderar chat**
 
 1 - Passo: Logar em sua conta twitch<br>
 2 - Passo: Abrir canal<br>
