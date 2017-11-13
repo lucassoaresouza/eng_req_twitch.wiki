@@ -32,4 +32,4 @@
 ## CARD 6
 [![enviarcardseguirstreamfinal.png](https://s17.postimg.org/yoy85yr4f/enviarcardseguirstreamfinal.png)](https://postimg.org/image/5mjy354uj/)
 *Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
-*Versão 1.1: [Clique aqui]https://postimg.org/image/5mjy354uj/)
+*Versão 1.1: [Clique aqui](https://postimg.org/image/5mjy354uj/)
