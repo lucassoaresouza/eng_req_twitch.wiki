@@ -5,15 +5,21 @@
 |  11/11/2017    |  0.3  |  Questionário, Conclusão    | Stéfane Souza |
 ---
 
-# Questionário
+# Índice  
+
+[]()  
+[]()  
+[]()  
+
+# 1. Questionário
 <p align ="justify"> Uma técnica capaz de lidar com grande número de pessoas. Portanto, é muito utilizada quando há indisponibilidade física, dispersão dos envolvidos ou, até mesmo, quando há necessidade de um levantamento estatístico sob qualquer aspecto envolvendo os interessados. Pode ser utilizado para identificar problemas na organização bem como propor possíveis melhorias dada implantação do sistema. A técnica do questionário foi aplicada dentro do <b> Perfil de Telespectadores </b> da Twitch. </p>
 
 * A ferramenta utilizada para a elaboração do questionários e coleta de dados foi o <b> Google Forms. </b>
 
-# Conclusão 
+# 2. Conclusão 
 <p align ="justify"> Com os resultados de 130 respostas, podemos notar o tipo de usuário que utiliza a Twitch e os motivos pra isso, ou seja, os conteúdos que os usuários mais assistem. Também foi possível identificar os problemas mais frequentes por eles enfrentados, em sua maioria problemas de usabilidade, "bugs" no sistema e anúncios do meio das streams. Um problema encontrada também é que a rede não é muito utilizada para o meio social, 74,6% dos usuários não adicionam amigos na Twitch. Os usuários não doam dinheiro frequentemente para os canais que assistem, porém 56,9% é inscrito em canais (o que significa que ajudam financeiramente os canais). </p>
 
-# Resultados
+# 3. Resultados
 * Obs.: Em questões com o resultados de 1 a 5, significa: 1 - Discordo plenamente e 5 - Concordo plenamente.
 
 <p align="center"> 
