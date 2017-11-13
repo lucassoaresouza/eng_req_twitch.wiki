@@ -37,9 +37,6 @@ Para o levantamento de requisitos de todo o sistema foi definido que duas técni
 
 ## 3.2. Técnicas de Elicitação de Requisitos de Telespectador  
 
-* Questionário  
-* Entrevista  
-
 Para o levantamento de requisitos do ator Telespectador foi definido que duas técnicas deverão ser seguidas: **Questionario** e **Entrevista**. Tais técnicas foram escolhidas pois uma pode ser aplicada a um grupo grande de pessoas (questionário) e a outra para um grupo mais particular (entrevista) formando, então, um corpo de informações sobre os Telespectadores indo do mais amplo para o mais especifico.
 
 ## 3.3. Técnicas de Elicitação de Requisitos de Streamer
