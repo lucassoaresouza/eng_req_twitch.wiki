@@ -20,3 +20,6 @@ Os membros do grupo identificaram os erros e a correção foi realizada e revisa
 
 ## Acompanhamento
 Todos os erros encontrados foram corrigidos. 
+
+## Checklist da Elicitação
+* [Checklist da Elicitação](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Checklist-da-Elicita%C3%A7%C3%A3o)
