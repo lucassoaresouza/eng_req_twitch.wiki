@@ -29,7 +29,7 @@ Na terceira etapa o uso do <b>Questionário</b> a <b>Entrevistas</b> e a <b>Intr
 * [Brainstorming](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Brainstorming)
 * [Entrevista](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Entrevista)
 * [Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Questionário)
-* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/introspeccao-1_0)
+* [Introspecção](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Introspec%C3%A7%C3%A3o)
 * [Observação Participativa](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Observa%C3%A7%C3%A3o-Participativa)
 * [MoSCoW](https://github.com/lucassoaresouza/eng_req_twitch/wiki/MoSCoW)
 
