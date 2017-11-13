@@ -6,7 +6,8 @@
 ## NFR Softgoal
 
 ### Facilidade de uso e segurança da conta 1.1
-![Segurança de conta](https://s1.postimg.org/5wthpejra7/nfrste.jpg)
+![Segurança de conta](https://i.imgur.com/r1Kytbc.jpg)
+* [Versão 1](https://s1.postimg.org/5wthpejra7/nfrste.jpg)
 
 ### Qualidade da Stream 1.2
 
