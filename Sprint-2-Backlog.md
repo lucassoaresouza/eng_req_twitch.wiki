@@ -7,12 +7,12 @@
 ### Sprint Backlog
 | História de Usuário | Prioridade |
 |---------------------|--------------|
-| US11 Seguir Canal de Stream | Alta |
-| US14 Iniciar Stream em um Canal | Alta |
-| US12 Gerar Stream Key para Transmissão de Stream | Alta |
-| US13 Fazer Conexão da Stream com o OBS | Alta |
-| US15 Transmitir Stream em um Canal | Alta |
-| US16 Parar Transmissão de Stream em um Canal | Média |
+| [US11](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US11--Seguir-Canal-de-Stream) Seguir Canal de Stream | Alta |
+| [US14](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US14-Iniciar-Stream-em-um-Canal) Iniciar Stream em um Canal | Alta |
+| [US12](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US12--Gerar-Stream-Key-para-Transmiss%C3%A3o-de-Stream-em-um-Canal) Gerar Stream Key para Transmissão de Stream | Alta |
+| [US13](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US13-Fazer-Conex%C3%A3o-da-Stream-com-o-OBS) Fazer Conexão da Stream com o OBS | Alta |
+| [US15](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US15-Transmitir-Stream-em-um-Canal) Transmitir Stream em um Canal | Alta |
+| [US16](https://github.com/lucassoaresouza/eng_req_twitch/wiki/US16-Parar-Trasmi%C3%A7%C3%A3o-de-Stream-em-um-Canal) Parar Transmissão de Stream em um Canal | Média |
 
 ## Tasks e Critérios de Aceitação
 |US | Tasks | Critérios de Aceitação |
