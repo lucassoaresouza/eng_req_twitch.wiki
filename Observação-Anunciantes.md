@@ -2,16 +2,22 @@
 |------------|--------|-----------------------------|------------------|
 |  13/09/2017    |  0.1  |  Elicitação de Requisito – Observação    | Mateus Roriz |
 ---
-# Observação
+
+# Índice
+
+[Observação]()  
+
+
+# 1. Observação
 <p align ="justify"> A observação é uma técnica que possibilita observar, no próprio ambiente, no qual o software será implantado, as tarefas sendo executadas pelos interessados, sem interferir no ambiente. A observação nesse caso será utilizada para levantar as funcionalidades para anunciantes dentro da Twitch. </p>
 
-## Tipo de Usuário/Ator
+## 2. Tipo de Usuário/Ator
 * Anunciantes.
 
-## Objetivos
+## 3. Objetivos
 <p align ="justify"> Procurar visualizar as funcionalidades reservadas para os anunciantes dentro da Twitch. </p>
 
-## Observação
+## 4. Observação
 <p align ="justify"> A equipe realizou a Observação analisando e monitorando as propagandas e como elas se comportavam no site, algumas funcionalidades levantadas foram: </p>
 
 1. Capacidade de passar um vídeo curto da empresa durante Streams.
