@@ -1,8 +1,14 @@
-## UC00 - Diagrama Geral de Casos de Uso
+## UC00 - Diagrama Geral de Casos de Uso 1.1
 * Casos de Uso feitos de acordo com os rich pictures e cenários.
+![UC00](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/Diagrama1.jpg)
 
-![Diagrama de Casos de Uso](https://s7.postimg.org/ebzu9e2zf/Diagrama_Geral_da_Twitch.jpg)
-[Clique aqui para visualizar melhor a imagem.](https://s7.postimg.org/ebzu9e2zf/Diagrama_Geral_da_Twitch.jpg)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/Diagrama1.jpg)
+
+Versão 1.1: [Link1.0](https://s7.postimg.org/ebzu9e2zf/Diagrama_Geral_da_Twitch.jpg)
+* Mudando direção das setas
+* Excluindo alguns casos de uso
+* Criando novos casos de uso relativos à Usar Chat
+* Criando ator "Moderador"
 
 ## UC01 - Editar Perfil 
 * Caso de Uso feito de acordo com o cenário editar perfil.
