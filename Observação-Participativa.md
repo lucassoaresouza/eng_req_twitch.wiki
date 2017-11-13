@@ -2,7 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  20/09/2017    |  0.1  |  Observação Participativa, Iniciar Stream, Moderar Chat   | Emanoel Belchior |
 |  24/09/2017    |  0.2  |  Iniciar Stream, Moderar Chat    | Vinicius Carvalho |
-|  13/11/2017    |  0.3  | Adição de índice ao documento | Lucas Soares |
+
 ---
 
 # Índice
