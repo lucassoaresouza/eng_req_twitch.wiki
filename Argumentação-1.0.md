@@ -1,5 +1,7 @@
 # Lucas 
 
+![1](https://s7.postimg.org/ko5srsoq3/Imagem_3.jpg)
+[Clique aqui](https://s7.postimg.org/ko5srsoq3/Imagem_3.jpg) para ampliar a imagem
 
 # Stéfane
 
