@@ -30,6 +30,6 @@
 * Versão 1.0: [Clique aqui](https://i.imgur.com/pnfvGez.jpg) 
 
 ## CARD 6
-[![finalfinalfinalenviarstream.png](https://s17.postimg.org/p732k2n8f/finalfinalfinalenviarstream.png)](https://postimg.org/image/roetrc74r/)
-*Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
-*Versão 1.1: [Clique aqui](https://postimg.org/image/roetrc74r/)
+![CARD 6](https://s17.postimg.org/yoy85yr4f/enviarcardseguirstreamfinal.png)
+* Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
+* Versão 1.1: [Clique aqui](https://postimg.org/image/5mjy354uj/)
