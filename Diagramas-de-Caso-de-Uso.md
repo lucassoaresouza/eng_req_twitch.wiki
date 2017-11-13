@@ -67,8 +67,10 @@
 ![mudarnnomestrream.png](https://s26.postimg.org/fjbngnrpl/mudarnnomestrream.png)
 [Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/jfozcncp1/)
 
-## UC11 - Moderar chat
+## UC11 - Moderar chat 1.1
 
-![Diagrama de Casos de Uso](https://s1.postimg.org/3ccqhb93nj/Casode_Uso_Modera_o.jpg)
-[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/7h8btf69q3/)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/e06dd30035aed007b80cef4e44086ecb6609be95/moderarchar12.png)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/e06dd30035aed007b80cef4e44086ecb6609be95/moderarchar12.png)
+* Corrigido nome do subsistema
 
+Versão 1.0 [LINK 1.0](https://postimg.org/image/7h8btf69q3/)
