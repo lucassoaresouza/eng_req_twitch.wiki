@@ -6,7 +6,7 @@
 
 [1. Introdução]()
 
-# 1. Introdução    
+## 1. Introdução    
 
 A equipe responsável em elicitar os requisitos do software Twitch (fazendo engenharia reversa já que o software já existe) reuniu-se no dia 04/09/2017 para realização de um brainstorming visando produzir um plano de elicitação de tais requisitos utilizando outras técnicas como **entrevistas**, **observação**, **questionarios** e etc.
 Neste documento estão registrados os resultados de tal brainstorming.  
