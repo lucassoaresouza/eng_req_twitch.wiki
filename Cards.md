@@ -31,9 +31,9 @@
 * Versão 1.0: [Clique aqui](https://i.imgur.com/pnfvGez.jpg) 
 
 ## CARD 6
-![CARD 6](https://s17.postimg.org/yoy85yr4f/enviarcardseguirstreamfinal.png)
+![CARD 6](https://s17.postimg.org/y3dunm8lb/seguirstreamultimate.png)
 * Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
-* Versão 1.1: [Clique aqui](https://postimg.org/image/5mjy354uj/)
+* Versão 1.1: [Clique aqui](https://postimg.org/image/n3snc0i63/)
 
 ## CARD 7
 ![CARD 7](https://s17.postimg.org/duqh2dma7/Card_pico_1.png)
