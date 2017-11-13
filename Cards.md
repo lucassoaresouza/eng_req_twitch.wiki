@@ -21,7 +21,7 @@
 * Versão 1.0: [Clique aqui](https://i.imgur.com/5VYUIDl.png) 
 
 ## CARD 4
-![CARD 4](https://i.imgur.com/xEhItYA.png) 
+![CARD 4](https://i.imgur.com/NTkYnpt.png) 
 * Versão 1.0: [Clique aqui](https://i.imgur.com/K23TbmS.jpg) 
 
 ## CARD 5
