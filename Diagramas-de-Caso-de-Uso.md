@@ -49,8 +49,8 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)
 ## UC06 - Cadastrar na Twitch
 * Caso de uso feito de acordo com o cenário Cadastrar na Twitch.
 
-![Diagrama de Casos de Uso](https://i.imgur.com/KxZjVoE.jpg) 
-[Clique aqui para visualizar melhor a imagem.](https://i.imgur.com/KxZjVoE.jpg)  
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC06Cadastrar.png) 
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC06Cadastrar.png)  
 * Versão 1.0: [Clique aqui](https://i.imgur.com/Vp1rIuR.jpg) 
 
 ## UC07 - Seguir canal
