@@ -30,3 +30,4 @@
 | [L24](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L24-twitch-prime) | **twitch prime** |
 | [L25](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L25-vods) | **vods** |
 | [L26](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L26-apreensibilidade) | **apreensibilidade** |
+| [L27](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L27-popout) | **popout** |
