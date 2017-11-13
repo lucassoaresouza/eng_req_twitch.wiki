@@ -39,8 +39,12 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/6pou6e0p5/inscrever-se_em_um_can
 ## UC05 - Fazer Login na TwitchTv
 * Caso de Uso feito de acordo com o cenário Fazer Login na TwitchTv
 
-![Diagrama de Casos de Uso](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg) 
-[Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)  
+![UC05](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC05Login.png)
+
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC05Login.png)  
+
+Versão 1.0: [Link 1.0](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg) 
+
 
 ## UC06 - Cadastrar na Twitch
 * Caso de uso feito de acordo com o cenário Cadastrar na Twitch.
