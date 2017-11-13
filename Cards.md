@@ -29,7 +29,3 @@
 ![CARD 5](https://i.imgur.com/E6HaT8F.png) 
 * Versão 1.0: [Clique aqui](https://i.imgur.com/pnfvGez.jpg) 
 
-## CARD 6
-![CARD 6](https://i.imgur.com/yN6Dd9x.png)
-*Versão 1.0
-*Versão 1.1[Clique aqui]((https://i.imgur.com/yN6Dd9x.png))
