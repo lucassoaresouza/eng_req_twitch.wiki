@@ -7,9 +7,9 @@
 
 # Índice  
 
-[]()  
-[]()  
-[]()  
+[1. Questionário](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio#1-question%C3%A1rio)  
+[2. Conclusão](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio#2-conclus%C3%A3o)  
+[3. Resultados](https://github.com/lucassoaresouza/eng_req_twitch/wiki/Question%C3%A1rio#3-resultados)  
 
 # 1. Questionário
 <p align ="justify"> Uma técnica capaz de lidar com grande número de pessoas. Portanto, é muito utilizada quando há indisponibilidade física, dispersão dos envolvidos ou, até mesmo, quando há necessidade de um levantamento estatístico sob qualquer aspecto envolvendo os interessados. Pode ser utilizado para identificar problemas na organização bem como propor possíveis melhorias dada implantação do sistema. A técnica do questionário foi aplicada dentro do <b> Perfil de Telespectadores </b> da Twitch. </p>
