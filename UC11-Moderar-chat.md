@@ -8,7 +8,7 @@ O caso de uso é destinado aos moderadores, atores responsáveis pelas restriç�
 
 ### 2. Atores
 
-* Streamer
+* [Streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer)
 * Moderador
 
 ### 3. Pré-Condições
@@ -17,10 +17,10 @@ O caso de uso é destinado aos moderadores, atores responsáveis pelas restriç�
 
 ### 4. Fluxo de Eventos 
 #### 4.1 Fluxo Principal
-1. Streamer loga no site;
-2. Streamer abre um canal;
-3. Streamer clica na engrenagem do chat;
-4. Streamer modera o chat.
+1. [Streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) loga no site;
+2. [Streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) abre um canal;
+3. [Streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) clica na engrenagem do chat;
+4. [Streamer](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L20-streamer) modera o chat.
 
 #### 4.2 Fluxos Alternativos
 
@@ -31,7 +31,7 @@ O caso de uso é destinado aos moderadores, atores responsáveis pelas restriç�
 
 **[FA02] - Eleger moderador**
 1. Após passo 3, selecionar telespectador.
-2. Definir como moderador
+2. Definir como [moderador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L14-moderador)
 
 **[FA03] - Definir tempo de envio de mensagem**
 1. Após passo 3, selecionar opção modo devagar
@@ -39,11 +39,11 @@ O caso de uso é destinado aos moderadores, atores responsáveis pelas restriç�
 
 #### 4.3 Fluxo de Exceção
 **[FE01] - O moderador não encontra o telespectador**
-1. Moderador está em uma [FA1] ou [FA2].
-2. Moderador não encontra o usuário.
-3. O moderador fecha as configurações.
+1. [Moderador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L14-moderador) está em uma [FA1] ou [FA2].
+2. [Moderador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L14-moderador) não encontra o usuário.
+3. O [moderador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L14-moderador) fecha as configurações.
 
 ### 7. Pós-Condição
 * O chat foi moderado.
-* Um telespectador se encontra impossibilitado de ler o chat
-* Um telespectador também é moderador
+* Um [telespectador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L08-espectador) se encontra impossibilitado de ler o chat
+* Um [telespectador](https://github.com/lucassoaresouza/eng_req_twitch/wiki/L08-espectador) também é moderador
