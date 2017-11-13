@@ -11,7 +11,7 @@
 
 ### 2. Atores
 
-* Stremer
+* Streamer
 * Telespectador
 
 ### 3. Pré-condições
