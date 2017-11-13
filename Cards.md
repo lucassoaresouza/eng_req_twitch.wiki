@@ -3,7 +3,8 @@
 |  11/11/2017    |  0.1  |  CARD 1, CARD 2, padronização dos CARDS  | Stéfane Souza |
 |  11/11/2017    |  0.2  |  CARD 3    | Vinicius Carvalho |
 |  11/11/2017    |  0.2  |  CARD 4, CARD 5    | Emanoel Belchior |
-|  11/11/2017    |  0.2  |  CARD 6, CARD 7    | Mateus Vieira |
+|  11/11/2017    |  0.2  |  CARD 6    | Mateus Vieira |
+|  11/11/2017    |  0.2  |  CARD 7            | Lucas Soares |
 ---
 * Cards foram feitas com base nos exemplos mostrados em sala de aula.
 
@@ -33,3 +34,7 @@
 ![CARD 6](https://s17.postimg.org/yoy85yr4f/enviarcardseguirstreamfinal.png)
 * Versão 1.0: [Clique aqui](https://i.imgur.com/1nSjevw.png)
 * Versão 1.1: [Clique aqui](https://postimg.org/image/5mjy354uj/)
+
+## CARD 7
+![CARD 7](https://s17.postimg.org/duqh2dma7/Card_pico_1.png)
+* Versão 1.0: [Clique aqui](https://s17.postimg.org/duqh2dma7/Card_pico_1.png)
