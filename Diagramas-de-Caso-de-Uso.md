@@ -68,10 +68,13 @@ Versão 1.0: [Link 1.0](https://s26.postimg.org/95v8xz85l/login_na_twitch.jpg)
 ![Diagrama de Casos de Uso](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg) 
 [Clique aqui para visualizar melhor a imagem.](https://s26.postimg.org/jjbj6ekq1/Use_Case_Diagram05.jpg)
 
-## UC9 - Assistir canal
+## UC9 - Assistir Stream
 
-![assistirstreamcorreto.png](https://s26.postimg.org/hqbaqu7m1/assistirstreamcorreto.png)
-[Clique aqui para visualizar melhor a imagem.](https://postimg.org/image/k7n1y3rid/)
+![UC09](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC09Assistir.png)
+[Clique aqui para visualizar melhor a imagem.](https://raw.githubusercontent.com/lucassoaresouza/eng_req_twitch/master/UC09Assistir.png)
+
+Versão 1.0: [Link 1.0](https://s26.postimg.org/hqbaqu7m1/assistirstreamcorreto.png)
+
 
 ## UC10 - Mudar nome da stream
 
