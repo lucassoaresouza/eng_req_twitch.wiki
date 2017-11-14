@@ -38,8 +38,11 @@ Versão 1.0: [Link 1.0](https://camo.githubusercontent.com/ca35be2d704edbad1dc44
 Versão 1.0: [Link 1.0](https://camo.githubusercontent.com/04003e3b89eeae1f3e9f4741e0a72b9c0feaba47/687474703a2f2f6f6936362e74696e797069632e636f6d2f327766733730382e6a7067)
 * Adicionando propagação de impactos pra um nível mais alto.
 
-### Qualidade do Anúncio 1.0
+### Qualidade do Anúncio 1.1
 
-![Qualidade do Anúncio](https://s8.postimg.org/5i7nn5k8l/anuncio.jpg)
+![Qualidade do Anúncio](https://s8.postimg.org/lx1kzfrud/c790cf14-fe1c-417d-b023-c1428ae71363.jpg)
 
-[Clique aqui](https://s8.postimg.org/5i7nn5k8l/anuncio.jpg) para ampliar a imagem.
+[Clique aqui](https://s8.postimg.org/lx1kzfrud/c790cf14-fe1c-417d-b023-c1428ae71363.jpg) para ampliar a imagem.
+
+Versão 1.0: [Link 1.0](https://s8.postimg.org/5i7nn5k8l/anuncio.jpg)
+* Adicionando labels
