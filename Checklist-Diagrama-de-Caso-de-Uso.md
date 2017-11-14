@@ -27,7 +27,7 @@ Data: 04/11/2016
 |------------------|---|
 |      **Questões**     | 2. O nome do caso de uso utiliza verbo seguido de substantivo(s), podendo o substantivo ter adjetivo, e o verbo se encontra no modo infinitivo ou no modo indicativo em tempo presente, e utiliza a voz ativa ao invés da passiva? (Ex: “Imprimir atestado” ou “Imprime atestado” e não “Impressão de atestado” ou “Atestado impresso”).<br> <br> 3. O nome do caso de uso é de fácil compreensão e evita a utilização de verbos ou substantivos específicos de sistemas, de forma a tornar difícil a compreensão para o leitor, clientes e usuários?<br> <br> 4. O nome do caso de uso reflete funções de forma agrupada com um resultado de valor para o usuário, sem derivar-se em múltiplos casos de uso que poderiam ser agrupados? <br> <br> 5. Os casos de uso evitam a utilização de especificação de múltiplos relatórios ou CRUD (Create, Retrieve, Update, Delete ou Criar,Consultar com finalidade de cadastro,Atualizar, Deletar), havendo no máximo um caso de uso genérico para todos os cadastros? (Ex: “Gerenciar Cadastros”, “Visualizar Relatórios”). <br> |
 | **Resposta**         | 2. Não <br> 3. Sim <br> 4. Não <br> 5. Sim  |
-| **Modificações**     | Nenhuma  |
+| **Modificações**     | Foi modificado o nome dos casos de uso e feito um caso de uso geral  |
 
 ### 3 - Relacionamento entre atores e casos de uso
 | **Item de Inspeção** | Relacionamento entre atores e casos de uso |
@@ -82,6 +82,6 @@ Data: 04/11/2016
 | **Item de Inspeção** | Breve descrição |
 |------------------|---|
 |      **Questões**     | 15. Há presença de breve descrição de atores, que especifica de forma clara o que eles representam? <br> <br> 6. Há presença de breve descrição de casos de uso, que especifica de forma clara o seu propósito? |
-| **Resposta**         | Não  |
+| **Resposta**         | Sim|
 | **Modificações**     | Nenhuma  |
 
