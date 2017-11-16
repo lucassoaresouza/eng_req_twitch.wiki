@@ -161,7 +161,7 @@ Resposta: Até o momento de revisão deste documento(12/11/2017) ainda não obti
 * Imagem do email
 [![entrevistatwitch.png](https://s1.postimg.org/1b364p0lqn/entrevistatwitch.png)](https://postimg.org/image/5fyrgsxrt7/)
 
-[Clique aqui] (https://postimg.org/image/5fyrgsxrt7/) para ampliar a imagem.
+[Clique aqui](https://postimg.org/image/5fyrgsxrt7/) para ampliar a imagem.
 
 # 6. Referência Bibliográfica
 * Para a elaboração do tópico 1, foi utilizado o material disponibilizado pelos professores da matéria relacionado com Módulo III - Elicitação. 
